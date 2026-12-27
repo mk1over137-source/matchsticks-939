@@ -1,0 +1,21 @@
+-- Credit: @mk1over137-source
+-- ORCID iD: https://orcid.org/0009-0008-0270-2045
+-- With Codex assistance. The target statement is by @cenyejinxi for OEIS A294249.
+module
+public import MatchstickSupport
+
+
+@[expose] public section
+
+
+namespace OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Endgame.Fit
+
+open Packed
+
+def batch18x0 : Prop :=
+  ((((Claim 618970019642901243682095109 242 ∧ Claim 618970019642918835868139521 238) ∧ (Claim 618970019642936428054183937 231 ∧ Claim 928455029464184739755720705 241)) ∧ ((Claim 1237940039285573788945612801 242 ∧ Claim 1237940039285591381131657219 248) ∧ (Claim 1237940039285591381131657221 248 ∧ Claim 1237940039285626565503746049 242))) ∧ (((Claim 2475880078570936471658692613 242 ∧ Claim 2475880078570971656030781443 249) ∧ (Claim 2475880078570971656030781445 249 ∧ Claim 2475880078570971656030781449 241)) ∧ ((Claim 2475880078570989248216825857 241 ∧ Claim 2475880078571006840402870273 249) ∧ (Claim 3713820117856316746557816833 241 ∧ Claim 4951760157141732205829029893 242))))
+
+def reserve18 : Prop :=
+  batch18x0
+
+end OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Endgame.Fit

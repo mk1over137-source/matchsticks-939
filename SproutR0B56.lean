@@ -1,0 +1,245 @@
+-- Credit: @mk1over137-source
+-- ORCID iD: https://orcid.org/0009-0008-0270-2045
+-- With Codex assistance. The target statement is by @cenyejinxi for OEIS A294249.
+module
+
+public import ForkTape
+
+@[expose] public section
+
+
+namespace OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Packed.Sprout
+
+theorem q171 : Claim 3022314549181811550846977 153 :=
+  Meter.certified 3022314549181811550846977 153 3
+    Credits.nil (by decide +kernel)
+
+theorem q2734 : Claim 2417851639422806755639301 154 :=
+  Meter.certified 2417851639422806755639301 154 3
+    Credits.nil (by decide +kernel)
+
+theorem q2110 : Claim 2475880078571182762263314757 155 :=
+  Meter.certified 2475880078571182762263314757 155 2
+    Credits.nil (by decide +kernel)
+
+theorem q2696 : Claim 2417851639414010662617161 113 :=
+  Meter.certified 2417851639414010662617161 113 3
+    Credits.nil (by decide +kernel)
+
+theorem q146 : Claim 2417851639370236355936273 152 :=
+  Meter.certified 2417851639370236355936273 152 2
+    Credits.nil (by decide +kernel)
+
+theorem q2643 : Claim 20769187434140491106164915193249797 193 :=
+  Meter.certified 20769187434140491106164915193249797 193 2
+    Credits.nil (by decide +kernel)
+
+theorem q729 : Claim 696898287454081975590842835396888564334593 150 :=
+  Meter.certified 696898287454081975590842835396888564334593 150 2
+    Credits.nil (by decide +kernel)
+
+theorem q573 : Claim 42535296023576050813089871146256433153 195 :=
+  Meter.certified 42535296023576050813089871146256433153 195 2
+    Credits.nil (by decide +kernel)
+
+theorem q2474 : Claim 680564733842031669431660318406456901637 151 :=
+  Meter.certified 680564733842031669431660318406456901637 151 2
+    Credits.nil (by decide +kernel)
+
+theorem q3736 : Claim 1298074214633706907554836547379205 193 :=
+  Meter.certified 1298074214633706907554836547379205 193 2
+    Credits.nil (by decide +kernel)
+
+theorem q2363 : Claim 309485009822330231143268389 152 :=
+  Meter.certified 309485009822330231143268389 152 2
+    Credits.nil (by decide +kernel)
+
+theorem q793 : Claim 2478297930210200948739932161 194 :=
+  Meter.certified 2478297930210200948739932161 194 2
+    Credits.nil (by decide +kernel)
+
+theorem q571 : Claim 10889035741628489573708155483033868173313 195 :=
+  Meter.certified 10889035741628489573708155483033868173313 195 2
+    Credits.nil (by decide +kernel)
+
+theorem q36 : Claim 2417851639440398941683733 152 :=
+  Meter.certified 2417851639440398941683733 152 2
+    Credits.nil (by decide +kernel)
+
+theorem q3332 : Claim 10141204801825835669370462797861 150 :=
+  Meter.certified 10141204801825835669370462797861 150 2
+    Credits.nil (by decide +kernel)
+
+theorem q1766 : Claim 2535301200456459247196104032261 154 :=
+  Meter.certified 2535301200456459247196104032261 154 2
+    Credits.nil (by decide +kernel)
+
+theorem q2083 : Claim 2596148429267413814757829373857797 151 :=
+  Meter.certified 2596148429267413814757829373857797 151 2
+    Credits.nil (by decide +kernel)
+
+theorem q1975 : Claim 532163627843589 152 :=
+  Meter.certified 532163627843589 152 2
+    Credits.nil (by decide +kernel)
+
+theorem q385 : Claim 1393796574908163948763834031450135210229761 151 :=
+  Meter.certified 1393796574908163948763834031450135210229761 151 2
+    Credits.nil (by decide +kernel)
+
+theorem q1611 : Claim 449700255760645 116 :=
+  Meter.certified 449700255760645 116 2
+    Credits.nil (by decide +kernel)
+
+theorem q2831 : Claim 2787593149816327895109816423495055850864641 153 :=
+  Meter.certified 2787593149816327895109816423495055850864641 153 2
+    Credits.nil (by decide +kernel)
+
+theorem q773 : Claim 5192296860952679267900526526758913 194 :=
+  Meter.certified 5192296860952679267900526526758913 194 2
+    Credits.nil (by decide +kernel)
+
+theorem q2621 : Claim 2787593149816327892691964784512053746335813 151 :=
+  Meter.certified 2787593149816327892691964784512053746335813 151 2
+    Credits.nil (by decide +kernel)
+
+theorem q2103 : Claim 20284885483730241606709514600517 155 :=
+  Meter.certified 20284885483730241606709514600517 155 1
+    Credits.nil (by decide +kernel)
+
+theorem q3148 : Claim 12089258196287682070446081 153 :=
+  Meter.certified 12089258196287682070446081 153 1
+    Credits.nil (by decide +kernel)
+
+theorem q2359 : Claim 985162418487397 152 :=
+  Meter.certified 985162418487397 152 1
+    Credits.nil (by decide +kernel)
+
+theorem q2077 : Claim 18506979718727685 151 :=
+  Meter.certified 18506979718727685 151 1
+    Credits.nil (by decide +kernel)
+
+theorem q1897 : Claim 494230476685349 115 :=
+  Meter.certified 494230476685349 115 2
+    Credits.nil (by decide +kernel)
+
+theorem q3038 : Claim 3022314549179749966544897 114 :=
+  Meter.certified 3022314549179749966544897 114 2
+    Credits.nil (by decide +kernel)
+
+theorem q1194 : Claim 37778932291766696546325 84 :=
+  Meter.certified 37778932291766696546325 84 2
+    Credits.nil (by decide +kernel)
+
+theorem q2570 : Claim 5192296858534827628952708794310661 150 :=
+  Meter.certified 5192296858534827628952708794310661 150 1
+    Credits.nil (by decide +kernel)
+
+theorem q3026 : Claim 633827717965754088439454629889 154 :=
+  Meter.certified 633827717965754088439454629889 154 2
+    Credits.nil (by decide +kernel)
+
+theorem q1423 : Claim 1298074214634002055460015900196885 153 :=
+  Meter.certified 1298074214634002055460015900196885 153 2
+    Credits.nil (by decide +kernel)
+
+theorem q753 : Claim 87112285931762724944554109633112657887233 194 :=
+  Meter.certified 87112285931762724944554109633112657887233 194 2
+    Credits.nil (by decide +kernel)
+
+theorem q1049 : Claim 618970019643112349914628149 154 :=
+  Meter.certified 618970019643112349914628149 154 2
+    Credits.nil (by decide +kernel)
+
+theorem q1365 : Claim 20282409603651670848358739607605 118 :=
+  Meter.certified 20282409603651670848358739607605 118 2
+    Credits.nil (by decide +kernel)
+
+theorem q3505 : Claim 1153343717072044045 152 :=
+  Meter.certified 1153343717072044045 152 2
+    Credits.nil (by decide +kernel)
+
+theorem q2811 : Claim 2417851927635590721323009 153 :=
+  Meter.certified 2417851927635590721323009 153 1
+    Credits.nil (by decide +kernel)
+
+theorem q1682 : Claim 10384593717069655257509593402574853 114 :=
+  Meter.certified 10384593717069655257509593402574853 114 1
+    Credits.nil (by decide +kernel)
+
+theorem q3297 : Claim 1180592078114315567109 150 :=
+  Meter.certified 1180592078114315567109 150 1
+    Credits.nil (by decide +kernel)
+
+theorem q886 : Claim 649037107316853453997320599241229 110 :=
+  Meter.certified 649037107316853453997320599241229 110 1
+    Credits.nil (by decide +kernel)
+
+theorem q1878 : Claim 649037107316853454058893250396437 112 :=
+  Meter.certified 649037107316853454058893250396437 112 1
+    Credits.nil (by decide +kernel)
+
+theorem q1928 : Claim 41538374868278621028736551843012645 114 :=
+  Meter.certified 41538374868278621028736551843012645 114 1
+    Credits.nil (by decide +kernel)
+
+theorem q3477 : Claim 664613997892533494316051656928657421 152 :=
+  Meter.certified 664613997892533494316051656928657421 152 1
+    Credits.nil (by decide +kernel)
+
+theorem q588 : Claim 90387503713376697209098250129277714433 151 :=
+  Meter.certified 90387503713376697209098250129277714433 151 1
+    Credits.nil (by decide +kernel)
+
+theorem q2181 : Claim 20769189910019389085304747580211205 153 :=
+  Meter.certified 20769189910019389085304747580211205 153 1
+    Credits.nil (by decide +kernel)
+
+theorem q1503 : Claim 649037107316853454006116692263175 112 :=
+  Meter.certified 649037107316853454006116692263175 112 1
+    Credits.nil (by decide +kernel)
+
+theorem q477 : Claim 3626778035445411675668481 151 :=
+  Meter.certified 3626778035445411675668481 151 1
+    Credits.nil (by decide +kernel)
+
+theorem q2318 : Claim 5444517872002666015642223542626049589253 151 :=
+  Meter.certified 5444517872002666015642223542626049589253 151 1
+    Credits.nil (by decide +kernel)
+
+theorem q1287 : Claim 20769187434139310514561789967998997 113 :=
+  Meter.certified 20769187434139310514561789967998997 113 1
+    Credits.nil (by decide +kernel)
+
+theorem q847 : Claim 1208925820037391395586093 112 :=
+  Meter.certified 1208925820037391395586093 112 1
+    Credits.nil (by decide +kernel)
+
+theorem q615 : Claim 5529588462465252449131476740796699377665 151 :=
+  Meter.certified 5529588462465252449131476740796699377665 151 1
+    Credits.nil (by decide +kernel)
+
+theorem q3109 : Claim 1361129467683756271705137799830284795905 153 :=
+  Meter.certified 1361129467683756271705137799830284795905 153 1
+    Credits.nil (by decide +kernel)
+
+theorem q1236 : Claim 5316911983139663491615654851635052565 113 :=
+  Meter.certified 5316911983139663491615654851635052565 113 1
+    Credits.nil (by decide +kernel)
+
+theorem q1727 : Claim 2658455991725783176538341088748896261 112 :=
+  Meter.certified 2658455991725783176538341088748896261 112 1
+    Credits.nil (by decide +kernel)
+
+theorem q453 : Claim 3626777531042253410144257 151 :=
+  Meter.certified 3626777531042253410144257 151 1
+    Credits.nil (by decide +kernel)
+
+theorem q328 : Claim 649037109734705092971526610749441 151 :=
+  Meter.certified 649037109734705092971526610749441 151 1
+    Credits.nil (by decide +kernel)
+
+theorem q2498 : Claim 87112285941901451448449735136735932710949 113 :=
+  Meter.certified 87112285941901451448449735136735932710949 113 0
+    Credits.nil (by decide +kernel)
+
+end OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Packed.Sprout

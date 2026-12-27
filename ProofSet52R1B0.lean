@@ -1,0 +1,30 @@
+-- Credit: @mk1over137-source
+-- ORCID iD: https://orcid.org/0009-0008-0270-2045
+-- With Codex assistance. The target statement is by @cenyejinxi for OEIS A294249.
+module
+
+public import ForkTape
+public import ProofSet52R0B1
+public import ProofSet52R0B2
+public import ProofSet52R0B3
+public import ProofSet52R0B4
+public import ForkNumerals
+
+@[expose] public section
+
+
+namespace OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Packed.ProofSet52
+
+theorem q3423 : Claim 268280837195913 78 :=
+  Meter.Fork.certified 268280837195913 78 2
+    (forkSlots% "B2hg8iBDshggiBshggyBFqhg8pBHshg8hBohgwxBshggqBAJqhgohB2hg8a2hg8aLqhggqBNqhgoxBqhg05BPqhg0hBkhgohBmhgkhBshgkhBshgkxBshggqBshgwpBmhgwxBshg8pBRuhgo5BshggiBqhg0hBqhggqBshggyBuhgoqBTshggiBshggyB2hg8iB2hg8iB2hg8iBVqhggqB2hg8a2hg8aXqhggiB")
+    (forkSplits% "ABA1gMhoDi4DlgEnoErwEsoHugIvgJwgKy4K14R-oSmxSp5SqhTrpcshduhevhfw5fAggg0jkxomggggw8ggggggggkxoGB3gGAjoFkwRAggg6joix0ggggg8hgggggggyokFB3gGAmoRAggg0jkxoyggggg8ggggggggkxoSB3gEAooFpgRqwRAogg6joixkggkgg8hgggggggyokBB3gGAtoRAggw6joixkggggo8hgggggggyokBB3gGAxoRAggg+hoixkggggg+hgggggggyokBB2gKAzgF0oRAgggglggogwgggwjgggghggggpkCB0gmsgRwgM2wF34F4gG5wG6wH7wI8oQ94Q+ohBAgggohyokhwgggooggggwgggoixEB4gCAghFhpFixFjpRkxRl5RAggg0jkxoiwgggw8gggggiggkxoCB3gGAnpFoxRAkgg6joixkggggg8hgghggggyokBB3gGAtpRAggo6joixkggggg8hggggiggyokBB3gGAxpRA")
+    (Credits.cons q3422 Credits.nil) (by decide +kernel)
+
+theorem q3308 : Claim 264982302312585 78 :=
+  Meter.Fork.certified 264982302312585 78 2
+    (forkSlots% "B2hg8a2hg8SDwhgoashggiBshg8ZqhgwhBwhgwZwhg8Zwhgsawhgoawhg8ZwhgoaA2hg8S2hg8S2hg8S2hg8SFqhggqBHohg8Zmhg8Zohg8pBohg8pBJwhgoiBuhgsashg8hBqhgwpBwhgwpBwhg8hBwhgsiBwhg8pBLwhgoiBuhgsashg8hBqhgwpBwhgwpBwhg8hBwhgsiBwhg8pB2hg8a2hg8a2hg8S2hg8S2hg8S2hg8SqhgkiB")
+    (forkSplits% "Azos9hwkivvgggw4jgkxoiggpk2eA3gGhgDigEjoEuwEu4EvgHw4Hx4Iy4JypKzwK1gRugS6oSjxSs5StxcupdvpewpfxhgBAgggiggggpgggggvggggggggoixEB1gmy8MAk4ElgFmoFnwFooGpgHqgIrgJsoQtwhBAggw6joixkggggo8hgggggggyokBB3gGA0oRAggw4goixkggggowhgggigggyokBB5gCA24E3gF44R5gSAgggigggkhwggggvggggwgggoixEB1goykRA74E8gF9oF+wF-oGghHhhIipQAgggigggkhghgggvggggghggoixEB1goykRAk5ElhFmpFnxFopGphHqhIrpQA")
+    (Credits.cons q3305 (Credits.cons q3306 (Credits.cons q3307 Credits.nil))) (by decide +kernel)
+
+end OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Packed.ProofSet52

@@ -1,0 +1,1645 @@
+-- Credit: @mk1over137-source
+-- ORCID iD: https://orcid.org/0009-0008-0270-2045
+-- With Codex assistance. The target statement is by @cenyejinxi for OEIS A294249.
+module
+
+public import ForkTape
+
+@[expose] public section
+
+
+namespace OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Packed.Spine448
+
+theorem q1859 : Claim 1298074214633706907345929338093653 102 :=
+  certified_cascade 1298074214633706907345929338093653 102 2
+    Credits.nil (by decide +kernel)
+
+theorem q9148 : Claim 618970019643780852984315905 138 :=
+  certified_cascade 618970019643780852984315905 138 2
+    Credits.nil (by decide +kernel)
+
+theorem q8768 : Claim 2515682604351745 133 :=
+  certified_cascade 2515682604351745 133 1
+    Credits.nil (by decide +kernel)
+
+theorem q6725 : Claim 38685626227914424195219497 139 :=
+  certified_cascade 38685626227914424195219497 139 1
+    Credits.nil (by decide +kernel)
+
+theorem q1715 : Claim 228698418577461 139 :=
+  certified_cascade 228698418577461 139 2
+    Credits.nil (by decide +kernel)
+
+theorem q6373 : Claim 263882790666277 136 :=
+  certified_cascade 263882790666277 136 2
+    Credits.nil (by decide +kernel)
+
+theorem q7839 : Claim 19342813114089153492944905 101 :=
+  certified_cascade 19342813114089153492944905 101 2
+    Credits.nil (by decide +kernel)
+
+theorem q2792 : Claim 40564819207303341059000735105053 139 :=
+  certified_cascade 40564819207303341059000735105053 139 2
+    Credits.nil (by decide +kernel)
+
+theorem q12653 : Claim 527765581334665 98 :=
+  certified_cascade 527765581334665 98 1
+    Credits.nil (by decide +kernel)
+
+theorem q6195 : Claim 246290604624165 102 :=
+  certified_cascade 246290604624165 102 1
+    Credits.nil (by decide +kernel)
+
+theorem q7959 : Claim 348449143727040986586495598256558692106249 137 :=
+  certified_cascade 348449143727040986586495598256558692106249 137 1
+    Credits.nil (by decide +kernel)
+
+theorem q15305 : Claim 317067392561968238412817235969 174 :=
+  certified_cascade 317067392561968238412817235969 174 2
+    Credits.nil (by decide +kernel)
+
+theorem q16635 : Claim 680564733841896269739863261136075882497 174 :=
+  certified_cascade 680564733841896269739863261136075882497 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q3432 : Claim 224300372066629 102 :=
+  certified_cascade 224300372066629 102 1
+    Credits.nil (by decide +kernel)
+
+theorem q11305 : Claim 2475880078571816080960913537 137 :=
+  certified_cascade 2475880078571816080960913537 137 1
+    Credits.nil (by decide +kernel)
+
+theorem q12024 : Claim 170141183462964454623372109438710185985 177 :=
+  certified_cascade 170141183462964454623372109438710185985 177 1
+    Credits.nil (by decide +kernel)
+
+theorem q18887 : Claim 170141183460469231731687532415376424961 174 :=
+  certified_cascade 170141183460469231731687532415376424961 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q5947 : Claim 40564819207307952745019162492933 177 :=
+  certified_cascade 40564819207307952745019162492933 177 1
+    Credits.nil (by decide +kernel)
+
+theorem q5729 : Claim 2596148429267413814480752443658245 135 :=
+  certified_cascade 2596148429267413814480752443658245 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q3040 : Claim 38685626227896832009175061 138 :=
+  certified_cascade 38685626227896832009175061 138 1
+    Credits.nil (by decide +kernel)
+
+theorem q3037 : Claim 2596148429268594406097071808446485 138 :=
+  certified_cascade 2596148429268594406097071808446485 138 1
+    Credits.nil (by decide +kernel)
+
+theorem q8956 : Claim 629850352019468090626539585 105 :=
+  certified_cascade 629850352019468090626539585 105 1
+    Credits.nil (by decide +kernel)
+
+theorem q16576 : Claim 170141183460474067434965973338815463433 174 :=
+  certified_cascade 170141183460474067434965973338815463433 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q10747 : Claim 10384593717069655257307283263094801 132 :=
+  certified_cascade 10384593717069655257307283263094801 132 1
+    Credits.nil (by decide +kernel)
+
+theorem q15081 : Claim 154742504911450988594855945 136 :=
+  certified_cascade 154742504911450988594855945 136 1
+    Credits.nil (by decide +kernel)
+
+theorem q3497 : Claim 2417851639453558721478725 102 :=
+  certified_cascade 2417851639453558721478725 102 1
+    Credits.nil (by decide +kernel)
+
+theorem q11736 : Claim 636301180192685676802428895233 178 :=
+  certified_cascade 636301180192685676802428895233 178 1
+    Credits.nil (by decide +kernel)
+
+theorem q19404 : Claim 2787593149816961717992078899010491958427649 175 :=
+  certified_cascade 2787593149816961717992078899010491958427649 175 1
+    Credits.nil (by decide +kernel)
+
+theorem q6345 : Claim 259484744155141 136 :=
+  certified_cascade 259484744155141 136 1
+    Credits.nil (by decide +kernel)
+
+theorem q2301 : Claim 81129638414606681909231699886101 104 :=
+  certified_cascade 81129638414606681909231699886101 104 1
+    Credits.nil (by decide +kernel)
+
+theorem q16700 : Claim 2722258935368823018998737787102458544129 174 :=
+  certified_cascade 2722258935368823018998737787102458544129 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q3377 : Claim 9444733190039662494981 71 :=
+  certified_cascade 9444733190039662494981 71 1
+    Credits.nil (by decide +kernel)
+
+theorem q18834 : Claim 21267647932558653966461124070852263945 174 :=
+  certified_cascade 21267647932558653966461124070852263945 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q8762 : Claim 36292679809634305 133 :=
+  certified_cascade 36292679809634305 133 1
+    Credits.nil (by decide +kernel)
+
+theorem q15345 : Claim 464227514732800455366148097 135 :=
+  certified_cascade 464227514732800455366148097 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q7464 : Claim 77371252455600149971861513 138 :=
+  certified_cascade 77371252455600149971861513 138 1
+    Credits.nil (by decide +kernel)
+
+theorem q16699 : Claim 4083388403051338932812950836554632265729 174 :=
+  certified_cascade 4083388403051338932812950836554632265729 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q7854 : Claim 324518553658426727029446625199241 101 :=
+  certified_cascade 324518553658426727029446625199241 101 1
+    Credits.nil (by decide +kernel)
+
+theorem q5650 : Claim 162259276829213363607082289332485 135 :=
+  certified_cascade 162259276829213363607082289332485 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q8526 : Claim 164489469331579364874129409 71 :=
+  certified_cascade 164489469331579364874129409 71 1
+    Credits.nil (by decide +kernel)
+
+theorem q13936 : Claim 9444733176846328266753 174 :=
+  certified_cascade 9444733176846328266753 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q18833 : Claim 21267647933796594005746504345751388161 174 :=
+  certified_cascade 21267647933796594005746504345751388161 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q4588 : Claim 340282366921557433483017508675450306629 140 :=
+  certified_cascade 340282366921557433483017508675450306629 140 1
+    Credits.nil (by decide +kernel)
+
+theorem q10073 : Claim 309485009830598558584144385 132 :=
+  certified_cascade 309485009830598558584144385 132 1
+    Credits.nil (by decide +kernel)
+
+theorem q17369 : Claim 20282409603651670639451530330249 132 :=
+  certified_cascade 20282409603651670639451530330249 132 1
+    Credits.nil (by decide +kernel)
+
+theorem q12488 : Claim 492581209243753 136 :=
+  certified_cascade 492581209243753 136 1
+    Credits.nil (by decide +kernel)
+
+theorem q2078 : Claim 213580133695637 101 :=
+  certified_cascade 213580133695637 101 1
+    Credits.nil (by decide +kernel)
+
+theorem q4162 : Claim 247115238342693 101 :=
+  certified_cascade 247115238342693 101 1
+    Credits.nil (by decide +kernel)
+
+theorem q7382 : Claim 264432546480265 102 :=
+  certified_cascade 264432546480265 102 1
+    Credits.nil (by decide +kernel)
+
+theorem q8952 : Claim 628641426199853495811571777 105 :=
+  certified_cascade 628641426199853495811571777 105 1
+    Credits.nil (by decide +kernel)
+
+theorem q17589 : Claim 81129638414606681906929597416009 97 :=
+  certified_cascade 81129638414606681906929597416009 97 1
+    Credits.nil (by decide +kernel)
+
+theorem q1214 : Claim 590296021464971739139 175 :=
+  certified_cascade 590296021464971739139 175 1
+    Credits.nil (by decide +kernel)
+
+theorem q1216 : Claim 37778932074065541726211 175 :=
+  certified_cascade 37778932074065541726211 175 1
+    Credits.nil (by decide +kernel)
+
+theorem q13660 : Claim 576671858535972869 174 :=
+  certified_cascade 576671858535972869 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q18812 : Claim 5316911983139663491615439347387465737 174 :=
+  certified_cascade 5316911983139663491615439347387465737 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q3015 : Claim 215504279044119 138 :=
+  certified_cascade 215504279044119 138 1
+    Credits.nil (by decide +kernel)
+
+theorem q4762 : Claim 324519172628446369684399702671493 138 :=
+  certified_cascade 324519172628446369684399702671493 138 1
+    Credits.nil (by decide +kernel)
+
+theorem q5820 : Claim 87112285931760246646623899718174380130309 135 :=
+  certified_cascade 87112285931760246646623899718174380130309 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q8002 : Claim 77371252455600149971861509 135 :=
+  certified_cascade 77371252455600149971861509 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q9535 : Claim 10384594336044397266480290357837825 137 :=
+  certified_cascade 10384594336044397266480290357837825 137 1
+    Credits.nil (by decide +kernel)
+
+theorem q10310 : Claim 348170636049261691943256065 132 :=
+  certified_cascade 348170636049261691943256065 132 1
+    Credits.nil (by decide +kernel)
+
+theorem q11864 : Claim 2475880078625014851559231489 135 :=
+  certified_cascade 2475880078625014851559231489 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q13496 : Claim 108297497289435137 131 :=
+  certified_cascade 108297497289435137 131 1
+    Credits.nil (by decide +kernel)
+
+theorem q15688 : Claim 773712524553872845207240705 138 :=
+  certified_cascade 773712524553872845207240705 138 1
+    Credits.nil (by decide +kernel)
+
+theorem q18284 : Claim 31153781151208965771394084207919121 131 :=
+  certified_cascade 31153781151208965771394084207919121 131 1
+    Credits.nil (by decide +kernel)
+
+theorem q1664 : Claim 162259276829803659413042948472885 101 :=
+  certified_cascade 162259276829803659413042948472885 101 1
+    Credits.nil (by decide +kernel)
+
+theorem q2503 : Claim 246290604622485 102 :=
+  certified_cascade 246290604622485 102 1
+    Credits.nil (by decide +kernel)
+
+theorem q3579 : Claim 2658455991569831745807838420933017605 100 :=
+  certified_cascade 2658455991569831745807838420933017605 100 1
+    Credits.nil (by decide +kernel)
+
+theorem q5673 : Claim 649037107316853453777418273686629 95 :=
+  certified_cascade 649037107316853453777418273686629 95 1
+    Credits.nil (by decide +kernel)
+
+theorem q7126 : Claim 9223618327492952137 102 :=
+  certified_cascade 9223618327492952137 102 1
+    Credits.nil (by decide +kernel)
+
+theorem q8157 : Claim 264982302294161 101 :=
+  certified_cascade 264982302294161 101 1
+    Credits.nil (by decide +kernel)
+
+theorem q9259 : Claim 720519788490565278729502721 104 :=
+  certified_cascade 720519788490565278729502721 104 1
+    Credits.nil (by decide +kernel)
+
+theorem q12876 : Claim 1055668601618705 96 :=
+  certified_cascade 1055668601618705 96 1
+    Credits.nil (by decide +kernel)
+
+theorem q2004 : Claim 5192296858544272361707341852180565 101 :=
+  certified_cascade 5192296858544272361707341852180565 101 1
+    Credits.nil (by decide +kernel)
+
+theorem q3920 : Claim 6044629098294147710713861 99 :=
+  certified_cascade 6044629098294147710713861 99 1
+    Credits.nil (by decide +kernel)
+
+theorem q4802 : Claim 1237940039285872856108367877 178 :=
+  certified_cascade 1237940039285872856108367877 178 1
+    Credits.nil (by decide +kernel)
+
+theorem q12068 : Claim 638777060271256450546366676993 176 :=
+  certified_cascade 638777060271256450546366676993 176 1
+    Credits.nil (by decide +kernel)
+
+theorem q13771 : Claim 81129638414611293592913665196033 174 :=
+  certified_cascade 81129638414611293592913665196033 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q16274 : Claim 166153499473119206479669858412789769 174 :=
+  certified_cascade 166153499473119206479669858412789769 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q19003 : Claim 5444517870736253355453279310323782778881 174 :=
+  certified_cascade 5444517870736253355453279310323782778881 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q2672 : Claim 10141204801835058795116712951829 139 :=
+  certified_cascade 10141204801835058795116712951829 139 1
+    Credits.nil (by decide +kernel)
+
+theorem q4759 : Claim 618970019645153043495781381 138 :=
+  certified_cascade 618970019645153043495781381 138 1
+    Credits.nil (by decide +kernel)
+
+theorem q6046 : Claim 255086697644067 135 :=
+  certified_cascade 255086697644067 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q8727 : Claim 4835703278722949245304833 133 :=
+  certified_cascade 4835703278722949245304833 133 1
+    Credits.nil (by decide +kernel)
+
+theorem q9743 : Claim 340282366922253774755115570264453152769 135 :=
+  certified_cascade 340282366922253774755115570264453152769 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q10731 : Claim 5192296858534827628776786933866497 132 :=
+  certified_cascade 5192296858534827628776786933866497 132 1
+    Credits.nil (by decide +kernel)
+
+theorem q11429 : Claim 162261752709291934644709017780353 136 :=
+  certified_cascade 162261752709291934644709017780353 136 1
+    Credits.nil (by decide +kernel)
+
+theorem q12833 : Claim 774056185954417 134 :=
+  certified_cascade 774056185954417 134 1
+    Credits.nil (by decide +kernel)
+
+theorem q13580 : Claim 154742505055007624763805697 130 :=
+  certified_cascade 154742505055007624763805697 130 1
+    Credits.nil (by decide +kernel)
+
+theorem q15224 : Claim 1431368170423936447131156481 135 :=
+  certified_cascade 1431368170423936447131156481 135 1
+    Credits.nil (by decide +kernel)
+
+theorem q16917 : Claim 2787593149817595543292193013693648123986057 137 :=
+  certified_cascade 2787593149817595543292193013693648123986057 137 1
+    Credits.nil (by decide +kernel)
+
+theorem q1201 : Claim 72268700270465027 175 :=
+  certified_cascade 72268700270465027 175 1
+    Credits.nil (by decide +kernel)
+
+theorem q15914 : Claim 5387515050970119282655297011713 174 :=
+  certified_cascade 5387515050970119282655297011713 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q2554 : Claim 154742504910883640594924821 103 :=
+  certified_cascade 154742504910883640594924821 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q5359 : Claim 19493928841503598744436741 99 :=
+  certified_cascade 19493928841503598744436741 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q7106 : Claim 1372190511468617 102 :=
+  certified_cascade 1372190511468617 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q8047 : Claim 263882790666633 100 :=
+  certified_cascade 263882790666633 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q9208 : Claim 696341272100524632488017921 103 :=
+  certified_cascade 696341272100524632488017921 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q11239 : Claim 170141183462945111810258556846891598401 103 :=
+  certified_cascade 170141183462945111810258556846891598401 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q3974 : Claim 21267647932563489669739591383509893125 136 :=
+  certified_cascade 21267647932563489669739591383509893125 136 1
+    Credits.nil (by decide +kernel)
+
+theorem q17696 : Claim 162259276829213363607082289333257 132 :=
+  certified_cascade 162259276829213363607082289333257 132 1
+    Credits.nil (by decide +kernel)
+
+theorem q12400 : Claim 20769345890465519634628996048617473 175 :=
+  certified_cascade 20769345890465519634628996048617473 175 1
+    Credits.nil (by decide +kernel)
+
+theorem q15296 : Claim 154742504910888038641434629 174 :=
+  certified_cascade 154742504910888038641434629 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q18678 : Claim 664614314805107993509465010552700929 174 :=
+  certified_cascade 664614314805107993509465010552700929 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q1521 : Claim 30423614405477505847027109462029 138 :=
+  certified_cascade 30423614405477505847027109462029 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q4475 : Claim 1329227995785218104358957008178642949 136 :=
+  certified_cascade 1329227995785218104358957008178642949 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q5463 : Claim 193428131138569366371565573 138 :=
+  certified_cascade 193428131138569366371565573 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q9981 : Claim 809240558043177 132 :=
+  certified_cascade 809240558043177 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q11205 : Claim 2475880078643038046161747969 136 :=
+  certified_cascade 2475880078643038046161747969 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q12982 : Claim 1337006139375729 131 :=
+  certified_cascade 1337006139375729 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q15567 : Claim 680564733842495896946392135898427817985 137 :=
+  certified_cascade 680564733842495896946392135898427817985 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q11956 : Claim 2537777080535318005025588903937 177 :=
+  certified_cascade 2537777080535318005025588903937 177 1
+    Credits.nil (by decide +kernel)
+
+theorem q16664 : Claim 1361129467683869910732181645234077171713 174 :=
+  certified_cascade 1361129467683869910732181645234077171713 174 1
+    Credits.nil (by decide +kernel)
+
+theorem q12387 : Claim 170141183618925556760216190009741410305 175 :=
+  certified_cascade 170141183618925556760216190009741410305 175 0
+    Credits.nil (by decide +kernel)
+
+theorem q7 : Claim 213580133695511 97 :=
+  certified_cascade 213580133695511 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q144 : Claim 211106232533051 136 :=
+  certified_cascade 211106232533051 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q233 : Claim 216054034858059 99 :=
+  certified_cascade 216054034858059 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q545 : Claim 229797930205731 99 :=
+  certified_cascade 229797930205731 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q813 : Claim 162259276829213363620276428865667 135 :=
+  certified_cascade 162259276829213363620276428865667 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q1282 : Claim 2596148429267413814476354397143213 100 :=
+  certified_cascade 2596148429267413814476354397143213 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q1651 : Claim 212205744160949 100 :=
+  certified_cascade 212205744160949 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q2030 : Claim 213855011602455 101 :=
+  certified_cascade 213855011602455 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q2360 : Claim 1393796574908163946345982392254102727819285 99 :=
+  certified_cascade 1393796574908163946345982392254102727819285 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q2715 : Claim 40564819207303341063398781617173 103 :=
+  certified_cascade 40564819207303341063398781617173 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q3144 : Claim 221001837183061 101 :=
+  certified_cascade 221001837183061 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q3335 : Claim 224300372099717 69 :=
+  certified_cascade 224300372099717 69 0
+    Credits.nil (by decide +kernel)
+
+theorem q3565 : Claim 5192296858534827628754796701286917 100 :=
+  certified_cascade 5192296858534827628754796701286917 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q3971 : Claim 2787593149816327892691964784303146537058309 136 :=
+  certified_cascade 2787593149816327892691964784303146537058309 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q4306 : Claim 2535301200456459053682057543685 137 :=
+  certified_cascade 2535301200456459053682057543685 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q4953 : Claim 22817710804108129455639076274181 138 :=
+  certified_cascade 22817710804108129455639076274181 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q5447 : Claim 154742504910901232780969221 101 :=
+  certified_cascade 154742504910901232780969221 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q5844 : Claim 1045347431181122959759486794242047933939717 135 :=
+  certified_cascade 1045347431181122959759486794242047933939717 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q6228 : Claim 248764505784357 100 :=
+  certified_cascade 248764505784357 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q6620 : Claim 649037107316853453812602645774633 103 :=
+  certified_cascade 649037107316853453812602645774633 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q6927 : Claim 324518553658426727029721503105097 103 :=
+  certified_cascade 324518553658426727029721503105097 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q7207 : Claim 266081813921929 101 :=
+  certified_cascade 266081813921929 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q7484 : Claim 77371252455600149971861769 104 :=
+  certified_cascade 77371252455600149971861769 104 0
+    Credits.nil (by decide +kernel)
+
+theorem q7815 : Claim 1208925819861469535142025 97 :=
+  certified_cascade 1208925819861469535142025 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q8227 : Claim 604462910352672354730257 71 :=
+  certified_cascade 604462910352672354730257 71 0
+    Credits.nil (by decide +kernel)
+
+theorem q8712 : Claim 19342813114100148609220609 133 :=
+  certified_cascade 19342813114100148609220609 133 0
+    Credits.nil (by decide +kernel)
+
+theorem q9139 : Claim 928455029464562971755675649 138 :=
+  certified_cascade 928455029464562971755675649 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q9582 : Claim 1240357890924855823853158689 102 :=
+  certified_cascade 1240357890924855823853158689 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q10297 : Claim 19342813114083655934803969 132 :=
+  certified_cascade 19342813114083655934803969 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q10683 : Claim 324518553658426727029446625199617 132 :=
+  certified_cascade 324518553658426727029446625199617 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q11200 : Claim 21267647935039369748310351933308141569 136 :=
+  certified_cascade 21267647935039369748310351933308141569 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q11631 : Claim 5316911986236931441468119292951134209 138 :=
+  certified_cascade 5316911986236931441468119292951134209 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q12274 : Claim 158456325028528903885506478083 176 :=
+  certified_cascade 158456325028528903885506478083 176 0
+    Credits.nil (by decide +kernel)
+
+theorem q12607 : Claim 497254133661769 97 :=
+  certified_cascade 497254133661769 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q13220 : Claim 8092405580431489 131 :=
+  certified_cascade 8092405580431489 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q14529 : Claim 9671406557146006694133769 131 :=
+  certified_cascade 9671406557146006694133769 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q14868 : Claim 38685626228443289288179745 130 :=
+  certified_cascade 38685626228443289288179745 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q15339 : Claim 10141669029340567449479038369793 135 :=
+  certified_cascade 10141669029340567449479038369793 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q15721 : Claim 1361129467684372823873141348563209420801 137 :=
+  certified_cascade 1361129467684372823873141348563209420801 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q16981 : Claim 650304757917081683178914976891145 136 :=
+  certified_cascade 650304757917081683178914976891145 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q17728 : Claim 486777830487640090385840263398657 131 :=
+  certified_cascade 486777830487640090385840263398657 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q30 : Claim 40564819207303341067796828127367 98 :=
+  certified_cascade 40564819207303341067796828127367 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q82 : Claim 4722366693976414617607 133 :=
+  certified_cascade 4722366693976414617607 133 0
+    Credits.nil (by decide +kernel)
+
+theorem q152 : Claim 10384593717069655257272373768880299 63 :=
+  certified_cascade 10384593717069655257272373768880299 63 0
+    Credits.nil (by decide +kernel)
+
+theorem q214 : Claim 348449143727040986586495598221305600540715 97 :=
+  certified_cascade 348449143727040986586495598221305600540715 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q298 : Claim 2596148429269774997722187266261003 97 :=
+  certified_cascade 2596148429269774997722187266261003 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q382 : Claim 15211807202738753029066670997515 136 :=
+  certified_cascade 15211807202738753029066670997515 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q434 : Claim 20769187434139310514333091549429771 135 :=
+  certified_cascade 20769187434139310514333091549429771 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q533 : Claim 166153499473114484113204580953628835 61 :=
+  certified_cascade 166153499473114484113204580953628835 61 0
+    Credits.nil (by decide +kernel)
+
+theorem q616 : Claim 9671406557150129862737987 98 :=
+  certified_cascade 9671406557150129862737987 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q678 : Claim 664613997892457936452136626605391875 97 :=
+  certified_cascade 664613997892457936452136626605391875 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q763 : Claim 1180591849416098316291 135 :=
+  certified_cascade 1180591849416098316291 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q808 : Claim 43556142965880123323311949979999109382147 135 :=
+  certified_cascade 43556142965880123323311949979999109382147 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q933 : Claim 18889466177771332960259 133 :=
+  certified_cascade 18889466177771332960259 133 0
+    Credits.nil (by decide +kernel)
+
+theorem q1000 : Claim 1242775742564050997342109699 135 :=
+  certified_cascade 1242775742564050997342109699 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q1072 : Claim 40564819207303341340475711815699 134 :=
+  certified_cascade 40564819207303341340475711815699 134 0
+    Credits.nil (by decide +kernel)
+
+theorem q1167 : Claim 664613997892495715383977593534414851 175 :=
+  certified_cascade 664613997892495715383977593534414851 175 0
+    Credits.nil (by decide +kernel)
+
+theorem q1311 : Claim 9444733176854112895021 98 :=
+  certified_cascade 9444733176854112895021 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q1383 : Claim 302231455119299011674125 96 :=
+  certified_cascade 302231455119299011674125 96 0
+    Credits.nil (by decide +kernel)
+
+theorem q1453 : Claim 2596148429267413814493946583187981 98 :=
+  certified_cascade 2596148429267413814493946583187981 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q1540 : Claim 72268700270477325 136 :=
+  certified_cascade 72268700270477325 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q1585 : Claim 10889035741470030830827987648931405234189 136 :=
+  certified_cascade 10889035741470030830827987648931405234189 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q1689 : Claim 664613997892457936452114636372836405 99 :=
+  certified_cascade 664613997892457936452114636372836405 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q1788 : Claim 1298074214633706907344280070652245 71 :=
+  certified_cascade 1298074214633706907344280070652245 71 0
+    Credits.nil (by decide +kernel)
+
+theorem q1863 : Claim 237494511599701 102 :=
+  certified_cascade 237494511599701 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q1951 : Claim 2306054115450421333 101 :=
+  certified_cascade 2306054115450421333 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q2038 : Claim 38685626227881438846386261 101 :=
+  certified_cascade 38685626227881438846386261 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q2103 : Claim 21267647932558653966461127369252966421 38 :=
+  certified_cascade 21267647932558653966461127369252966421 38 0
+    Credits.nil (by decide +kernel)
+
+theorem q2158 : Claim 324518553667871459963300078419989 69 :=
+  certified_cascade 324518553667871459963300078419989 69 0
+    Credits.nil (by decide +kernel)
+
+theorem q2218 : Claim 2361183459172484644885 67 :=
+  certified_cascade 2361183459172484644885 67 0
+    Credits.nil (by decide +kernel)
+
+theorem q2312 : Claim 288443681407762453 99 :=
+  certified_cascade 288443681407762453 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q2395 : Claim 2361183462453839659029 65 :=
+  certified_cascade 2361183462453839659029 65 0
+    Credits.nil (by decide +kernel)
+
+theorem q2468 : Claim 21778071482940061661655975095539786055701 99 :=
+  certified_cascade 21778071482940061661655975095539786055701 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q2562 : Claim 42535295865272050437832710119321763861 102 :=
+  certified_cascade 42535295865272050437832710119321763861 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q2631 : Claim 2535301200456459014099638943829 139 :=
+  certified_cascade 2535301200456459014099638943829 139 0
+    Credits.nil (by decide +kernel)
+
+theorem q2709 : Claim 40564824043006619521915480440853 103 :=
+  certified_cascade 40564824043006619521915480440853 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q2773 : Claim 332347563765436271567010765805256725 99 :=
+  certified_cascade 332347563765436271567010765805256725 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q2851 : Claim 2658780510123490172534608382813864085 64 :=
+  certified_cascade 2658780510123490172534608382813864085 64 0
+    Credits.nil (by decide +kernel)
+
+theorem q2932 : Claim 696898287454081973172991196249234593546261 98 :=
+  certified_cascade 696898287454081973172991196249234593546261 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q3067 : Claim 19342813114053969120854151 100 :=
+  certified_cascade 19342813114053969120854151 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q3139 : Claim 166153499473114484113196884372230165 64 :=
+  certified_cascade 166153499473114484113196884372230165 64 0
+    Credits.nil (by decide +kernel)
+
+theorem q3232 : Claim 9671406557136935723204773 101 :=
+  certified_cascade 9671406557136935723204773 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q3290 : Claim 174224571863520493293247799225002009559077 98 :=
+  certified_cascade 174224571863520493293247799225002009559077 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q3384 : Claim 10384593717674118167092607617859845 71 :=
+  certified_cascade 10384593717674118167092607617859845 71 0
+    Credits.nil (by decide +kernel)
+
+theorem q3460 : Claim 4722366709386220404741 63 :=
+  certified_cascade 4722366709386220404741 63 0
+    Credits.nil (by decide +kernel)
+
+theorem q3532 : Claim 41538374868354178892194185329246213 100 :=
+  certified_cascade 41538374868354178892194185329246213 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q3616 : Claim 4835703278697110722052101 99 :=
+  certified_cascade 4835703278697110722052101 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q3679 : Claim 38685626227888310794059845 102 :=
+  certified_cascade 38685626227888310794059845 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q3741 : Claim 2596148467955401225394718903369733 98 :=
+  certified_cascade 2596148467955401225394718903369733 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q3815 : Claim 10389664319470568174886881796817157 102 :=
+  certified_cascade 10389664319470568174886881796817157 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q3887 : Claim 77975715365363621533057029 96 :=
+  certified_cascade 77975715365363621533057029 96 0
+    Credits.nil (by decide +kernel)
+
+theorem q3949 : Claim 324518553658500513979353184337925 136 :=
+  certified_cascade 324518553658500513979353184337925 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q4098 : Claim 81129638414606681942079609766181 103 :=
+  certified_cascade 81129638414606681942079609766181 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q4167 : Claim 19342813114082556423176229 101 :=
+  certified_cascade 19342813114082556423176229 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q4260 : Claim 19342813114084755446431813 99 :=
+  certified_cascade 19342813114084755446431813 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q4333 : Claim 302231455167677523296261 96 :=
+  certified_cascade 302231455167677523296261 96 0
+    Credits.nil (by decide +kernel)
+
+theorem q4415 : Claim 5070602400912917852277417443349 137 :=
+  certified_cascade 5070602400912917852277417443349 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q4464 : Claim 680564733841876926926749461154677915653 136 :=
+  certified_cascade 680564733841876926926749461154677915653 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q4574 : Claim 20769188053109330157023228998977605 101 :=
+  certified_cascade 20769188053109330157023228998977605 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q4662 : Claim 10141901143097933449484488933381 139 :=
+  certified_cascade 10141901143097933449484488933381 139 0
+    Credits.nil (by decide +kernel)
+
+theorem q4714 : Claim 332306999565350103596304837399019525 138 :=
+  certified_cascade 332306999565350103596304837399019525 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q4792 : Claim 324519791598466012374537152233733 136 :=
+  certified_cascade 324519791598466012374537152233733 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q4859 : Claim 2535301200458764857108852637703 138 :=
+  certified_cascade 2535301200458764857108852637703 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q4924 : Claim 327053854859473481612012411682821 100 :=
+  certified_cascade 327053854859473481612012411682821 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q4993 : Claim 10387129018272472899316527119990789 136 :=
+  certified_cascade 10387129018272472899316527119990789 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q5073 : Claim 40564819207303341341575223443493 98 :=
+  certified_cascade 40564819207303341341575223443493 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q5165 : Claim 618970019651908442936837125 135 :=
+  certified_cascade 618970019651908442936837125 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q5267 : Claim 906694364922146833039365 135 :=
+  certified_cascade 906694364922146833039365 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q5365 : Claim 324518573001239840848120257708037 99 :=
+  certified_cascade 324518573001239840848120257708037 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q5429 : Claim 664613997931143562679787168010076165 95 :=
+  certified_cascade 664613997931143562679787168010076165 95 0
+    Credits.nil (by decide +kernel)
+
+theorem q5528 : Claim 20282409679209534361105246191653 99 :=
+  certified_cascade 20282409679209534361105246191653 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q5591 : Claim 10425158536276958598119993393553477 93 :=
+  certified_cascade 10425158536276958598119993393553477 93 0
+    Credits.nil (by decide +kernel)
+
+theorem q5695 : Claim 1298074214633706916350929569581061 135 :=
+  certified_cascade 1298074214633706916350929569581061 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q5781 : Claim 20850317072553917196028880554590277 93 :=
+  certified_cascade 20850317072553917196028880554590277 93 0
+    Credits.nil (by decide +kernel)
+
+theorem q5902 : Claim 2787593151114402107325671691429173549597189 95 :=
+  certified_cascade 2787593151114402107325671691429173549597189 95 0
+    Credits.nil (by decide +kernel)
+
+theorem q6037 : Claim 151115727706984063959043 94 :=
+  certified_cascade 151115727706984063959043 94 0
+    Credits.nil (by decide +kernel)
+
+theorem q6117 : Claim 248489627877525 100 :=
+  certified_cascade 248489627877525 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q6185 : Claim 1393796574908163946345982392286830378615077 66 :=
+  certified_cascade 1393796574908163946345982392286830378615077 66 0
+    Credits.nil (by decide +kernel)
+
+theorem q6264 : Claim 1298074214636068090620349509533733 99 :=
+  certified_cascade 1298074214636068090620349509533733 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q6350 : Claim 162259276829213363655460800954437 99 :=
+  certified_cascade 162259276829213363655460800954437 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q6432 : Claim 5070602400912917852277417443335 136 :=
+  certified_cascade 5070602400912917852277417443335 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q6481 : Claim 340282366920938463463374853722641268741 135 :=
+  certified_cascade 340282366920938463463374853722641268741 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q6601 : Claim 5192296858534827628776855653318953 68 :=
+  certified_cascade 5192296858534827628776855653318953 68 0
+    Credits.nil (by decide +kernel)
+
+theorem q6683 : Claim 5192296858544272361742526224269353 100 :=
+  certified_cascade 5192296858544272361742526224269353 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q6771 : Claim 680564733841876926926749461154149433673 68 :=
+  certified_cascade 680564733841876926926749461154149433673 68 0
+    Credits.nil (by decide +kernel)
+
+theorem q6850 : Claim 36893734439097467465 70 :=
+  certified_cascade 36893734439097467465 70 0
+    Credits.nil (by decide +kernel)
+
+theorem q6910 : Claim 147574199156232683593 66 :=
+  certified_cascade 147574199156232683593 66 0
+    Credits.nil (by decide +kernel)
+
+theorem q6989 : Claim 9671554131115917973651529 70 :=
+  certified_cascade 9671554131115917973651529 70 0
+    Credits.nil (by decide +kernel)
+
+theorem q7085 : Claim 5192296858553717094708265514696777 102 :=
+  certified_cascade 5192296858553717094708265514696777 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q7219 : Claim 18889466181102080098313 60 :=
+  certified_cascade 18889466181102080098313 60 0
+    Credits.nil (by decide +kernel)
+
+theorem q7278 : Claim 41538374868278621028492460261646345 98 :=
+  certified_cascade 41538374868278621028492460261646345 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q7365 : Claim 590296074250086252681 66 :=
+  certified_cascade 590296074250086252681 66 0
+    Credits.nil (by decide +kernel)
+
+theorem q7443 : Claim 604462910071747133833225 98 :=
+  certified_cascade 604462910071747133833225 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q7540 : Claim 324518631029679182367912829648905 103 :=
+  certified_cascade 324518631029679182367912829648905 103 0
+    Credits.nil (by decide +kernel)
+
+theorem q7619 : Claim 324518631030859773986431217696777 102 :=
+  certified_cascade 324518631030859773986431217696777 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q7693 : Claim 20769187588881815425040810283894793 100 :=
+  certified_cascade 20769187588881815425040810283894793 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q7794 : Claim 18889466177777775411273 97 :=
+  certified_cascade 18889466177777775411273 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q7883 : Claim 590296056649578709001 137 :=
+  certified_cascade 590296056649578709001 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q8018 : Claim 263882790676617 68 :=
+  certified_cascade 263882790676617 68 0
+    Credits.nil (by decide +kernel)
+
+theorem q8091 : Claim 10384593717069655257324875449108489 96 :=
+  certified_cascade 10384593717069655257324875449108489 96 0
+    Credits.nil (by decide +kernel)
+
+theorem q8172 : Claim 20769187434139310514385868107548945 70 :=
+  certified_cascade 20769187434139310514385868107548945 70 0
+    Credits.nil (by decide +kernel)
+
+theorem q8257 : Claim 5192296858685943356246207766724881 67 :=
+  certified_cascade 5192296858685943356246207766724881 67 0
+    Credits.nil (by decide +kernel)
+
+theorem q8370 : Claim 295148169062680363025 98 :=
+  certified_cascade 295148169062680363025 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q8478 : Claim 154742504913188216966742145 101 :=
+  certified_cascade 154742504913188216966742145 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q8593 : Claim 154744866094177856270630913 98 :=
+  certified_cascade 154744866094177856270630913 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q8688 : Claim 162259276829231810399534510505985 133 :=
+  certified_cascade 162259276829231810399534510505985 133 0
+    Credits.nil (by decide +kernel)
+
+theorem q8813 : Claim 83076750376079000632873065291710497 67 :=
+  certified_cascade 83076750376079000632873065291710497 67 0
+    Credits.nil (by decide +kernel)
+
+theorem q8888 : Claim 2658455992188801765450550548614890049 70 :=
+  certified_cascade 2658455992188801765450550548614890049 70 0
+    Credits.nil (by decide +kernel)
+
+theorem q8986 : Claim 618970020795857932665225281 102 :=
+  certified_cascade 618970020795857932665225281 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q9057 : Claim 618970019714996221115432961 98 :=
+  certified_cascade 618970019714996221115432961 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q9156 : Claim 42535295865813649205020098624206405889 104 :=
+  certified_cascade 42535295865813649205020098624206405889 104 0
+    Credits.nil (by decide +kernel)
+
+theorem q9247 : Claim 2596149144989277958234967356997633 68 :=
+  certified_cascade 2596149144989277958234967356997633 68 0
+    Credits.nil (by decide +kernel)
+
+theorem q9314 : Claim 20769188130556140476120594875678721 102 :=
+  certified_cascade 20769188130556140476120594875678721 102 0
+    Credits.nil (by decide +kernel)
+
+theorem q9399 : Claim 1083197534374954031141355521 138 :=
+  certified_cascade 1083197534374954031141355521 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q9481 : Claim 40233051276793119623335641089 137 :=
+  certified_cascade 40233051276793119623335641089 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q9607 : Claim 20769188672079349799748550820628513 99 :=
+  certified_cascade 20769188672079349799748550820628513 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q9690 : Claim 1237944761652109436222701569 135 :=
+  certified_cascade 1237944761652109436222701569 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q9768 : Claim 3713820117856387115301994497 176 :=
+  certified_cascade 3713820117856387115301994497 176 0
+    Credits.nil (by decide +kernel)
+
+theorem q9833 : Claim 316931992870171432930598977537 133 :=
+  certified_cascade 316931992870171432930598977537 133 0
+    Credits.nil (by decide +kernel)
+
+theorem q9918 : Claim 18542164090830865 95 :=
+  certified_cascade 18542164090830865 95 0
+    Credits.nil (by decide +kernel)
+
+theorem q9973 : Claim 20769187434139310514931225874956321 89 :=
+  certified_cascade 20769187434139310514931225874956321 89 0
+    Credits.nil (by decide +kernel)
+
+theorem q10049 : Claim 633825300114119450638583595265 132 :=
+  certified_cascade 633825300114119450638583595265 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q10131 : Claim 1153167795211665409 132 :=
+  certified_cascade 1153167795211665409 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q10191 : Claim 151115727698127841394697 132 :=
+  certified_cascade 151115727698127841394697 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q10280 : Claim 2596148448610226928346705076158481 97 :=
+  certified_cascade 2596148448610226928346705076158481 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q10371 : Claim 198263834417054271349456897 98 :=
+  certified_cascade 198263834417054271349456897 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q10447 : Claim 1329227995784991430767779265208385545 132 :=
+  certified_cascade 1329227995784991430767779265208385545 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q10510 : Claim 85070591730239451569122356665379717121 132 :=
+  certified_cascade 85070591730239451569122356665379717121 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q10588 : Claim 15211807202738753064251043086353 136 :=
+  certified_cascade 15211807202738753064251043086353 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q10665 : Claim 162259276829213363637868614910721 132 :=
+  certified_cascade 162259276829213363637868614910721 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q10738 : Claim 10384593717070835848928000674398209 132 :=
+  certified_cascade 10384593717070835848928000674398209 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q10882 : Claim 81132114294685252667445035925553 139 :=
+  certified_cascade 81132114294685252667445035925553 139 0
+    Credits.nil (by decide +kernel)
+
+theorem q10950 : Claim 5073078280991488579841866858513 139 :=
+  certified_cascade 5073078280991488579841866858513 139 0
+    Credits.nil (by decide +kernel)
+
+theorem q11033 : Claim 324521029538652871707401727770641 138 :=
+  certified_cascade 324521029538652871707401727770641 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q11140 : Claim 2785365088392325520848584769 138 :=
+  certified_cascade 2785365088392325520848584769 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q11189 : Claim 83076752212437320627468393391390721 136 :=
+  certified_cascade 83076752212437320627468393391390721 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q11291 : Claim 2495222891685650147756212481 100 :=
+  certified_cascade 2495222891685650147756212481 100 0
+    Credits.nil (by decide +kernel)
+
+theorem q11371 : Claim 2475882439754494566366969857 136 :=
+  certified_cascade 2475882439754494566366969857 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q11455 : Claim 3094850098213663992503599107 139 :=
+  certified_cascade 3094850098213663992503599107 139 0
+    Credits.nil (by decide +kernel)
+
+theorem q11534 : Claim 3249592603196391921880793089 101 :=
+  certified_cascade 3249592603196391921880793089 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q11601 : Claim 3094859542946627537065738241 138 :=
+  certified_cascade 3094859542946627537065738241 138 0
+    Credits.nil (by decide +kernel)
+
+theorem q11687 : Claim 3713820117860855530557277185 136 :=
+  certified_cascade 3713820117860855530557277185 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q11751 : Claim 21778071482942537551179278813030634225665 136 :=
+  certified_cascade 21778071482942537551179278813030634225665 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q11823 : Claim 2475880078573223455844466961 135 :=
+  certified_cascade 2475880078573223455844466961 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q11926 : Claim 2722258935370293072795389211363273342977 137 :=
+  certified_cascade 2722258935370293072795389211363273342977 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q12121 : Claim 4951760161753418224256679937 175 :=
+  certified_cascade 4951760161753418224256679937 175 0
+    Credits.nil (by decide +kernel)
+
+theorem q12216 : Claim 159075295048171576430769995785 177 :=
+  certified_cascade 159075295048171576430769995785 177 0
+    Credits.nil (by decide +kernel)
+
+theorem q12270 : Claim 649195563641881982470197547631617 133 :=
+  certified_cascade 649195563641881982470197547631617 133 0
+    Credits.nil (by decide +kernel)
+
+theorem q12354 : Claim 20440865928680199310240571719745 175 :=
+  certified_cascade 20440865928680199310240571719745 175 0
+    Credits.nil (by decide +kernel)
+
+theorem q12506 : Claim 81129638414606682188370214388297 101 :=
+  certified_cascade 81129638414606682188370214388297 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q12582 : Claim 696898287454081973172991196512911225782345 98 :=
+  certified_cascade 696898287454081973172991196512911225782345 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q12685 : Claim 357842042606422816922271753 101 :=
+  certified_cascade 357842042606422816922271753 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q12749 : Claim 41538374868288065761702291133431817 134 :=
+  certified_cascade 41538374868288065761702291133431817 134 0
+    Credits.nil (by decide +kernel)
+
+theorem q12860 : Claim 604462910599237837258769 92 :=
+  certified_cascade 604462910599237837258769 92 0
+    Credits.nil (by decide +kernel)
+
+theorem q12923 : Claim 20282409603651671198003437240401 130 :=
+  certified_cascade 20282409603651671198003437240401 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13020 : Claim 324519791598466013500437059076129 135 :=
+  certified_cascade 324519791598466013500437059076129 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q13092 : Claim 9903520314285505105239212105 132 :=
+  certified_cascade 9903520314285505105239212105 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q13160 : Claim 1298074214633706909595530128527425 130 :=
+  certified_cascade 1298074214633706909595530128527425 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13243 : Claim 151115732166543096676481 130 :=
+  certified_cascade 151115732166543096676481 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13316 : Claim 9444742184045314572545 130 :=
+  certified_cascade 9444742184045314572545 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13372 : Claim 1267650600228247627001445220873 132 :=
+  certified_cascade 1267650600228247627001445220873 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q13443 : Claim 2475880078607000453049746433 174 :=
+  certified_cascade 2475880078607000453049746433 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q13499 : Claim 2475880078643029250068711425 174 :=
+  certified_cascade 2475880078643029250068711425 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q13555 : Claim 4835703422785085885124609 130 :=
+  certified_cascade 4835703422785085885124609 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13611 : Claim 1361129467683831225106242207476638294017 130 :=
+  certified_cascade 1361129467683831225106242207476638294017 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13675 : Claim 19342814266967777146339329 130 :=
+  certified_cascade 19342814266967777146339329 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13728 : Claim 664613997892457938757957645588561921 130 :=
+  certified_cascade 664613997892457938757957645588561921 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13790 : Claim 5070602400922141189129900392465 130 :=
+  certified_cascade 5070602400922141189129900392465 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13870 : Claim 4722366693976011964421 174 :=
+  certified_cascade 4722366693976011964421 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q13920 : Claim 5192296858544567509612521473441793 130 :=
+  certified_cascade 5192296858544567509612521473441793 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q13977 : Claim 40140115315499424808961 130 :=
+  certified_cascade 40140115315499424808961 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q14056 : Claim 10889035741470031133059442552588698910729 132 :=
+  certified_cascade 10889035741470031133059442552588698910729 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q14128 : Claim 906694364922129653170177 131 :=
+  certified_cascade 906694364922129653170177 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q14185 : Claim 162259277433676273410016010043905 130 :=
+  certified_cascade 162259277433676273410016010043905 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q14256 : Claim 1213648186308639680626689 130 :=
+  certified_cascade 1213648186308639680626689 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q14328 : Claim 2478297930210200983099670529 174 :=
+  certified_cascade 2478297930210200983099670529 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q14373 : Claim 664613997894875788091343963443691521 130 :=
+  certified_cascade 664613997894875788091343963443691521 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q14445 : Claim 4840425645152630283960321 130 :=
+  certified_cascade 4840425645152630283960321 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q14502 : Claim 10141214473232392340388133732361 132 :=
+  certified_cascade 10141214473232392340388133732361 132 0
+    Credits.nil (by decide +kernel)
+
+theorem q14581 : Claim 1298074224305187251237333428600833 130 :=
+  certified_cascade 1298074224305187251237333428600833 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q14653 : Claim 170141183460488574544801367030853795841 131 :=
+  certified_cascade 170141183460488574544801367030853795841 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q14705 : Claim 20282428946464784469670034931777 130 :=
+  certified_cascade 20282428946464784469670034931777 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q14788 : Claim 38685626227902329567314433 94 :=
+  certified_cascade 38685626227902329567314433 94 0
+    Credits.nil (by decide +kernel)
+
+theorem q14841 : Claim 332306998984933483919763582985699329 130 :=
+  certified_cascade 332306998984933483919763582985699329 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q14917 : Claim 77975715365374547929858049 88 :=
+  certified_cascade 77975715365374547929858049 88 0
+    Credits.nil (by decide +kernel)
+
+theorem q14972 : Claim 2658455991647354113990615521644511233 130 :=
+  certified_cascade 2658455991647354113990615521644511233 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q15042 : Claim 154742504919895237896208393 98 :=
+  certified_cascade 154742504919895237896208393 98 0
+    Credits.nil (by decide +kernel)
+
+theorem q15110 : Claim 154742504919904033989214209 96 :=
+  certified_cascade 154742504919904033989214209 96 0
+    Credits.nil (by decide +kernel)
+
+theorem q15179 : Claim 154742504982963224865538049 96 :=
+  certified_cascade 154742504982963224865538049 96 0
+    Credits.nil (by decide +kernel)
+
+theorem q15247 : Claim 154818062774613957259821057 130 :=
+  certified_cascade 154818062774613957259821057 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q15309 : Claim 386856262276901238231531529 135 :=
+  certified_cascade 386856262276901238231531529 135 0
+    Credits.nil (by decide +kernel)
+
+theorem q15378 : Claim 21267647932869347902102092564710555649 130 :=
+  certified_cascade 21267647932869347902102092564710555649 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q15474 : Claim 628641426199836419021602881 101 :=
+  certified_cascade 628641426199836419021602881 101 0
+    Credits.nil (by decide +kernel)
+
+theorem q15535 : Claim 2658455992188801765450532956429090881 99 :=
+  certified_cascade 2658455992188801765450532956429090881 99 0
+    Credits.nil (by decide +kernel)
+
+theorem q15635 : Claim 657655645875090569086111745 97 :=
+  certified_cascade 657655645875090569086111745 97 0
+    Credits.nil (by decide +kernel)
+
+theorem q15717 : Claim 1361129467684450195125596684830122180609 137 :=
+  certified_cascade 1361129467684450195125596684830122180609 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q15780 : Claim 5316911983761051362897376335338930177 136 :=
+  certified_cascade 5316911983761051362897376335338930177 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q15925 : Claim 10141205104057578557130483433473 130 :=
+  certified_cascade 10141205104057578557130483433473 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16026 : Claim 649039583196950471282041781485569 174 :=
+  certified_cascade 649039583196950471282041781485569 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q16096 : Claim 5192296858534975202694192238166021 174 :=
+  certified_cascade 5192296858534975202694192238166021 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q16156 : Claim 20769187434158790276074929909661697 130 :=
+  certified_cascade 20769187434158790276074929909661697 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16210 : Claim 51922968585349456877136786936070145 130 :=
+  certified_cascade 51922968585349456877136786936070145 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16269 : Claim 166173781882722858150093805664075841 130 :=
+  certified_cascade 166173781882722858150093805664075841 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16325 : Claim 664654562711684129258894009456132225 130 :=
+  certified_cascade 664654562711684129258894009456132225 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16395 : Claim 5316912300052464664400241550176550913 174 :=
+  certified_cascade 5316912300052464664400241550176550913 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q16458 : Claim 21267647932561676281010160781093765121 130 :=
+  certified_cascade 21267647932561676281010160781093765121 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16512 : Claim 43199909863010974795193555194520535041 130 :=
+  certified_cascade 43199909863010974795193555194520535041 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16583 : Claim 340282366923424014948502496121196642305 174 :=
+  certified_cascade 340282366923424014948502496121196642305 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q16645 : Claim 1361129467683792577258658171926205169665 130 :=
+  certified_cascade 1361129467683792577258658171926205169665 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16709 : Claim 5444517870735170157919192832925038034945 130 :=
+  certified_cascade 5444517870735170157919192832925038034945 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16768 : Claim 21778071482940680641120350742616674926593 130 :=
+  certified_cascade 21778071482940680641120350742616674926593 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q16828 : Claim 1267650600229382534107542585385 137 :=
+  certified_cascade 1267650600229382534107542585385 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q16914 : Claim 2787593149817595698034697924366182486376457 137 :=
+  certified_cascade 2787593149817595698034697924366182486376457 137 0
+    Credits.nil (by decide +kernel)
+
+theorem q16963 : Claim 170141184728197203212372252586001039369 136 :=
+  certified_cascade 170141184728197203212372252586001039369 136 0
+    Credits.nil (by decide +kernel)
+
+theorem q17038 : Claim 83664939615067752395907071475729 130 :=
+  certified_cascade 83664939615067752395907071475729 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17083 : Claim 43556142968415424523768408765503408963601 130 :=
+  certified_cascade 43556142968415424523768408765503408963601 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17157 : Claim 5070604818764557046488833720353 130 :=
+  certified_cascade 5070604818764557046488833720353 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17202 : Claim 174224571868591095694160716822708125433889 130 :=
+  certified_cascade 174224571868591095694160716822708125433889 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17271 : Claim 10141204801826988362176651067457 131 :=
+  certified_cascade 10141204801826988362176651067457 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q17317 : Claim 340282377062162608102323864578421686337 130 :=
+  certified_cascade 340282377062162608102323864578421686337 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17378 : Claim 101412048018258352348434675007617 131 :=
+  certified_cascade 101412048018258352348434675007617 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q17426 : Claim 182541686432865034026631494107777 130 :=
+  certified_cascade 182541686432865034026631494107777 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17492 : Claim 40564819207307952762611348537601 131 :=
+  certified_cascade 40564819207307952762611348537601 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q17541 : Claim 10889035782035469008150971186954767433985 130 :=
+  certified_cascade 10889035782035469008150971186954767433985 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17606 : Claim 81129638414615905278932092977665 130 :=
+  certified_cascade 81129638414615905278932092977665 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17651 : Claim 1379203853048313589039519319986689 130 :=
+  certified_cascade 1379203853048313589039519319986689 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17715 : Claim 162260514769252649000551327990785 131 :=
+  certified_cascade 162260514769252649000551327990785 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q17771 : Claim 167329879230126281208671055643665 130 :=
+  certified_cascade 167329879230126281208671055643665 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17838 : Claim 324521029538505297754812051359745 174 :=
+  certified_cascade 324521029538505297754812051359745 174 0
+    Credits.nil (by decide +kernel)
+
+theorem q17883 : Claim 21093705987797737241116247570057217 130 :=
+  certified_cascade 21093705987797737241116247570057217 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q17948 : Claim 649037116988260010695001427152897 130 :=
+  certified_cascade 649037116988260010695001427152897 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18008 : Claim 1298074833603726550051459950452737 131 :=
+  certified_cascade 1298074833603726550051459950452737 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q18058 : Claim 340283664995172439983395785228878356481 130 :=
+  certified_cascade 340283664995172439983395785228878356481 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18121 : Claim 7789079113102355557707599077982209 131 :=
+  certified_cascade 7789079113102355557707599077982209 131 0
+    Credits.nil (by decide +kernel)
+
+theorem q18168 : Claim 3894222643901120721608978479468545 130 :=
+  certified_cascade 3894222643901120721608978479468545 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18241 : Claim 171345796331658756474683224387256321 130 :=
+  certified_cascade 171345796331658756474683224387256321 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18307 : Claim 10384593871812160167953429346451457 130 :=
+  certified_cascade 10384593871812160167953429346451457 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18360 : Claim 20779328638941136349545065175187489 130 :=
+  certified_cascade 20779328638941136349545065175187489 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18420 : Claim 83076749736557242058950847314264193 130 :=
+  certified_cascade 83076749736557242058950847314264193 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18465 : Claim 5399988732876220733671927288638734337 130 :=
+  certified_cascade 5399988732876220733671927288638734337 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18517 : Claim 680730887341388727037090069985895645185 130 :=
+  certified_cascade 680730887341388727037090069985895645185 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18569 : Claim 332306998946531199681066545778262017 130 :=
+  certified_cascade 332306998946531199681066545778262017 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18622 : Claim 664613997892457936454366436190584961 130 :=
+  certified_cascade 664613997892457936454366436190584961 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18667 : Claim 665263034999774789905680948418054145 130 :=
+  certified_cascade 665263034999774789905680948418054145 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18722 : Claim 2723588163363447366084811550155029348353 130 :=
+  certified_cascade 2723588163363447366084811550155029348353 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18777 : Claim 45193751856689557530368880414130438145 130 :=
+  certified_cascade 45193751856689557530368880414130438145 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18857 : Claim 425352958651192422142332304463274967041 130 :=
+  certified_cascade 425352958651192422142332304463274967041 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q18940 : Claim 1361129467683753863298231606581722611713 130 :=
+  certified_cascade 1361129467683753863298231606581722611713 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q19015 : Claim 10889035741470030906385851374910153162753 130 :=
+  certified_cascade 10889035741470030906385851374910153162753 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q19089 : Claim 87112285931760246648985082955623607304193 130 :=
+  certified_cascade 87112285931760246648985082955623607304193 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q19163 : Claim 348449143727040986591217964706305817968641 130 :=
+  certified_cascade 348449143727040986591217964706305817968641 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q19227 : Claim 696898287454081982844397753153348729569281 130 :=
+  certified_cascade 696898287454081982844397753153348729569281 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q19288 : Claim 1393796574928446355949634062684372170965057 130 :=
+  certified_cascade 1393796574928446355949634062684372170965057 130 0
+    Credits.nil (by decide +kernel)
+
+theorem q19363 : Claim 2787593149816327892693145375930461152346113 132 :=
+  certified_cascade 2787593149816327892693145375930461152346113 132 0
+    Credits.nil (by decide +kernel)
+
+end OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Packed.Spine448

@@ -1,0 +1,727 @@
+-- Credit: @mk1over137-source
+-- ORCID iD: https://orcid.org/0009-0008-0270-2045
+-- With Codex assistance. The target statement is by @cenyejinxi for OEIS A294249.
+module
+
+public import ForkTape
+public import ProofSet40R0B0
+public import ProofSet40R0B1
+public import ProofSet40R0B10
+public import ProofSet40R0B11
+public import ProofSet40R0B12
+public import ProofSet40R0B13
+public import ProofSet40R0B14
+public import ProofSet40R0B15
+public import ProofSet40R0B16
+public import ProofSet40R0B17
+public import ProofSet40R0B18
+public import ProofSet40R0B19
+public import ProofSet40R0B2
+public import ProofSet40R0B20
+public import ProofSet40R0B21
+public import ProofSet40R0B22
+public import ProofSet40R0B3
+public import ProofSet40R0B4
+public import ProofSet40R0B5
+public import ProofSet40R0B6
+public import ProofSet40R0B7
+public import ProofSet40R0B8
+public import ProofSet40R0B9
+public import ForkNumerals
+
+@[expose] public section
+
+
+namespace OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Packed.ProofSet40
+
+theorem q1262 : Claim 38685626228160714799841369 136 :=
+  Meter.Fork.certified 38685626228160714799841369 136 3
+    (forkSlots% "BDkigorhoiEkigojhgjEkig47gwzDF+hgw7gwlCHgigw7gojEgigojhojEiigo7ggjEiig47ggjEAJL+hgo7ggjENP+hgsjhoyEkigw7gwiER8hgs7golCgigo7goiE8hgk7gozDgigkjhwzDgigkjhozDT+hgw7gwlCiigs7golC+hgw7gwlCiigo7gozDmigg8gwljwlHmigg8gg2iglHVkigs7ggkDkig47go0CXiigo7g4jD8hgs7gwzDiigo7g4jD+hgo7g4jDiigo7gozDiigw7gwjD+hgw7goyEmiggcmiggcmiggcmiggcmiggcmiggcmiggcmiggcmiggcmiggcmig8bmigwjh4iDmigsjh4kCkigw7g4kCmig4Tiig07ggkDiigk7g4jDkigk7gozDmigszgwzDmigojh4zDmigszgozD8hg8ihgzDkigojhojEmigojhojEgigw7ggiE+hgs7goyDmig0bmigwjhglCmiggcmiggcmiggcmiggcmiggcmiggcmiggcmiggcmig8b")
+    (forkSplits% "Azl+x-58-r8hgggy--jgggk79-zwfAghmy1w84pChwCl4CsgDrxDsxEt5EuhFvpFwxFx5FyhGz5G0hH15H2hI3pI4xI55IsgJ6pJ7xJs4JtgKwwKxoM85S9pT+xT-5TgiUhqU0wU64U-gVgxahpbkxbsgciqcjyck6dliesoemyen6eoifpqfqigBrqhBsyhBt6hBuiiBvqiBwyiBAgg8ggggwliiggggg8ggggoWBghmu50shqB9gqm5gBi4IjodkgeAgg4ggggwiikggggguggggwEB-gmy1swha9goo1cmwDnwIooJpgcqwcr4dABB7gmm1QAAgi8ggggwlgiggggi8ggggomgCBghkw1wohqB9go2gxBu4IvocABB6gog9YAABBghmw10kh6B9gqo1gBAgg8ggggwlgiggggg8hgggo2gCB-gow10shqB7guq1cywDz4IAggwhgggshgpgggggngggggJB+gmw1s05Z7gq48sB14D2oI3oc44c5wdAgg4gggg4iglgggggsggggwshBBghks50w5pB7gs48wB7wD8wI9gU+odAog8ggggwlgiggggh8ggggoWB-gmu1ww5hB7gsm1ci5IjheAog4hgggwigkggggguggggwEB-gku1sw5Z8go28sBlxImpJnhTohcpxcq5dA")
+    (Credits.cons q1215 (Credits.cons q1216 (Credits.cons q1217 (Credits.cons q1218 (Credits.cons q1219 Credits.nil))))) (by decide +kernel)
+
+theorem q1099 : Claim 492581209243981 137 :=
+  Meter.Fork.certified 492581209243981 137 3
+    (forkSlots% "BDFkigorhwjEkiggzh4yEAHJLNPkigojh4zDkigkjhgjEkig47ggjEoigk8g4ljwkIoigk8go2iwkIRgigs7gojET+hgo7goiEVmigojhojEXkig0boig0rBmig8bmiggciig0jhw1Coig8Toig4boig0jBoigkcoigkcoiggcoig0jBoig8qho0Cmiggjh4jDkigo7ggjEoigwbmigwbgig07go1Cmig8jBkig4boig4bmigo7ggjEmigojh4zDoigo7ggjEoigkjhwzDoig0boig0Tiigw7g4iEmig8jBkig0jBoig0jBmigwjBZuhgoiBoigwboigwboig0boigwjBoigkcoiggcoig0jBoigkzhwjEb")
+    (forkSplits% "Aggg4--nggg---vggg8---hgg4--HAkhggO3I4gB5oB64BhoClwCl4C7gD8oD9wD+4D-gEghIhpIixIj5IkhJloJlxJl4JlgKmpKnxKm4KohLooLppRqhSrpSs5StpTuxTv5TwhUxpUyxUl4UqgVuoVvoazxaw4aygb0pb1xb04b2hcloc3pd5xd65d7he8pe9piB+xiB-5iBgijBhqjBAggugggggpjgggggg4hggg0pBBhhmw50opqB+gKigJjwJk4cABB6gom5QAAgouggggwphgggggg5hggg0pBBhhkw108oyB+gIngJABB7gmghVAAggvggggwphgggggg8hggg0pBBghoy108o6B8gOpgJABB7goihVAAgg8gggg40ghggggg8ggggoTBghmw5wwhiB9gqm5gBr4Is4ct4dAkguggggwphggggkg4hggg0pBBhhkw10shqB+gIxgJAkg8gggg40gggggwg8ggggozCBghku10ohqB7gs0g1Bz4IAgiugggggphgggggi4hggg0pBBghku1wohiB7gqyg1B1gJ2wJABB6gm2khB5gGAgogngggzihgggggwjigggg60IB9gk6kVA4hIABB7gom9QAA")
+    (Credits.append
+      (Credits.cons q998 (Credits.cons q999 (Credits.cons q1000 Credits.nil)))
+      (Credits.cons q1001 (Credits.cons q1002 (Credits.cons q1003 (Credits.cons q1004 Credits.nil))))) (by decide +kernel)
+
+theorem q8222 : Claim 9671406557699885676625969 130 :=
+  Meter.Fork.certified 9671406557699885676625969 130 2
+    (forkSlots% "BAD6hgk7ggiE+hgo7ggiEF8hgo7gozD+hggjhgiE+hgo7gojDH6hgk7gozD6hgszgozDJgigkjhwjDgig4T8hgo7gozDL8hgk7ggzDgigk7ggiEgigszggiE6hgk7gozDN4hgozgozD2hgkzggzDPgigkzggyDgigozgwjD+hgk7gwjD8hgk7gwjDgigkzgojD8hgkjhoiER4hg0aiigk7g4hEiigsTiigo7goyDiig4biig4biig4biig4biig4biig4biig4biig4biig4biig4biig0biig0biig0bgig4TiigsjBiigojhgyDTgigwbgigg7gg0CgigwbiigojhwkCgigkjhgyDiigsbiigsbiig0biig4biig4biig4biig4biig4biig4biig4biig4biig4biig4biig0biig0biig0bgig4T")
+    (forkSplits% "Ajz8-----z8hgggo98hgggosy----DA9goux0g5xBhgCh4ChgDhwD+4D-gEhpEixEj5EkhFlpFmxFn5FohGppGqxGr5GshHtpHuxHv5HwhIxpIyxIh4IzhJ0pJ1xJh4JhgKhgM2xShwTioUlwUpgVs4aw4b1gc4wd3he4xe55e6hf7pf8xf95f+hgB-pgBgygBh6gBiihBjqhBkyhBl6hBmiiBnqiBoyiBp6iBqijBAggyhggg4gwiggggkrgggggxFB9gmuxws5hB6gq08wBjgEkoIAggkhgggsggmggggylgggggiDB+gkuxws5hB8gm08wBm4DnoEogIAggylggw4ggmggggkrgggggxIB-gku1wk55B9gGqwcrgdAggyhggg4ggigggglrgggggxkggggCB-gkq10o5pB9gGtgEuoIvwcAogygggg4ggigggg0qgggggxFB+gksxwo5hB7gmy8wBxwDygEzoI04TAwgylggw4ggiggggkpgggggxEB-gkuxsg5xB6go08sB2gU3wcAggzhggw4ggigggggqiggggRB-gkuxog5pB6go08oB5gE6gT74T8wc9gdAggg5qgwhgighggo2iggggg44ggBB5gmukd3gIgpHABB7gmwgZAA")
+    (Credits.append
+      (Credits.cons q8189 (Credits.cons q8190 (Credits.cons q8191 (Credits.cons q8192 Credits.nil))))
+      (Credits.cons q8193 (Credits.cons q8194 (Credits.cons q8195 (Credits.cons q8196 (Credits.cons q8197 Credits.nil)))))) (by decide +kernel)
+
+theorem q2158 : Claim 1298074214633706907625205291548873 137 :=
+  Meter.Fork.certified 1298074214633706907625205291548873 137 3
+    (forkSlots% "BDFHJL+hgw7gwlCNiigwzgwzDiigszgwzD+hgwzggjEiigwzgozDAPkigojhoxERkigg7gwjDTiigo7g4yDiigozgozDiigo7gozDViigk7g4jDiigk7g4jDiigszg4jDXiigwzggzDoigk0gw1iwkHoigk0g41iglHoig8zggmiwkH+hgw7ggzEiigwjho1Ciigsrho1CoigkUoigkUoigkUoig0boigojh4iDoig4b+hgozg4iEoigwbkigsjhwlCiigsjhg1Ckig8Tkig0biigszggkDoigk7gozDoigwToigwboigsToigk7ggzDiigszgwjDkig0bkig0bkig4biigs7gwzDoigwToig8Loig4Toig0boigkUoigkUoigkUoig8ToigkjhohEoigkUZ")
+    (forkSplits% "Akwwn+-vigg---vigg8---pggg+-PAkhg2xI+Q-gBhoBjoClwCs4CghDhpEixEj5EkpIlxIsoJmxJn5JsgKopKpxKs4KtgLqpLrpRshSvoSthTupTvxTw5TxhUypUzxUx4U1gV7oV8oa0xa9gb1pbs4bsgc2pc3pd4xd55d6he7pe8xe95e+hf-xiBg6iBhijBiqjBAghuggggg9ggggggh4hgggkdB-gmw1wshiB7gsyg5BigJABB6gmghRAAghuggggg5igggggh4hgggk5CB-gmu10ohqB7gswg5BkgJABB6gmi9QAAog4gggggmhgggggguggggwkBB-gkyxssha8goqg5BmwDnwIooJpgTq4crwdABB5go+8UAAgxuggggg5ggggggh6hgggkZB-gmu10ohqB8gKugJAghuggggo5ggggggh4hgggkZB-gmsxwwxhB8gKwgJAog4hgggomghggggguggggwkDB-gkwxsw5Z8go28sBywIzgT0odAog4hgggomgiggggguggggwEB-gku1sw5Z8go08wB2wI3gT4wc54c6wdABB4gm68Y3gGABB6gmi9QAA")
+    (Credits.append
+      (Credits.cons q2079 (Credits.cons q2080 (Credits.cons q2081 Credits.nil)))
+      (Credits.cons q2082 (Credits.cons q2083 (Credits.cons q2084 Credits.nil)))) (by decide +kernel)
+
+theorem q1639 : Claim 81129638414606682188370214387861 136 :=
+  Meter.Fork.certified 81129638414606682188370214387861 136 3
+    (forkSlots% "Bmigg8gg2igkIDkig07gwiEFkig07gokDH+hgw7gwlCJiig4zgolCiig07gwiEALmigg8gg2igkINgig07gglCiigw7g4iDgig0zgwjDkigw7ggiEPiigw7g4yDiigkjhozDiigw7gozDmigg8gg2iglHmigg8gg2iglHmigg8gg2iwlHRgiggrhgkD+hgkjhglCT+hgo7g4yDgigozgozDV6hgozgwyD6hgo7gozDkig8biig0jBgig07go1Ciigw7g4iDgig0zgwjDmig4TmiggUmigwbkigojh4zDiig0jBiig4bmig4Tkigk7g4jDmigsbkigszggkDmigk7gozDmig0Tmig4Tgig0zgwjDiig0bkig8bkigwjBiig4TXmig0Tmig4Tmig0bmiggcmiggcmig0bmig4Tmig0Tgig0zg4zDiigw7goyE")
+    (forkSplits% "Aw0g---3gwg---vggg8---wygw--DAjhg2xMhIjpBioCkwCm4CkhDlpDmxIn5IohJroJpxJr4JqhKsoKrxKtgLspLuoRt5RupSvxSwhTxpTyxTz5T0hU1pU2xUz4U3gV4oV3ha5oa64a9ob45bghc5pd6xd75d8he9pe+xe-hiBgqiBhyiBi6iBjijBkqjBA--j----32+----7-j----366----DBghmw10shqB+gIj4IA--j----329----7-j----362----DBghm0xwkhyB+gIl4IAgg4ggggwkiggggoguggggwqiggggCB-gmyxwohiB9goo1cnwDowIpgJq4dABB8gm0gZAABBghkw1wgh6B7gs2gxBA--z-----2-----7-j----26+----DBghmy1wghqB+gIvoDwwIx4IyoJAgg4hggg0kghgggoguggggwqgggggCB-gmw1ws5pB8gqo1Y0wI14c2odA--n+---q7-----3-z----v19----BB-gmw1wo55B+gmq1Y7oS8gUAkg4hggg0kgggggoguggggwqiggggCB-gku1ww5hB8go28wB+wI-4SA-9j----32-----73n----36+----DB9gmwxss5hB6gq08wBh5IipUABB9gkwgdAA")
+    (Credits.cons q1556 (Credits.cons q1557 Credits.nil)) (by decide +kernel)
+
+theorem q1447 : Claim 649037107316853454058893250396265 136 :=
+  Meter.Fork.certified 649037107316853454058893250396265 136 2
+    (forkSlots% "BDkigo7g4xEFkigs7gwzDHkigs7gwzDkigs7ggjEAJkigs7gwiELkigs7g4xENkigs7gwjD8hgs7g4hE+hgs7gwjDPkigs7gw1BR+hgszgozDmig87g41iglHmig8zggmiwkHT8hgozgwyD+hgozgozD+hgsrgozD+hgw7ggzEgigwjho1Cgigsrho1Cgigwjho1Cmigwbmigwbmig8bmig8bmig4bmig8bmigsbmigwjB+hgozgozDmig8TkigojholCgigsjhwlCgigwjhg1Ckig4bgigk7gozD+hgozgozDmigk7gozDmigwbmigsbmigg7gwjDgigk7gwjDgigk7gwjDkig4bkig0b+hgs7gojEgiggjhwiEgigwzgghEmig8Lmig4Tmigwbmigwbmig8bmig8bmig4bmig8Tmig8bmigkjh4hEVmigsjB")
+    (forkSplits% "Ag4gj+-nggg---vhgg8---lggg+-DAjhg2xI7I8QhgBjoClwCo4C9gD+oD-gEgpEhxEi5EjhIkpIlxImhJooJnxJo5JogKppKpwKr4KqhLrpLsxRtgSt5SuhTvpTwxTx5TyhUzpU0xUo4UxgVzoV1oa15a2gb3wbo4b2hc3pc4pd5xd65d7he8pe9xe+5e-hfgiiBhqiBiyiBj6iBkijBlqjBAog8ggggwnggggggh8ggggoeB-gmw1wshiB7gsyg5Bi4IAog8ggggwmhgggggh8ggggo6EB-gmu10ohqB9gIk4IAog8ggggwmigggggh8ggggoaB-gmw1wshiB9gIm4InodAoo8ggggwmggggggp8ggggoaB-gmu10ohqB9gIq4IAow8ggggwmggggggx8ggggoaB-gmu10ohqB8gq0g1Bs4IAog8ggggwmggggggh8ggggoKB-gmuxss5Z9gIu4IvoJwocAog8ggggwmghggggh8ggggo6gBB-gms10s5pB8gqk5cy4IAog8ggggymgiggggh8ggggoqgCBghku1wk55B7gs28wB0ocAsg4hgggojggggggguggggw0BB+gkwxsw5Z7go08wB4wI54S6gTABB6gmi9QAA")
+    (Credits.cons q1401 (Credits.cons q1402 (Credits.cons q1403 (Credits.cons q1404 (Credits.cons q1405 Credits.nil))))) (by decide +kernel)
+
+theorem q6580 : Claim 1298074214633706907871495896170825 131 :=
+  Meter.Fork.certified 1298074214633706907871495896170825 131 3
+    (forkSlots% "BDFH8hgo7g4xEJiig0TL8hgo7g4iEANPiig0TRiigo7g4yDiiggzgwiDTV+hgozggzD4hgozgozD4hgsrgozD8hgozggzDX8hgk7g4hE+hgwzg4hE+hgk7ggzD8hgozggzDkigksgo1iwjHkigksgw1iwkHZ8hgszg4hEbiigwbiigwbkigwbiig0Tiig8ih4hEiigobiigwTiigwjBiigsTkigob6hgwrgozD4hgsrggzDkigobkig8TiigwjBiig0TiigwbkigobiigobkigsTkigkMkigwbkigkMkigkMdiigsT")
+    (forkSplits% "A-11iggw97rhggg6--jggg0vv-jgoDAihgyxM-IgRhgBloCp4CpoDh5DipIjxIpgJkpJp4JlhKpwKm5KqgLnhStwSo5SppTq5TrhUwoUsxU24UthV7oV8wauhb9obv5bpgcpwcwhdxheypezxe05e1hf2pf3piB45iB5hjBAog0ggggwqggggggk1ggggwsFB-gku1wohiB8gIi4DjwIkoJABB7goghZAABB4goukdAAog0igggg6ggggggk1ggggwkFB-gku1wohiB8gImwInoJoodABB6gm2kdAAog2ggggoqgggggg01ggggwkFB+gmwxwkhqB9gGr4DswIABB7gmm5QAAog0ggggoqggggggk1ggggwkFBhhisxsk5hB6gou8wBu4DvwIAkgolgggglwggggg4oggggghDB+gkuxsk5pB7gmy8wBxoIygJzgU0gc1odABB4gmygZAAkgohgggglgigggg4qgggggpGB9gmuxso5hB9gE3gE4oI5gJ6odAsg0igggoqggggggm1ggggwkFB9gmuxws5hB7gI+wIABB6gmykhBAABB4gougZAA")
+    (Credits.append
+      (Credits.cons q6552 (Credits.cons q6553 (Credits.cons q6554 Credits.nil)))
+      (Credits.cons q6555 (Credits.cons q6556 (Credits.cons q6557 (Credits.cons q6558 Credits.nil))))) (by decide +kernel)
+
+theorem q5152 : Claim 527765581341225 96 :=
+  Meter.Fork.certified 527765581341225 96 2
+    (forkSlots% "BDFyhg0iB4hg8ayhg0iB4hggbAHJ0hgwiB2hg8S4hggT0hgwiB4hg8S4hggTL6hgkT6hgkT6hgkTNP6hggbRyhg0iBwhgoqB2hg4a2hg8a6hgkjh4iE8hgojhgjE8hgojhgjE8hgo7g4iET4hg8SV6hg8SX6hgkT8hg8a8hg4iB8hg0iB8hgojB8hgkjB8hgob8hgob8hgkb6hggb8hgkb6hgkb6hgkb8hgob8hgob6hgwiByhg0a8hg8S8hg8S8hg4a8hg0iB8hgsqB8hgojB8hgojB8hgkjB8hgob8hgob8hgkb6hggb")
+    (forkSplits% "As9uwhjgg8g-----js9u---76dA5gqi9UhwDi4DngEnoEmhFnpFoxFp5FqxGr5GshHtpHuxHo4HvhIwpIpwIx5IwgJypJzxJ05J0gK1gLngT3oT8wT94T+4b-wcghdihekhf1pgB2xgB35gB4hhB5phB6xhB75hB8hiB9piB+xiB-5iBgijBhqjBABB6goo1Q3gMAggg8ggoxohggggguggggggw0gUB6gmo1M3gKj4EkoHlwSmweABB5gm20Q3gIAghguggigxgggghg8ggggggoKB7gkoxI3gIqwEroIs4It4SuoevofAgkg+ggiixggggkg+ggggggoKB6gmoxM5gGxoIyoezofABB6gm2kd5gGAggg-ggwixgggggg-ggggggoqkCB5gq4kd3gM2wHAggg4ggwokghgggwngggggigpxIB4gog9Q1gM44E5gF6gH74HAghg+ggwixgggggg+gkggggoqkCB5gmg9Q4gGhxHAgwg+ggiixgggggg+ggigggoqkCB6gm2gZ3gIjpIAggo+ggiixgggggg+ggghggoqkCB6gm28Y5gGlpIA")
+    (Credits.cons q5140 (Credits.cons q5141 (Credits.cons q5142 Credits.nil))) (by decide +kernel)
+
+theorem q4224 : Claim 4835703278959894001090633 136 :=
+  Meter.Fork.certified 4835703278959894001090633 136 2
+    (forkSlots% "BAD+hgwzg4zD8hgszgwiEgigw7g4yDgigs7g4zD8hgs7g4zDF+hgwzgokD8hgszgwiEgigw7g4yDgigw7g4zD8hgs7g4zDH8hgszgozDgigw7gokDJ8hgszgozDgigojhokDL8hgo7gozDgigw7gokD+hgkjhwiEN0hgwiBP6BRgCiigsbiig4biig4biig4biig4biig4biig4biig4biig4biig4biig4biig4biig0biig4Tiig4Tgigo7ggzCiig4Tiigg7gwjDgigkzgoyDiigozggiE2hgg7ggzD8hgszg4jDgigo7goiE+hgk7gwyD8hgg7ggyDiigk7ggyDiigsbiig4biig4biig0jBiig0jBiig4biig4biig4biig4biig4biig4biig0biig4Tiig4Tgigwbiig4T")
+    (forkSplits% "Az2j-----09gggkpktngggp75-7-fA-gksx4845BhoBigCooChwC3wD44D6gE8oE+wE-4EghFhpFixFj5FkhGlpGmxGn5GohHppHqxHr5HshItpIuxIv5IwhJxpJhwJhoKhgLyhTz5ThoUugVxoV0wVhgah4ahwb0pd1xd25dhge3pe4xe55e6hf7pf85f9hgB+pgB-xgBg6gBhihBiqhBjyhBk6hBliiBmqiBnyiBAggyggggglghggggkmgggggpKB-gkwxwohiB7gqk5cjwDk4DloImgJn4TAggygggggpghggggkmgggggpSB-gkwxwohiB7gqk5cpwDq4DroIsgJt4TAggyhgggkhglggggkngggggpKB+gmwxww5hB7gqi5gBv4DwoIAggyhgggkhgpggggkngggggpSB+gmwxww5hB7gqi5gBy4DzoIAggyhgggkhgxggggkngggggpiBB+gmwxww5hB7gqi5gB14D2oIAggw8wgwkgiogggw8wgggggoygIB4go2gZA5wHAggyjggwkhghggggknoggggpigCB6gk+8QA7oFAggyjggwkhgjggggknwggggpigEB5gmk5MA9wFA")
+    (Credits.append
+      (Credits.cons q4160 (Credits.cons q4161 (Credits.cons q4162 (Credits.cons q4163 (Credits.cons q4164 Credits.nil)))))
+      (Credits.cons q4165 (Credits.cons q4166 (Credits.cons q4167 (Credits.cons q4168 (Credits.cons q4169 Credits.nil)))))) (by decide +kernel)
+
+theorem q6748 : Claim 162259276829213364131549335781401 126 :=
+  Meter.Fork.certified 162259276829213364131549335781401 126 2
+    (forkSlots% "BDgigwbgigsbgigo7ggiEFgigsbgigsbgigsb+hgwTgig4Tgig4Tgig4TAHgig0TgigsbgigsbJ+hg0T+hg86gwiD+hgk7gwxD+hgk7g4iD8hgszggyD+hg0TL8hgszg4iD+hgk7gwyDiig8zg4ligjHiig8zgw1igkHiig4zg4ligjHN+hgo7gwhE+hgozggjDPgig0Tgigsb+hgkjh4yD+hgwbgigsjBgigojBiigojBiig4Tiig8Tiig8TiigojBiig4TgigobiigwT+hgwTiigsbiigkrBiigojBgigojBgigkrhojE+hgk7g4jDiigob8hgk7gozDgigsb+hgwTgigobiigwTiig4Tiig8Tgig4Tgig0TgigsbiigsbiigojBiig8Tiig8Tiigwbiigob+hgo7g4yD")
+    (forkSplits% "Ak6rg+-hggw+---vgg----njggw-HAghi0xImRhwBl4CtoDnxDt4DohEppEqxEr5EsxHt5HuhIvpItwIw5IxhJtoJuwJypKzxK05K1hL2xLyoStwS35S4hTt4T5hU5oU6xU84U9gb+4b-gc7pc85c9hd+pd-xdgiehyeiifjqfkyfl6fmqiBnyiBo6iBpijBipjBAgooggggshgggggwxqggggg5iggggCB-gkwxwghqB+gEiwDjgEkoIAgoogggggghgggggxqggggg5gggggCB-gkwxs4ga7gImwDngEooIpgJqoJroSsgeAgqoggggsgggggg0xqggggg5gggggCB-gkwxw4gqB9gGvwDwgExoIAgwgggggkkggggggqlggggiyhggggBB+gksxog5Z9gEzoD04D1oE2gI34I4gSAgoohgggsgwggggwxqggggg5hggggCB9gmsxwg5pB8gG6gE7oIAowwigggmggggggoqngggggyhggggBB9gkwtsg5pB6go08sBgpEhhIAgoogggwsggggggwxqggggw5gggggCB-gkwxw4gyB9gGjxDkhElhIA")
+    (Credits.append
+      (Credits.cons q6722 (Credits.cons q6723 (Credits.cons q6724 Credits.nil)))
+      (Credits.cons q6725 (Credits.cons q6726 (Credits.cons q6727 Credits.nil)))) (by decide +kernel)
+
+theorem q4222 : Claim 505775348777033 136 :=
+  Meter.Fork.certified 505775348777033 136 3
+    (forkSlots% "BDFHJLkigsjhoyEANiigojhwyEgigkjhgyEPgigkjhwyEmigg8gg2igkImigg8gg2igkImigg8gg2igkIRTgigkrhgjE+hggrhwiEiig4zg4iEiiggjh4jDgigk7g4iEV+hgkjhgyE+hggrhwiEiigs7gwiE+hggjh4iE4hgk7g4iEiigorh4yEXmigsbmigojBmigwjBmiggcmiggcmig8bmiggUmiggUkigg7goyDmigkbZgigkjhwyEiigojh4yEmig0bmigkbkigobmigsTgigk7g4iEkigsbmigsjBiig4biig0bkigobiigk7g4xEgigg7ggiEmigoTmigkbmiggjh4zCmig8qhgjDmiggc")
+    (forkSplits% "Az37vgg8--9gggk5-vnggg5--PAihi01MhgBkoBngCnoCnwC9gD+oD-wDg5DhhEipEj5HkhIlpImxIn5IohJppJnwJq5JrhKnoKogLspStxSu5SvhTwpTxxTy5TngUnoUzxUtgVuoVvwVwgax4a3wb05b15c2hd3pd4xd55d6he7pe8xeAg4sggggwlgggggg48ggggoWBghmw108o6B9gKioDj4IABB5gq4kdAABB7go+kZAAg4sggggwmgggggg48ggggoaBghmw10gpyB+gIloDm4IABB5gq4kdAAg4lggggwkggggggw9ggggoSBghmu50kpqB7guwk9BpgDqoDr4IsoTABB8goghdAABBghms54kh6B+gIA-v2----39------3x----v7+----DB-gmu5wshiB8gq2gxByoDzwD0wI1oS2gTAowpggggoiggggggguggggwkBB-gkw1sohiB9gm0gxB4oD5wD6wI7gT8oTABB5gq4kdAABB3gq6kVAA")
+    (Credits.append
+      (Credits.cons q4149 (Credits.cons q4150 (Credits.cons q4151 Credits.nil)))
+      (Credits.cons q4152 (Credits.cons q4153 (Credits.cons q4154 (Credits.cons q4155 Credits.nil))))) (by decide +kernel)
+
+theorem q2596 : Claim 1298074214633706907625205291548969 135 :=
+  Meter.Fork.certified 1298074214633706907625205291548969 135 2
+    (forkSlots% "BAD8hgs7goyE+hgojhgjEiigs7g4hEFiigg7goyDHiiggjh4jDiigk7g4jD8hgg7gwjD+hgg7ggzDJiigs7g4yDLiigs7g4yDN8hgszgwyD+hgozg4jD+hgsrg4jD8hgszgozD+hgs7gwxEkigs7gozDkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig0bkig8Tkigs7gwiDiigs7gwiDkig8Tiigw7go0CiigszggjE+hgsrg4jD4hgk7g4jDkigo7gwzD4hgkzgwjD+hgsrgwjD8hgszg4yDPkigs7gwxDkigs7g4xDkigwzg4hDkigs7goiDkig4bkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig8Tkig0bkig8TkigszgghEiigszgghEkigw7g4zD")
+    (forkSplits% "Aosxngggg4i----tgg+---74CA-gkyxs84xB2IhgBhwCh4ChgD3oE4wE54E6gF7oF8wF94F+gG-oGgxGh5GihHjpHkxHl5HmhInpIoxIp5IhgJqpJh4JrhKhoKigLmwSshTtpTu5TvhUwpUhwUo4UtgVvwaxobh4bhwcx5dyhezpe0xe15e2hf3pf4xf55f6hgB7pgB8xgB95gB+hhB-phBgyhBh6hBiiiBjqiBkyiBl6iBmijBnqjBAogqggggopgggggg0uggggw0EB-gkwxwohiB8goyg1BjoDkwDlwIAog4hgggorggggggkuggggw0EB-gksxswxZ5go04sBnwIAog4hgggopghggggguggggwUB-gku1sw5Z8go28sBpwIqgTrgdsodAog4hgggopgiggggkuggggw0UB-gkuxws5hB8go08wBuwIAog4hgggopgggggokuggggw0kggggCB-gkwxww5hB8goqxYwwIAsg4hgggopggggggguggggwUB+gkwxsw5Z7go08wBywIz4S0gT1gdABB8gkogd4gGA")
+    (Credits.append
+      (Credits.cons q2493 (Credits.cons q2494 (Credits.cons q2495 (Credits.cons q2496 (Credits.cons q2497 Credits.nil)))))
+      (Credits.cons q2498 (Credits.cons q2499 (Credits.cons q2500 (Credits.cons q2501 (Credits.cons q2502 Credits.nil)))))) (by decide +kernel)
+
+theorem q6266 : Claim 747667906904265 100 :=
+  Meter.Fork.certified 747667906904265 100 2
+    (forkSlots% "BD8hg8aF4hgkTH2hgwqB2hgsiB2hggT2hg4aAJ8hg4a8hgkT8hg4aL4hg4aNPRT0hgsiB0hgoa0hg8S0hg0ayhg4ayhg0a0hggTV2hgwqB2hgsiB2hggT2hg4aX4hgkTgigs7goyEgigs7goyEgigs7goyEZgigk7ggzDgigk7goyD8hgkb8hgob8hggjB8hgkjB2hg4iB8hgsT8hgkT8hg4a2hgwiB8hgkjB2hggT8hgkb8hgsT8hgob8hgob8hgkjB8hgsT8hg8a2hgoqB8hgsT")
+    (forkSplits% "A3v9rggo73+hggggv-wiggw2v9jggCAgBpJqhBrpBhoCj4CshDloDq4DtpEuhIrwIv5IvoJwxJx5JxgKyoKyxLzgMz5S0hT0oT84ThpU1xUj5U2xWkhb3xbl5b4pcmxcn5c5hdoxe6hf7pf8hjBAgg0qggoylkgggggqlgggggysBB7gmo1Q5gIigfAggwqhgwskhggggwqhgggggoyxEB7gkykhB6gEkwHAgggqgggjsggggg0qgggggggpmYB6gk4gV4gGm4EnoFogHp4HAog0qgggyhkgggggqlgggggyMB5gm48Q4gGsgItwQugfAgi0qgggyhkgggghqlgggggysgBB7gk6gV5gGwgIABB7gm4kZ5gGABB5go0kd5gGABB5gqi9U3gMAggg0ggghkgigggqlggggghgyEB6gi6gR2gI1gF2wF34G4wH5oI6we7ogBAgggqgggjogkggg0qgggggogpmQB6gkg9Q5gE94E+oF-gHg5HAggwqhgwsghkgggwqhgggggsyhEB7gkykhB5gGixHABB7gkg9U5gGA")
+    (Credits.cons q6251 Credits.nil) (by decide +kernel)
+
+theorem q7154 : Claim 756463999909901 170 :=
+  Meter.Fork.certified 756463999909901 170 3
+    (forkSlots% "BDoigk8go2Coig8jhg2CAFmigk0gg2Coigg0g41Cmigk0g41Coigg8gg2Coigg8gg2Cmig87gomCoigg8gg2Cmigk0gg2CHJoigk8go2Csig8jhg2Csig87g41Csigk8g4lDoig0rh41iwjIqig4rhg2Csig8rho2Cqiggkh4lDLoigg0gomCmigk0gwmCuig00gwnigsENsigg8gg2CPoigg0g41CRqigkkhw2Cqigkkhw2Cuig00gomCuig00ggmCuig00go1Cuig00g4lCuig00g4lCuig00g4lCuig87g4lCuigg0g4lCsig8zgo1CTVqigk8go2Cuigw8gomCuigskho1Cuigw8g4lCuigw8go1Cuiggkho1Cqig4rhg2Cmig87g41iwjIsig8zggmCsig8zg4lCuig47g4lCuig0jh4lCuig00g4lCuig00g4lCuig00go1Cuig00go1Cuig00go1Cuigskho1C")
+    (forkSplits% "A-vhggg8--rhgonswzrhgo---DAmhi8xw4ixBhJhgBkoBixBl4BkoCj5HkhIlpImxIn5IohJppJqxJr5JkgKspKkwKv4KuxQv5RwhSxxTy5TzhU05UkgVkoV44V7oW8wZ+gakoa1hb2xb3hc4pc5xc65c7hd8pd9xd+5d-heAg2iggggg5gggggggw1ggwGBlhk8xwgjhBhhqyxgBioKj4aAgmgggggggkggggggg0ggwCBkhi+xkkjJghouxgBmgCnwCo4JpoKqwKr4UsgVtwauwbABB9gos104g6B7gKAgjggggggsgggggggg0ggwCBlhk+1ogrRhhqw1gBwwBxgCywCz4J0wU14U2gV3waAg2ggggggswggggggw1ggwmgggEBjhm8xsgj54xjCihmwxgB5wC64JA-p------y---v---vq--v5------DBlhk8xw4qh5xzCkhkw1gB9wCAk2ggggggsggggiggw1ggwGBjhm8xs4q5wxzChhou1gB-wCg5JABBhhku5U+gIAgkrgggg6gkgggggkrhgggojEB+gmu1w8gyB7gKtxDABB5gmygdAA")
+    (Credits.append
+      (Credits.cons q7147 (Credits.cons q7148 (Credits.cons q7149 Credits.nil)))
+      (Credits.cons q7150 (Credits.cons q7151 (Credits.cons q7152 (Credits.cons q7153 Credits.nil))))) (by decide +kernel)
+
+theorem q591 : Claim 475538779013141 136 :=
+  Meter.Fork.certified 475538779013141 136 3
+    (forkSlots% "BDFkig0bAHJLkigkjhgjEN+hg0zgojEPiigw7g4xERiigw7gg1Ciig8TTVXZiigw7g4xEbiigw7gg1Cgigojh4jDgigs7gozDkig8bkig0jBgig0bkig0boigwjBoig0boig4Toig0Toig4TiigwTkig0Tgig0bkig0rB+hg0Toig4Toigwbkigk7gozDoig0Toig4Tkig0bgig0bkig4jBkig8biigwTgigozgwiEkig0Toig4Toig0ToigwboigsjBiig0b")
+    (forkSplits% "A-9vggg8-7-ggg067-nggg-+-jgggCAkhgw1UhI5YkwBk4B6gCkoCkwC74C8gD94H+gI-oIgxIh5IihJjpJkwJkgKlwKk5KlxLmhSnpSoxSp5SkoTqxTr5TshUtpUpwUr4UuhVwoVxwVygazwav5akgbwhcx5cyhdzpd0xd15d2he3hjBAwwhgggg8iggggggi2hggg8CB-gow108oqB7gOi4CjgDABB9gmglVAAw0hgggg0iggggggw2hggg0CBghmu508oqBghEm4CngDo4SABB5gq8kZAABB4gs8kZAAwwlgggg0ikgggggi2hggg0iQB-gmu10ohqB8gKqgDAgimgggg0gghggggwtggggwqIBghkw1wshiB7gso1csoDtwDuwIvoSABB7gm+gVAABBghmw10shqB7gOABBghmw10ohyB9gKABBghms54ohyB9gKAgimgggg0gggggggwtggggwqgggggCBghks50ohqB8gq2gxB0oD1wD2wI3gS4oSABB7gm+gVAA")
+    (Credits.append
+      (Credits.cons q539 (Credits.cons q540 (Credits.cons q541 (Credits.cons q542 Credits.nil))))
+      (Credits.cons q543 (Credits.cons q544 (Credits.cons q545 (Credits.cons q546 Credits.nil))))) (by decide +kernel)
+
+theorem q162 : Claim 19342813114100148609220617 131 :=
+  Meter.Fork.certified 19342813114100148609220617 131 3
+    (forkSlots% "Bmig8jhg2igkIDF8hgo7g4iEHiigozg4iEAJgigwbLkig0bkigsTNPmig4rhwljgkIRT6hgk7goiEV2hgwqB+hgs7ggiE+hgg7goiE4hggjhozDX6hgk7goiE6hgkjhwzDkig4jh41iglHmig8jhg2iwlHmig8jholjglHmig87gw1iwkHZ+hgs7gwiE8hgo7g4yD8hgo7g4iEmigsbmigojBmigkrBmig8jBmig8jBmig8jBmig8jBmig8jBmig8jBmig8jBmig8jBmig8jBmig8jBmig8jBmig8jBmig4jBmig8bmig8bmig4bkig0bmig8Tkigob6hgk7gozD8hgk7g4yD")
+    (forkSplits% "Azy-+-v--l-ggggyo-hgggklvDA-goq1g94pChoBigCjoCnwCn4CipDj5DkhElpEmxEn5EohFppFqxFr5FshGtpGuxGv5GwpHxxHy5HzhI0pI1xI25IogJ3pJ4xJt4JvgMwoT55TxgU4oU7wU84U9wa+ob65d-geABB-gmu108g6B7gMAgouggggowgiggggwnggggwkYB+gmu1wohiB6gsug5BkoDlwIm4SABB6gq8gdAAkklggggygghgggggvggggoigBB-gmu5w8giB8gKpwCqgDr4RsgTABB7gm6gdAAglnggggygghgggglvggggoigBB-gos54kh6B+gIugDABB6gm+8YAABB8gms1so5hB5gKAgg5ggggigwogggg4hggggg6EB9gmu1ss5hB6gqy80BywDz4D1gI2oS3gTAggw8hgkgwgokgg5jgggggwopggBB4gm28Y0gM0gHAgw8gggwkgwkggggxjgggggpJB+gms10o5xB7gq080B5wD6oTAgknggggygghggggkvigggoigBB-goq50s5pB+gIghDhpDA")
+    (Credits.cons q143 (Credits.cons q144 Credits.nil)) (by decide +kernel)
+
+theorem q8526 : Claim 4835703279250165070823473 132 :=
+  Meter.Fork.certified 4835703279250165070823473 132 2
+    (forkSlots% "BD8hgo7goiEgigwzggiEF8hgo7ggiEgigwzg4hEAH8hggjh4hEgigwzgoiEJ8hgo7goiE+hgk7ggiE+hgo7gojDL6hgszgozDkig47ggmiwkHN8hgo7ggzDgig4T8hgk7ggzDP8hgozggiEgigkzgwjD8hgozgozDR8hgozggzD+hgk7gwjDT8hgg7ggyDgigozg4iD8hgg7g4yDgig4Tgig4TgigwjB8hgwT4hgozg4hEkigkbkig4TkiggjBkig4bgigwTkigsbkigwTgigk7gozD+hgk7g4iEgigwbgigwjBgigwjBkigoTgigkzgwjD4hgg7ggzD8hgozgozD6hgszgozDgigobgigwjBgigwTgigwTgigob8hgg7gwhEkigsbkigwTkig4TgigwT")
+    (forkSplits% "Av7-6jgg-9-hggw83-lgggy7--gggBAihgwxQhJiRh4BkoCnwCj5CngDkpDl5DmpEnxEo5EphFqxIr5IshJnoJtxJu5JooKnwKv5KnoLwhMx5RyxSz5S0hT1xT25T3hUnoUr4UvgVxwVyoa4hb2ob6wb5pc6hd7xd94d8he9pe+xe-5eg6iBAgg6ggggwlwgggggw2ggggw4GB+gmwxwohiB8gIi4DjwIAgg6ggggwxwgggggw2ggggw4MB+gmwxwohiB8gIl4DmwIAgo6ggggwhwgggggy2ggggw4EB+gms10khqB8gIp4DqwIAggohgggsggmgggg0lgggggiDB+gkuxws5hB8gm08wBs4DtoEugIAgg6igggxhwiggggw2ggggw4QB+gmu1wk55B7gKwgdAgg6ggggxhwgggggg2ggggw4kggggBB-gks1wg55B8gIz4D04R1wTAkg6ggggxhwgggggg2ggggw4EB-gks1wg55B6gq28sB34D44S5wTAog6ggggwhwggggg02ggggw4EB9gmsxwo5hB6go28oB74D8wIAgg+ggggwhwgggggg2igggw4EB-gkqxwk5hB6go08oB+4D-wIgxTA")
+    (Credits.append
+      (Credits.cons q8481 (Credits.cons q8482 (Credits.cons q8483 Credits.nil)))
+      (Credits.cons q8484 (Credits.cons q8485 (Credits.cons q8486 Credits.nil)))) (by decide +kernel)
+
+theorem q1634 : Claim 527765581332629 136 :=
+  Meter.Fork.certified 527765581332629 136 3
+    (forkSlots% "BDmig4bFgigwjho1CHJLkig07g4yEANPmig4bR+hgorhwhFmig4bTViigw7goiEiigw7ggyE8hgojhojEiigkjhgjEiigw7ggjEXoiggkho2iwkIoiggkho2iwkIoigg8gg2igkIZ+hgs7gwxEb6hgkjhgjEgigsrhoiFoig4bmig4bmigo7gwxEmigsboig0T+hgsjhgzEmig4boig4bmigsboigsboigoboig0Toig4Tgigs7g4iEdoig0Toig0ToigwboigsjBoigorB")
+    (forkSplits% "Ar5vgggg+--gggw6--jgggq5-PAjhi2xQhgCjoCpwCp4C-gDg5IhhJpoJixJp4JjhKqoKkxKl5KtgLmpSnxSohTppTqxTr5TshUtpUpwUw4U3gV4oV5oa64a7ob9gcupdvxdw5dxheypezxeAggvggggwyhgggggg8hggg0yBBghoy10kpyB9gMigJAggmgggggphgggggg+ggggolBB-goy1wopiB9gKkgDloDm4InoJogdABB7gom5U5gKABB9gm+kVAABB9gmm5UAAginggggwyggggggo8hggg0SBghmw10kpqB9gKrgDsgJABB8gmihVAAgwnggggwyggggggg+hggg0SB-gqy10opqB9gMugDvgJAgg8ggggwkghggggguggggwKB-gmw1wohqB7gs0g1BxwDywIzgJ04T14c2odABB6gom5Q4gKABB-goy1wghiC9gKAwgvggggwygggggwg8hggg0SB-gmu10ohqB7gM8gJAgkvgggg0yggggggk4hggg0SB-gmwxwghyB6gs0gxB+oUABB6gmykdAA")
+    (Credits.cons q1534 (Credits.cons q1535 (Credits.cons q1536 (Credits.cons q1537 (Credits.cons q1538 Credits.nil))))) (by decide +kernel)
+
+theorem q2815 : Claim 501377302266185 133 :=
+  Meter.Fork.certified 501377302266185 133 3
+    (forkSlots% "BDgig0zgg1C+hgwzgoyEiig4TF+hgwzgwyEAH+hgwzg4zD8hgszgwiEgigw7g4yDgigs7g4zDJiig07golCLiig4TNiig4TPgigs7gglCgigwzg4xE+hgk7g4iE4hgk7g4iEiigwbiig0biig0jBR+hgs7goyEkigsbkigwbkigwbkig8bkig8bkigwjBiig4Tkig8TTkigk7g4iE+hgk7goyEgigo7gwyEgigwjh4jEiig4bkigkjhglCiigozg4iEiigszggjE+hgwzgglCgig0Tiig4biig0bgigw7g4yEgigk7g4yD+hgg7goyDVkigk7g4iDkiggjhozCkig8bkig4jBkig8Tiig4Tkig8T")
+    (forkSplits% "Aoigg+-vggg----lgg+---rigg8-fAihg2xI4I5gBh4B6oCnwCn4CngD7oD8wD94D+gE-oEgxEh5EipIjxIk5IngJlpJmxJn4JnhKopKnwKngLppLqhSrxSs5StpTn4TuhUvpUowUt4UvgVxwawhbzobx5bngcnwcy5cz5d0he1pe2xe35e4hf5pf65iB7hjB8pjBAggpggggguggggggouggggwkDB-gmw1wkpiB9gIioDjwDkwIloJmgdABB7gmghVAAggyggggglghggggkngggggpKB+gmwxwohiB7gqk5cpwDq4DroIsgJAgg5hgggoqghggggouggggwkNB-gmu10khyB8gqo1cuwIAgg5hgggoqgiggggouggggwkVB-gmyxwkhyB9gIwwIAgg5hgggoqgggggoouggggwklggggCB-gmu10khyB9gIywIAkg5hggggqggggggguggggwkFB-gku1wkhqB8goyg1B0wI1oJ24S3oTABB8gmk9UAABB4gm88UAABB6gk84QAA")
+    (Credits.append
+      (Credits.cons q2696 (Credits.cons q2697 (Credits.cons q2698 (Credits.cons q2699 (Credits.cons q2700 Credits.nil)))))
+      (Credits.cons q2701 (Credits.cons q2702 (Credits.cons q2703 (Credits.cons q2704 (Credits.cons q2705 Credits.nil)))))) (by decide +kernel)
+
+theorem q8630 : Claim 649037107316853454357960413151313 130 :=
+  Meter.Fork.certified 649037107316853454357960413151313 130 3
+    (forkSlots% "Bmig87g41iwjIDkigwbFgigsbHJgigs7gw0CALNkigsjBkigsTkig8qhg0Ckiggjh4jD+hgszgwzDP+hgs7g4iEgigsbRTVgiggzgojDXgigkzgwjDmig8zgo1igkHmig87gw1iwkHmig87goljglHmig47ggljwkHmig07g4ligkH+hg0Tkig4bkigwrB+hgsjBkigsjBmig8Tkig4T+hgg7ggzDgigk7gozDkigsTkigsjB+hgojhojEkigwrBkig4bgigk7gozDkigsLkigkjB8hgozggzDkig4bgigwjBgigwjBkig0bkig4bkig4T+hgsTkigsbmigobmigwbkigsb")
+    (forkSplits% "Akog+---ggg+---pwg8---jggo---DAjhgu1U-QhYgpBigChpCkwCm4CihDpoDjxDkxIl5IqgJmxJn5JxgKopK0wKp5KqpLrhMs5R1oSt5SupTv5T2gUwpU4wU64UxhV7oV8way5azhb9wb05b+gc1pc25c3xd4he5pe65e7pjBAogthgggg1gggggghthgggo0CB-gmu10ohqB9gIj4IAogthggggliggggghthgggo0IB-gks10ghqB8gIl4IAkg6ggggwiigggggy2ggggwohBB+gms10ghqB8gIn4DowIABB6gm0kdAAsglggggglgggggggphgggoUB-gkw1ow5R7gIrgDswDt4Iu4RvwSwoUABB7gmukdAAoitggggglggggggjthgggoUB-gks10ghqB9gGywDz4IABB-gmq54gh6B+gGABB-gmqxw84xB5gKAogthgggiliggggggthgggo0CB8gms1sk5pB6gI3wSAkg6igggxiwgggggw2ggggwoFB+gms1wg55B6gK54SA")
+    (Credits.cons q8610 Credits.nil) (by decide +kernel)
+
+theorem q6111 : Claim 9671406557655905211514985 132 :=
+  Meter.Fork.certified 9671406557655905211514985 132 3
+    (forkSlots% "BDiigo7goiEAFgigw7ggjEHgigkjh4yD8hgk7g4iEJgigs7golCmig87g41iwjImig4jh41iwjIL+hgo7gwyD+hggjhgjD4hgozgozD8hgk7gozDN6hgk7gozD8hgk7gozDmig87goljglHmig87g41iwkHmig87gw1iwkHP8hgk7g4hE+hgk7ggiE6hgk7ggzD8hgg7ggzDRiigozggiETViigg7g4iD+hg0T+hgwbiigwrBiig4b8hgwTmig8Tiigobmigsb+hgk7gwiEgigsbiig4biig4bgigsTiigoTmigwLmigsTgiggjhozDiigobiig4bgigsbiigobXmigwbmig0biigsb")
+    (forkSplits% "A33vhggw+++hggw23-lggg6+6vgggCAjhgu1UjJkhBhgCjwCl5CjgDmxDnpIo5IphJjoJqxJkgKrpKpwKr4KswLshMtxRu5SvhTwxTx5TyhUzpUtwUygV1wV2oa05a3gb4wb94b1hc2xd35d-ge4pe5xe6hjBAggqhgggw2wggggggqhgggo6SB-gmq54khyB9gIi4IAgoogggg0hgigggwwqgggggpDB-gku1wghqB9gGlwDmgEnoIogdABB7gmk5QAAgoqggggymwgggggoqhgggo6QB-gmu10gh6B9gIqwDAggwiggg6ggmggggolgggggiDB+gkwxsk5xB8gm28sBuoEvgIwocxgdAggolggw0hgmggggwqgggggpJB-gks10k55B9gGz4c0gdAkgohgggwhgigggg4qgggggpDB9gmuxso5hB9gE5gE6oI7gJ8gdAghqhgggwmwgggggkqhgggo6QB+gmq10o5pB7gI+4IAgg6gggggmwggggggqjgggo6QBghko1wk5hB9gIgxDh5IixJABB6gmugdAABB5gm0gZAA")
+    (Credits.cons q6066 (Credits.cons q6067 (Credits.cons q6068 Credits.nil))) (by decide +kernel)
+
+theorem q5089 : Claim 19342813114361832376639525 99 :=
+  Meter.Fork.certified 19342813114361832376639525 99 2
+    (forkSlots% "BDFyhgwqB4hg8aAHyhgwqByhgwqBJL6hggbNyhgwqByhgwqBP6hggbRyhgwqBwhgkqB2hg4awhgwiByhgwqB2hg4aTyhgwqB4hg8a8hgojhgjEVXZ0hg0iBb6hg8ad8hgkb8hggb8hg4iB8hgoT6hggb6hgkb8hgobyhgwqB8hg8S8hg8S8hg4a8hg0iB8hgob8hgkb8hgkb6hggb")
+    (forkSplits% "A09vw3jg6-gv----j08v---r5-ggPA5gq4gdhwDi4DlgEloEjxGk5GlhHmpHnxHm4HohIpoIpxIqgJsgLvoNlgTxoT4wT74T84b9oc+4cghdihfqpgBrxgBs5gBthhBuphBvxiBw5iBxhjBypjBABB6gom5Q3gMAggg8ggkhohgigggvggggggwygUB5goi9Q3gKj4EkoHAkgguggqiwgghkgg8ggggggopgCB7gk44M3gInwEo4SABB6gmi5Q3gKAgkg+ggoiwgghgkg+ggggggopgCB6go8gZ5gIrwHAgggvggqiwgghggg+ggggggopgCB6gok9Q3gMtwEuwSAggg+wgoiwgghggg+wgggggopgCB6go4kd5gIwwHAggg4ggygkghkgggmgggggiolgIB6gkm5I1gMy4EzgF0gH1oS2wS34dAggg8ggkhoghigggvgggggowygEB5goi9Q3gK54E6oHABB6gmm5M5gGABB6gmm5M4gIAwgg+ggoiwgghggg+giggggopgCB6gkk5M2gK-wHAghg+ggoiwgghggg+gkggggopgCB5gm+8U3gIhxHABB6go48Y5gIA")
+    (Credits.cons q5076 (Credits.cons q5077 (Credits.cons q5078 Credits.nil))) (by decide +kernel)
+
+theorem q6117 : Claim 747667906887785 132 :=
+  Meter.Fork.certified 747667906887785 132 3
+    (forkSlots% "BDkigsjBkigsbFHJLANPkigsjBRT4hg4a6hgszggjEmig87g41iwjImigk0gg2igkImigk0gg2igkImig87g41iwjIVXZ+hgo7ggiEb6hgszg4xEkigorBmigorBmig4bmig8bmig4bkigsbmigsbkigobgigkjhwyEkigojBiigo7ggjEgigo7ggjEkigsbkigojBgigojh4yEkigsbkigobkigobmigkjBdwhgsamig8bmig4bkigorB")
+    (forkSplits% "Asxq4--vgg1+---tgg9---7igw--fAhhk2xMh4BkoCo4CooD6wD74D8gE9oI+wI-4IogJgpJhxJo4JihKooKpwKjxSkpTlxTo4TmhUsoUnxUw4UxoVywazob04b2gcoxcphdqxdrhespetxev5iBwhjBxpjBAgwqggggwuggggggwqhgggo6BBghmw10gpyB+gIiwDj4IAgwqgggggmhgggggwqhgggo6EBghku108oqB9gIlwDm4InwJABB7gmuohBAABB7gm+gVAABB7gmwolBAAg4qggggwmgggggg4qhgggoaBhhkw10gpyB9gKqwDr4IABB6go+kVAAgwqggggymkgggggwqhgggoyEB+gmwxw8g6B8gItwDvgcAggwqhgwmghkgggwqhgggggs6gEB6gm0kd5gGuwHAgxqhgggwmgggggg0qhgggoaB+gmwxw8g6B9gG14IABB6gm+gVAAgh1gggggjgggggg41ggggw0BB9gmwxskhiB8gG34D4wI5oJABB5gm0kVAAgwqhgggymgkggggwqpgggo6gQB+gGAu5DA")
+    (Credits.append
+      (Credits.cons q6059 (Credits.cons q6060 (Credits.cons q6061 Credits.nil)))
+      (Credits.cons q6062 (Credits.cons q6063 (Credits.cons q6064 Credits.nil)))) (by decide +kernel)
+
+theorem q4225 : Claim 501377302266057 136 :=
+  Meter.Fork.certified 501377302266057 136 3
+    (forkSlots% "BADgigw7gg1CFH+hgs7gwyEJLNPkigs7goyEmigg8gg2igkImigg8gg2igkImigg8gg2igkImigg8gg2igkIR+hgs7ggjEiig4zgwiETiigo7ggiEiigs7ggyE+hgk7g4iE4hgk7g4iE+hgwzggjEViigkjhoiE6hgo7ggjEiig0bgig0TmiggUmiggUkig8TmiggUmigoTmigkjB6hgo7gwyE+hgw7ggzEmig0bkig4bgigozg4iEmigobkigk7g4iEmigobiig4b+hgwzgoyEXZ2hg8hBmigoTmigsTmigobmigkjBmiggc")
+    (forkSplits% "Az+7gggw---gggk5-ungggp--PAihi0xQhoBhgCioCnwC8gD9oD+oI-wIg5IhhJipJhwJj5JkhKhoKlxKhgLhoLmxSn5SohTppTqxTrhUhoUsxUsgVtoVuwVvgaw4azwb54bt5cuhdvpdxxdy5dzhe0pe1xeAgwsgggggshgggggw8ggggoyBBghkw1wgpiB9gIjoDk4IlwJmgdABB5go+gVAABB7gmi9UAAgw0gggggsigggggw8ggggoyBBghkw1wgpiB+gGogDp4IqwJrodABB9gki9YAABB6go+gVAABB7gmk5UAA--m----35-----v3x----v78----DB-gmu10ohqB7gso1cxwDywIAog5hggggmggggggguggggwkBB-gkw1skhqB9gmyg1B0wI1oJ2gT3oT44cAgx8ggggwsggggggk8ggggoyBBghks10khqB8gI64I7wTABB7gkwkhBAAghg5hgomogggggougwggggwkjEB6gkwkd2gIwpHA")
+    (Credits.append
+      (Credits.cons q4102 (Credits.cons q4103 (Credits.cons q4104 Credits.nil)))
+      (Credits.cons q4105 (Credits.cons q4106 (Credits.cons q4107 (Credits.cons q4108 Credits.nil))))) (by decide +kernel)
+
+theorem q2369 : Claim 492598389115177 101 :=
+  Meter.Fork.certified 492598389115177 101 2
+    (forkSlots% "BD8hgwiB2hgoqByhgsqBF8hgoqB4hggyB4hggqBAH4hgsiByhg0aJ4hgsiBL8hgwiBN8hgoiBPRTV8hgwayhgsiByhg0agigwrgoyCgigkTgiggbgigwTgigwTgigwTgigwTgigwTgigwTgig4agigwqBgig0agigkT8hgwiB4hggqB2hggTyhg0a2hg8hBgigwLgigkTgig0agigkTgiggbgigwTgigwTgigwTgigwTgigwTgig4iBgigwTgiggTgiggjB8hgwiB")
+    (forkSplits% "Aotrshkgori---3-742----00lgEA8gkugZhIloDpwDp4D7wE8gF9oF+wF-4FghGhpGi5GjhHkpHlxHm5HnhIpoIo5IpgJqwJtoKp5KvgLx4Qp4TpgUzoU0ob1gc2wcq5cpod6gerpfsxft5fuhgBvpgBwxgBxhhByphBzxhB05hB1hiB2piB3xiB45iB5hjB6pjBAoggngggqyggggkgwjggggg2wEB8gkygV4gIigIjoIk4cAoggngggoyigggkgwjgggggyyEB8gkygR4gImgIn4Io4eAokgngggqygggggiwjgggggyyEB5gk+4Q1gIrgIswQAoghngggqyggggkwwjgggggyyEB8gi08U4gGugIAogongggqyggggkg0jgggggyyEB7gmygV4gIwgIAoggngggqyggggkgwjggghgyyEB8gky8Q4gIygIABB8gkygZ4gIABB8gkygZ4gIABB8giy8Y4gGAohgngggoyggggkgwrgggggywEB7gk0gR1gK3gI44I54cA")
+    (Credits.append
+      (Credits.cons q2318 (Credits.cons q2319 (Credits.cons q2320 Credits.nil)))
+      (Credits.cons q2321 (Credits.cons q2322 (Credits.cons q2323 (Credits.cons q2324 Credits.nil))))) (by decide +kernel)
+
+theorem q6659 : Claim 738871813866073 127 :=
+  Meter.Fork.certified 738871813866073 127 3
+    (forkSlots% "Bmigk0gwlDDFshgoiBgigkjBiigojBiigojBiiggrBgig8qh4iEH+hgsbgiggjBgigsb+hgsbgigsb+hgsb8hgobgigobgigsbAJ8hgobiigkbLiigob8hgob+hgsbiigobN+hgsbmigg8gg2CPgiggjBRiigsbmigk0gwlDmigk0gg2CTiigkjBVkigsbXgigsbgigkb6hgk7ggiEgigkbZ8hgobiigkbb0B")
+    (forkSplits% "ABAghmq1gBhgCiwCqgD0oJ1gK4oK94K-wLgxUihVkxVlpamhbopbq5bvxcAgg0iggggyhgggggg1ggggwMBghky1M+gGjwIloJmwJnwcoodpwdAkgolggws5ggggogwqggggg5SB7gGAk4dAgg0gggggwkgggggg0ggggwMB-gk0xI+gEr4DswItoJuwJvgKw4TxwcyodzgeAgiqhgggylhgggggiqhgggoGBghku1Q9gG2oc3gdAgo0igggwyggggggi1ggggwkBBhhiu1Q9gG5wI6oJ7gc8odAgwqhgggylhgggggwqhgggomEBghku1U-gE+ocAgg0iggg4ywgggggg1ggggwsNB+gms108gyB9gGhxIAgg0iggg4ygiggggg1ggggwsZBghkq548g6B-gEjxIAkgqhgggwlhggggwgqhgggo2EB-gmu108g6B9gIn5IAogqhgggwlhggggghqhgggo2EB-gmu10ohqB9gIp5IAogohgggopggggggwqggggg5CB+gku1s8gqB7gIrhEspIthJuxdAgoqggggwkhggggggrhgggo2EB+gkq1w8giB5gKwxDx5Iy5JAkgi0gg5ygggggwg1giggggwsJB5gm2kdAzhFA")
+    (Credits.cons q6582 Credits.nil) (by decide +kernel)
+
+theorem q6655 : Claim 738871813866265 127 :=
+  Meter.Fork.certified 738871813866265 127 3
+    (forkSlots% "BADiigwbiigsbiigwbgig4Tiig8Tgig4TF+hgwTgigsbHiigwbiigwbJiigwbiigwbLiigwbiigsbN+hgo7g4iEPgigsbR8hgk7g4hEgigsT8hgk7ggzDTiigobiigobiigwbViigobgiggzg4hEgigsbgig0bkig8TiigsjBkig0bgig4TkigsbkigkjB+hgob+hgobiigsT+hg0Tgig0T+hg0TiigsbiigsTkigobkigkjBkiggUkiggUkig8TiigsjB")
+    (forkSplits% "Akm0+--vgg0+---3xg+---3xhg4--BAhhiw1QkRl5BhwChgDhwDmpInxIh4IohJppJhwJh4JqhKrpKsxKh4KigLtpTu5ThgUpwUv5UsgVv4aywb34bwhc94chgdxxdyhezxe05e1hf2pf3xf4hjB5pjBAggmggggg4ggggggw1ggggwsEBghkw1w8oiB9gIjoDk4DlwImoJnwJoodAgg0gggg44wgggggg1ggggwsMB-gku1w8gqB9gGq4DrwIAgg0gggg44giggggg1ggggwscB-gmq548gyB9gIt4DuwIA--r----nn-----v-q----vzz----DBghku108gyB+gGw4DxwIAog0ggggw4ggggggk1ggggwsEB-gku1wohiB8gIz4D0wI1oJ2odABB6gm2kdAAogohggggsggggggwqggggg5IB+gks1w8giB7gI4gE5oI6gJ7oJ8wdABB6gm08YAAgokggggg4ggggggg1ggggwsEBghks1s8ga6gI+oD-4DgxIhpJixJjpdABB5gk2gZAA")
+    (Credits.append
+      (Credits.cons q6583 (Credits.cons q6584 (Credits.cons q6585 (Credits.cons q6586 Credits.nil))))
+      (Credits.cons q6587 (Credits.cons q6588 (Credits.cons q6589 (Credits.cons q6590 (Credits.cons q6591 Credits.nil)))))) (by decide +kernel)
+
+theorem q1095 : Claim 492581209243853 137 :=
+  Meter.Fork.certified 492581209243853 137 3
+    (forkSlots% "BDoigwbFmigwbHAJLgig07g4yEmigwbN2hggb8hgo7gwyEPRmigwbToig0bVkigkrhwiEoigk8g4ljwkIqigo8ggmjglIqigo8gw2iglIqigk8go2iwkIoigg8gg2igkIXZ8hgs7g4yE8hgo7ggjEmigszBmiggckig4jBqig4jBqiggrBqig8boigobmigsbgig0boigkcmig8bmig0bqig0bkig8boiggkBmig4jBbqigsbqig0bqig0boigsrB")
+    (forkSplits% "Agh4----gog---jk+t4---ghg----DAlhgw1c+I-oBhgCjoCmwCg5ChxIi5IjhJkpJmwJl5JngKuoKm5KvgLxoLn5QoxRpxSqhUr5UzgV1oV2wV3gaspa4wa54athb6wb74bu5cvhdwpdxxdypjBAggngggggzjggggggwjggg6cBihmw54opyB+gMioJAgguggggg5igggggg4hggg05CBhhmu54gpyB+gKkgJlwJABB8gmo5QAAghiggggg5ggggggk4hggg0JBghkw1wkpiB9gIo4CpgDqgJrwJtocABB8gm6khBAAgwisgg6sgggggwi8ggggggozBB7gm4khB6gGswEABB-gow10gpyB+gIAgwuggggw5ggggggg6hggg0ZBhhmy10gp6B8gOwgJAgwngggggzhgggggg4jggg6MBhho010spqB+gMyoJAgg8gggg4sghggggg8ggggozhBBghms54ohyB8gs4gxB04IABB-gmw1wshiB8gKAgiuggggk5ggggggi4hggg0JBghku1wghyB7gK8wJ9ocABB6gm4kdAA")
+    (Credits.cons q996 (Credits.cons q997 Credits.nil)) (by decide +kernel)
+
+theorem q1094 : Claim 527765581332557 137 :=
+  Meter.Fork.certified 527765581332557 137 3
+    (forkSlots% "BDoig0bFHJL8hg8iBNPkig4bARiig0bTkigo7ggjE8hgojh4yEVgigsjh4yEmigwjBXZ+hgsjhoyEbiigojhoiEgigw7ggyEiigojhwzDdoiggkho2iwkIqigk8go2iwkIoigg8gg2igkIfmig8boiggkBiigwrBoigobmigsbgigwjhozEoiggkBmig8boig4biig0jBoiggkBmig4jBgigo7ggjEoigwrB")
+    (forkSplits% "ggggggggghgggggggkgggBgh4----nog---jk-n4---gh8----Dlhigykojp4hUlhgwxgBgJhpBh4BjgCloCrwCi5CjpJswJk5JxgK0oKl5Km5QnxRopSpxU14U7gV8oVqpa9wa+4arhb-wbs5ctpjBAgwngggggzhgggggg4jggg6MBhho010spqB+gMioJAggvggggwphgggggg8hggg0pBBghoy108o6B8gOkgJABB7goihVAAgguggggwkhgggggg+ggggoTB-goy1wgpqB9gKmoDo4IpoJqgdAgggvggwpihggggg8hggggg0piBB7go+kZ5gKn4HABB7goi9UAABB9gmk9UAAkwjgggggzggggggg4jgggaBhhk01ospS+gGt4CuoJv4Sw4bABB8gmk9UAAghnggggwpggggggk8hggg0JBghmw10kpqB+gIygDzgJABBhhmy10opqB+gKAggsggggoighgggggvggggwmBB+gow1wshiB8gq0g1B2oD3wD4wI5gJ6odABB6goykhB4gKABB-goy1wghiC9gKABB-gmu10ohqB9gIA")
+    (Credits.cons q1042 Credits.nil) (by decide +kernel)
+
+theorem q7805 : Claim 774056185956549 128 :=
+  Meter.Fork.certified 774056185956549 128 3
+    (forkSlots% "BDiig0biig8TgigojBgig4Tiig0TiigsbFiig0biig8TgigojBgig4TiigsjBgigojBAH+hgsb+hgsb8hgwT+hgobJ+hgwbgigwTgigwbgig4T+hgsbgig4TLiig0Tiig0biigwbNiigwbiig0biig8TgigwTgigsbkigg0gomCkigg0gomCP8hgwTRgigobgigobT+hgsb+hgsT6hgszggjE+hgoTkig4Tiig0bkig4biig8T8hgoT8hgwT+hgsT8hgoTkigoTkigwT")
+    (forkSplits% "Arsvgggwvx9hggwizzlgggqsvPAghks1YhoCowCvgDypIzxI05I1hJvoJv4Jw4KvgLvgM2xT3hU14U8gVgxVmpan5ao5bthcvgd45d5he6pe7xeAgg4igggg0igggggg2ggggwiBBghk0xM8gKiwIjgJkgKl4cmodn4dAgg4iggggkjgggggg2ggggwiBBghk0xM8gKpwIqgJrgKs4ctwdu4dAggpiggglkigggggo0ggggwihBBhhiwxQ8gIxoDygKzgU04cAggwgggggihigggggrggggglGB-gkwxwghiB9gG2wD3gE4oI54I64J7geAgg4gggggmiiggggg2ggggwizBBghku10ghqB8gK94D+wI-gJAgg4gggggmioggggg2ggggwiDBghkw1wohiB8gKh5DixIjhJk5dlheAwg4gggggmigggggo2ggggwiDB9gmwxsgha7gIp5DqxIrhJs5dABB6gkw8YAAghoiggglkigggggw0ggggwihBBhhiwxM7gIupDvhKwhUx5cA")
+    (Credits.append
+      (Credits.cons q7770 (Credits.cons q7771 (Credits.cons q7772 Credits.nil)))
+      (Credits.cons q7773 (Credits.cons q7774 (Credits.cons q7775 Credits.nil)))) (by decide +kernel)
+
+theorem q3575 : Claim 1208925820109409407205449 132 :=
+  Meter.Fork.certified 1208925820109409407205449 132 3
+    (forkSlots% "BDF+hgwTAH+hgszg4iE+hgwTJ4hgk7g4iELN6hgo7g4yDP0hg8S2hg8S8hgszgoyD8hgszggkD8hgs7gwjD4hgk7gozD8hgszg4jDoigwjh4ligkHR+hgs7gojD2hggzgojDT2hgg7ggzDVX6hgozgoyD2hggzgojD8hg86gojD+hgwb+hgwb+hgwb8hgo7ggxEoigoboigsT+hgwT+hgozgozD8hgs7g4zD+hgwb+hgsjB+hgsb8hgszg4zC+hg8ihwjD2hgg7ggzD8hgszg4jD+hgwT+hgwb+hgsb+hgwToigwLoigsT+hgwT")
+    (forkSplits% "Akww---vygg---vykk8---pwwn---DAkhgsxUgRhgBhpBi5BioCkwCk4CjhDkpIlxImhJkoJn5JlgKoxKo4KphLqpLrpRshSt5SupTqwTv5TwxUr4UkgV1oV2oaxxa5gbyxb74bzhc8od0xe15e2pjBABB8gouxwghqB7gIAgiugggggpjgggggo4hgggkpGB8gouxwghiB7gIjgJAgjmgggggphgggggs4hgggkpEB8gos1wkhiB7gImgDngJAgquggggkphgggggg5hgggkpEB+gku1sghqB8gGpoTABB8gkutsk5hB6gGAggiigggoggpggggwhgggggkBB9gkytoo5hB6gow80BsgEtoEw4HxwIygSzoT0odAggwwigkhgioigghngggggwkpigEB5gm48U3gGu4EvgHA-9x----72+------n+---727----DB+gks1sk5pB6gK3oR4oTAoiuggggkphggggog4hgggkpEB+gko10k5pB6gI6oTABB8gmsxwk5pB7gGAgiugggggphgggggg8hgggkJB9gkutog5hB6gG9gJ+oT-gdA")
+    (Credits.cons q3523 (Credits.cons q3524 (Credits.cons q3525 (Credits.cons q3526 Credits.nil)))) (by decide +kernel)
+
+theorem q2270 : Claim 492581209244965 127 :=
+  Meter.Fork.certified 492581209244965 127 3
+    (forkSlots% "BD+hgwbiigwbiig0biigojB+hgwbiig0biigwbgigsbAF8hgs7g41B6hgo7g4hE+hgwzg4iDH+hgwzggxE+hgwzgoiEJ8hgs7g41Bgig0Tgig0TLiigsjBNiig4TP+hgwT+hgwTR+hgwTiigsbiig0LiigsTT+hgwTiig4Tiigg7goyDiigg7ggzDiig4T+hgsjBiigsjBiig4Tkig0biig4Tkigobiigob8hgsbiigobkigsTiigsTkigsT8hgsTkigobkigwTkigsbkigojBkig8biigwb")
+    (forkSplits% "A0th+---ggg----3gg----32lg4--DAhhiw1Qh4CqgDqoDoxDpxIq4IqhJqoJrxJs5JqgKtpKuxKq4KvhLqoLw5SxhTyxTz5TroUywU24U44a6ob9gci5cqod0pe1xe25e3hf4pf5xf6pjBAgg4gggggojggggggsggggwSBghk0xM8gKiwDjwIkgJl4JmgUngdowdp4dAggghggggqghggggwjggggg6SB9gmyts8giB7goog1Bs4DtgEugIvwIwoJxgeABB8gkygZAAggwhgggw0ghgggggnggggglrBB+gmwxw8gqB7gKz4D0oI14IAgg4hgggkphhggggguggggwycB-gmu108gyB9gI3wIA--n+---72+----v-x----vtr----DB-gmyxw8gyB+gG5wIAkg4hgggkphgggggiuggggwyEB-gku1wwgyB8gI7wI8wdAgh4gggggohgggggwuggggwyUB9gms1w8giB6gK+wD-wIghJh5JAgo4gggggphgggggguggggwSB-gkwxowgiB6gIjxDkxIlhJmhdnxdA")
+    (Credits.append
+      (Credits.cons q2170 (Credits.cons q2171 (Credits.cons q2172 (Credits.cons q2173 Credits.nil))))
+      (Credits.cons q2174 (Credits.cons q2175 (Credits.cons q2176 (Credits.cons q2177 Credits.nil))))) (by decide +kernel)
+
+theorem q7626 : Claim 324518553658426727557212206530701 133 :=
+  Meter.Fork.certified 324518553658426727557212206530701 133 3
+    (forkSlots% "BD8hgo7gwxEF+hgo7gozDH+hgs7ggiEJgigwzgwhEgigwzggjD+hgs7gwhEgigw7gokDgigs7gwzD+hgszgwzDgigs7gwzDgigw7gozDAL+hgw7gwiENP+hgojhwxEmig87gomigjHRgigs7g4yDgigs7ggjD+hgk7gwjD+hgo7gwjDmig87gw1iwkHmig87g41iwkHmig87g41iglHmig87g41iglHiig8zgw1iwkHT4hgg7ggzDiig0biig8T+hgwb+hgk7gg0CgigkbgigojBiig0bgigwjBgigwjBiigwjBiigkTiig0TgigsjBiig0jBgigwjBiigwjBiigsbgigsb8hgwTV6BgigsjB")
+    (forkSplits% "Agmy+--3lhw+--rg7z0---ggo----CAjhgsxcjJhgBjgCloCn4CkhDlxDm5InpJwwJxgKwoKoxKp5KqhL0oL2wRr5RshSthTupUvxU3gV8oV94V+gawpa-wag5axpbyxbh5bzxc0hd1xd25iB4pjBAkgshggg4pgggggwgshgggonBB-gmu10gh6B8gKi4IAkgshggg44gggggwgshgggojDB-gmw1wkhyB8gKk4IAkgshggg4ohggggwgshgggojFB-gmu10ghyB8gKm4IA--v+----9+------1-----y-----DB-gkyxs4giB8goo1YogEpoIq4IrgJs4St4TugdvgeAkisgggg4ogggggwishgggojBB-gkwxwohiB8gIywDz4IABB7gmo1QAAkguhggg4ogggggwguhgggojBB+gou10gh6B8gK14IA--v+---59-7----90-----y-----DB-gks1wk5xB8gom1Y4gE5oI6gd7odAkhshggg6ogggggwgshgggojBB9gms1wk5xB7gIihTAgigshg6ogggggig8hgggggpjhggQB6gmykZA35GA")
+    (Credits.cons q7612 (Credits.cons q7613 Credits.nil)) (by decide +kernel)
+
+theorem q1805 : Claim 324518553658426727275737229820057 135 :=
+  Meter.Fork.certified 324518553658426727275737229820057 135 2
+    (forkSlots% "BD8hgo7goiEFiigs7ggiEiig4zggjEAH8hgszgoiEJiigs7gwiELiigs7gwjDiigs7gwjDNiigs7gwzDmigg0g41iglHP8hgszgwzDR8hgk7gwyD+hgwzgwjD4hgk7gozDmiggUmiggUmiggUmiggUmig4bmigsjh4iDiigs7gwjDgigw7g4jDiig4TiigojholCgigozgozDmigo7ggkDiigo7gwzDmigozgozDmigk7g4jD+hgozgwjDiigs7gojEgigw7gohEmig4Tmig4Lmig0TmigwbmiggUmiggUmiggUmiggUmiggUmiggUmiggUmiggUmiggUmiggUmiggUmiggUmig8Tmigs7g4yDmigwb8hgszgoiE")
+    (forkSplits% "Ak2x-x-jhkj----lgg+---rsiggFAghk0xs04pChQjwCm4CmgD3gF4oF5wF64H7gI8oI94ImgJ+oJ-wJm4JngKgxKp4KrgSh5SihTjxTk5TlhUmpUmwUm4UugVwwaxobmwbzocnxco5dpheqperxes5ethfupfvxfw5fxhgByxgBzhhB0phB1xhB25hB3hiB4piB5xiB65iB7hjB8pjBAkg8gggg4pgggggwg8ggggonBBghku10ohqB6guyg5Bi4IAkg8ggggwpiggggwg8ggggomBBghkw1wshiB8gqwg5Bk4IlodAki8ggggwpgggggwi8ggggomBB+gmwxwohiB8goyg1Bo4IAkw8ggggwpgggggww8ggggomBBghku10ohqB9gIq4IAkg8gggg4pgggggwg8ggggoGB-gmuxs0xZ8gq28oBs4ItwcAkg8ggggwpghgggwg8ggggomhBBghks10o5xB8gqk5cv4IAsg8ggggwpgggggwh8ggggomBB+gmwxww5hB6gsqxYy4IAkk8ggggwpggggggg8ggggomBB+gkuxss5Z6goy8wB04I1oS2wTA")
+    (Credits.append
+      (Credits.cons q1734 (Credits.cons q1735 (Credits.cons q1736 Credits.nil)))
+      (Credits.cons q1737 (Credits.cons q1738 (Credits.cons q1739 (Credits.cons q1740 Credits.nil))))) (by decide +kernel)
+
+theorem q2822 : Claim 527765581332809 133 :=
+  Meter.Fork.certified 527765581332809 133 3
+    (forkSlots% "BD+hgsjhg1Ckig4bkigsjhg1CAF8hgkrhoyEkigwjB8hgkrh4yEH8hgojhoyEJyhg0iB4hggbgigw7g4hEgigs7gojE6hgkjhgjEL8hgojhoyEiig07golCmig8jhg2iwjImig8jhg2iwjINkigwbPkigkjh4hER8hgo7g4iEiigozgghEiig0Lkig0bkig4bkig4jB+hgorh4yEkig4bmig4bkigk7g4iEmigobkigo7gwyE8hgojh4yEkig4jBkig4bmigobkigwT6hgk7g4iE+hgs7ggjEkig4jBkig4bkig4bT4hg0SmigobmigwTmigsbmigojBmigkrhoyDkig4b")
+    (forkSplits% "Akhg----hgg----pgg+---zkgg+--DAjhg0xQ-QgpBh5BhoClwCl4ClgDipDj5IlgJkpJlxJl4JmhKnpKlwKo5KmgLp5RqxSr5SspTt5TuhUloUqwUy4U1gV2wav5a3obwxb5gcxpc7wcy5d0he1pe2xe35e4hf5pjBAgguggggg0hgggggg+ggggoyGB-gow108oqB8gMioDj4IkwJAggvggggw0ggggggg+ggggoyCB-goy1w8oyB8gMnoDo4Ip4TAgg4ggggglghgggggngggggpKB+gmwxwohiB7gq0gxBrwDs4DvoIwgJxwTAggg8ggoqghwggggvgggggg0klQB5goi9Q3gKt4EuoHAgg8ggggoqghgggggvggggwkNB+gou10ohqB8gqo1czwD0wIAog+ggggw0ggggggh+ggggoyCB-gmu10ohqB8gK44IAgi+ggggw0ggggggo+ggggoyCB-gmwxwkhqB8gI64IAgouggggg0ggggggg-ggggoyCB+gmuxwkhiB7gI8oD94I+wJAgog+ggw0wgggggg+gghgggoyiCB5gmygd4gGzxHA")
+    (Credits.append
+      (Credits.cons q2706 (Credits.cons q2707 (Credits.cons q2708 Credits.nil)))
+      (Credits.cons q2709 (Credits.cons q2710 (Credits.cons q2711 (Credits.cons q2712 Credits.nil))))) (by decide +kernel)
+
+theorem q6786 : Claim 742170348748873 122 :=
+  Meter.Fork.certified 742170348748873 122 2
+    (forkSlots% "Biig8zgw1Ciig8zgw1CD8hgsT6hgoT6hgoT6hgob8hgsT8hggb6hgsT6hgoT6hgoTF+hgsT+hg4iBAH8hgsb6hgob+hggjB+hgwT+hgob6hgkb8hgob+hgsbJ8hgsbgig0Tgigsb8hgsT+hgwTL8hgkb8hg46gwyDN8hgwT8hgsT8hgsT8hgwT6hgsT8hgsTiig8zgw1Ciig8zgw1Ciig8zgw1CP+hgwT+hgob8hgwT+hg0TR+hgoT+hgwT+hgob+hgsT+hgsT6hgoT+hgkb+hgsTgigoTgigsb")
+    (forkSplits% "Azn1gggwkvqhgggys0igggkvqJA+gmo1chgBioBjoCt4CwoD7pIwgJx4J6wKghTwoTjpUq5UrpVsxatpbyhc8xeAg4ohggggoggggggwqgggggBB+giuxM7gGkgEloImgJn4JooSpwSqgcr4cswdAgoolggwkhhgggggxqgggggpiCBghiq1Q5gKugCvoSAgoggggoygggggggolgggggyEB-giu1M7gIygCzoC0oD14D2oE34R4gS5oSAg4ogggwkhggggggyqgggggpCB-gks5Q8gI7oC8wD9gE+oS-wSAgoolggwkxggggggxqgggggpCBghiq1M4gKhhCipSAg4ogggwkhwggggwhoggggghCB-gis1Q8gGkxDlhEmxTnhUohcpxcA-vu---3t-------36-----t7----DB+gkwxM8gGu5DvpEwhSxpSAowhggggwgggggggongggggSB9gkwxoohS7gGzpD05D1pE2hI35I4hS5pS6hdA")
+    (Credits.cons q6766 (Credits.cons q6767 (Credits.cons q6768 Credits.nil))) (by decide +kernel)
+
+theorem q9348 : Claim 812539092926473 130 :=
+  Meter.Fork.certified 812539092926473 130 3
+    (forkSlots% "Boigk8g4lDoigk8g4lDD+hgobiigkjBiigobFgigkbmigob+hgwbH+hgob+hgwbAJkigkzBiiggzBLkiggjBgig8qh4iEiiggrBkigkrBgigsjBNmigobiigkjBP6hgob+hgobmigobmigwb4hg8ihwiERgigkjB8hgkbgigsjBgigkb6hggjh4iET+hgobVkigkjBiigkjBoigk8g4lDoigk8g4lDXZkigkjBkig8yBiiggjB")
+    (forkSplits% "ABAghoq5gBhIiQjwBn4BrgCuwCv4J4wK74ThhUnhVppVsxVthWu5ZvxaAgjnggggkpggggggg8igggkJBghky1M+gGkoDlgTmoTAgj3ggggkxggggggg4igggkRBghku5Q9gIogTpoTqoUAgjzggggkhhgggggs4igggkhBBihkq5Y7gMs4CtoUAgngggggyggggggggshgggoCBghmw9M9gKwwCx4CygDzwD0wS14S2gT3gUABB3gs2kdAAgnnggggkhgggggg48igggkBBhhms9Y-gI5oD6gTAgjhgggggxggggggo8igggkhCB-gku1soha6gK8wC94C+oD-gJghTAgjjggggghhgggggg8igggkhEB+gks5soha6gKi5CjpDkhJlhTmpTAgjnggggkhwgggggs8igggkhgCBhhku5U9gKopDAgmuggggyggiggggkuhgggoigCBghmu50ohyB7gOqxDr5SABBhhms9Y-gIA-5x----t-------7x+---39-----DBghms90ohyB9gKwxDx5Ry5SA")
+    (Credits.cons q9332 Credits.nil) (by decide +kernel)
+
+theorem q778 : Claim 477188046459013 91 :=
+  Meter.Fork.certified 477188046459013 91 2
+    (forkSlots% "BD2hgkTFyhgwiB2hg4iBH0hgkiByhg8pB0hggTJAL4hgwiB2hgkT4hgoTN2hg4aP2hggb8hg46ggyDRT0hgkiB8hgo7g4iE8hgo7g4iE8hgo7g4iE8hgk7ggiEV2hg4a4hggb4hgoT4hgoT4hg8iB4hgsyB2hgkT4hgoT4hggyByhgwa2hg4a4hg8qB4hgwiB4hg8a4hgoT4hgoT2hgkT4hgoT4hgoT4hgkb2hgkT4hgoT4hggb2hg4a4hgsiB2hgkT")
+    (forkSplits% "Awzhg--hnhg----zggnn---juig+-DAe+I-wBhwCg5CjoDmwDh5DqgEroEixEjxHs4HkhIroIlpJwwJmhKnxKy4KoxLp5R0gSqxSr4S1gTrpT2wT44TspUt5UuhWvpX54bwhc6ocxxc7wdy5dzxe84e0xf1pgB2pjBAggk7ggooqgggggk7ggggggohpBB6gm2kdAiwHAggkrggio4gggggk7ggggggohhDB5gm+8UAkwElgIAggwshggiqggggg5mggggggglkUB4gmwkZ3gGngFogHpwHABB2gqw8YAAkgkrgggoogggkgk7ggggggohhBB6gmy8QAtwEuwHvgIAgwk7ggoooggggwk7ggggggohhBB5gmwkdAxwHAgg07ggoooggggg07ggggggohhBB5gowohBAzwHABB5gm6gZAAggwshwiiigiggg5mgggggkglkEB6gkwkhB5gE3gFAggk7ggooogggggk7ggwgggohhBB5gmwgdA9wHA")
+    (Credits.cons q770 (Credits.cons q771 (Credits.cons q772 Credits.nil))) (by decide +kernel)
+
+theorem q8918 : Claim 19342813114643307353341989 131 :=
+  Meter.Fork.certified 19342813114643307353341989 131 3
+    (forkSlots% "BDiigwTiigwbFiigwbH8hgs7gwiEgigszggiEgigs7ggyDgigw7golCAJLiigwbN6hgo7goiEP8hgk7gozDkig87g41iglHkig87g41iwkHR8hgs7gozDgigszggiEgigojhwyDgigk7gwjD4hgk7ggzDT6hgk7g4yD8hgk7goyDkig87g4liwjHiig4b8hgs7ggyE6hgo7g4xEkigobkigobkigobkig8bkig8biigwbiigsb+hgojhojEgigorhwjEiig4bkig0jBiigg7gg0CkigoTiigoTkigsL4hg8ihgzD8hgk7gozDiigwjBiigwbgigsjBiigwTkigwTiigwb")
+    (forkSplits% "A7i--jgg11-jggg6--jggg02+vgggCAihgyxQ-YhoCkwCm4CroDgxDh5DihEjpEkxEl5EmhFnxIrgJrwJo5JsoKp5KqhLrgMrxMspStxSuhTvpTwxTx5TyhUroUvwUx4UzoV0wa1gbzxb74b0pc1xd+ge2pe3xe4hjBAgg8ggggkxgiggggg3ggggwyYB-gmu10ghyB7gMi4DjwIAgg8igggkhhiggggg3ggggwyQB-gmyxw8gyB7gMlwIAgg4ggggwghkggggwrggggglpCB+gmwxwghiB8gok5cnwDogEpoIq4IAgo8ggggkhgiggggi3ggggwyQB-gmu10khyB7gMt4DuwIABB4gq8gVAAgg8gggglhwiggggg3ggggwyUB+gms10k55B6gs28wBw4DAgg4lggwyggmggggwrggggglJB+gmu1wk55B9gGygdA--n----t--7-----0-----62----DB-gks1wk5xB8gom1Y2wD3gE4oI54S6wTAwg8ggggkhgiggggo3ggggwyQB9gmsxwo5hB6go08sB84D9wIA")
+    (Credits.cons q8899 (Credits.cons q8900 (Credits.cons q8901 (Credits.cons q8902 (Credits.cons q8903 Credits.nil))))) (by decide +kernel)
+
+theorem q92 : Claim 9671406557182015699943441 128 :=
+  Meter.Fork.certified 9671406557182015699943441 128 3
+    (forkSlots% "BDFH8hgo7g4iEiig0TAJLgig8qhozDNP6hggjhoiEiigwjBiiggjhozDR6hgk7g4jDT2hg8S+hg8ihgzD4hggjhozDiig0jhw1iwkHkig4jh41iglHkig4jhgljwkHVkig4jho1igkH6hggjhgiEkigobkigobkigkjBkiggrBkig4jBkig4jBiigwbkig4Tkig4TgiggjhozDkigojBkigojB8hgkrhojEkig4bgigg7gwjDgigg7gwjD4hggjhozD4hggjhozDgigsbkigojB8hgk7ggiEkiggjBkigsbkigojBkigojBkigkrBkig4jB")
+    (forkSplits% "Ajj--jgg---gggg8--ggggo89-HAhhiy1MhoBjoCmwCm4CmgD6wD74D8gE9oE+wE-4EghFhxIm4IihJjpJkxJn4JlpKmxKn5KqgMo5RppSqxSm4SrpTsxTm4TvgU1oU2wU34a44btpcuxc5wdvhewpexxey5ezhf0pf1xfAgkuggggxhghggggxnggggw4IB+gou10gh6B9gIioDABB6gm2kdAAgk2ggggwwghggggxnggggwoIB+gms10ghqB8gIkgDlwIAgmuggggxgghggggxnggggwoIB+gos50khyB9gIooDpoSABB5gm0kdAAgkuggggwgghggggwvggggwoIB9gqs50ohqB7gMroDswDtwIuwSABB5go2kdAAgw4gggokgwkgggg4hgggggqDB9gmu1sk5xB6gqy80BwwDx4DzgS0gTAggo8hgogwgoigw4jgggggwkxggBB4gm0gZ2gIygHABB9gos1wk5xB9gGA")
+    (Credits.append
+      (Credits.cons q63 (Credits.cons q64 (Credits.cons q65 Credits.nil)))
+      (Credits.cons q66 (Credits.cons q67 (Credits.cons q68 Credits.nil)))) (by decide +kernel)
+
+theorem q8582 : Claim 791648372016209 95 :=
+  Meter.Fork.certified 791648372016209 95 2
+    (forkSlots% "BD4hgoT4hggbAFwhgsiBwhgsiBH4hggTJ4hg4iB4hg4iBL2hg4aN2hgwa6hgszg4iE6hgszg4iEP4hggTR0hg4a0hg4aT4hggT6hgk7g4iD4hg4a6hg4a6hg8a6hgsT6hgsT6hgsT6hgkb6hgkb4hgoT6hgkb6hgkT4hggb6hgkb6hgsT6hg0a4hg4S0hg4a6hg8S4hg4S6hg4S6hg0a6hgkb6hgsT6hgsT6hgsT6hgkb6hgkb4hgoT6hgsT")
+    (forkSplits% "A86tohigg6w+----l969+--71bA5gog9UhoDk4DkgEkwE7gF8oF9wF+4F-gGgxGh5GihHjpHkxHl4HlhImpInxIk4IohJkoJpxJq5JooKqoLk4StoTvwTxgUy4bz4c1od4oe6ofrhgBsxgBt5gBuhhBvphBwxhBx5hByhiBzpiB0xiB15iB2hjB3pjBAggg6iggi5gggggw2ggggggwoxMB7gk2kZ5gGioHjoIAoggqigxixgggigw0ggggggwoxIB8giu0U3gGmwEn4SAggo6igwixgggggy2ggggggwoxIB5gm2kZ4gGpoHAggg+iggixgggggw3ggggggwoxIB5go2kd3gKroHsoIAggg6igwixwggggw2gggggkwoxIB5gm4gZ3gIuoHAggg0hwoxogigggorgggggkgxiRB6gk2gd5gEwoFAogg6igwixgggggw2gkggggwoxIB5gm6gV4gG0oHAwgg0kwoxogggggoqgghggggxiRB7giygd3gG24E3wSAgwg6igwixgggggw2ggogggwoxIB4gm48U3gG5oHA")
+    (Credits.append
+      (Credits.cons q8565 (Credits.cons q8566 (Credits.cons q8567 Credits.nil)))
+      (Credits.cons q8568 (Credits.cons q8569 (Credits.cons q8570 Credits.nil)))) (by decide +kernel)
+
+theorem q6782 : Claim 740246203400265 122 :=
+  Meter.Fork.certified 740246203400265 122 2
+    (forkSlots% "BD6hgkbF6hgkbAH+hggb8hgkT8hgkb+hgoT8hgkT+hg4L+hg4LJ+hg0T8hgwT8hg8a+hgwT8hg0L+hg4L8hggb+hg4LL+hgkb8hg0L8hgsT8hgsT8hg0L+hgkbN8hggT8hgkT8hgkb4hgkT4hgkT8hgkT8hg46ggjD4hgkT4hgkTiig07go2Biig4zgo2Biig4zgo2Biig4zg4lCP8hgkb8hg0L8hgkb8hg0Liig4TiigkbiigoTiigsT4hgkTiigob8hgsT8hgkb+hgkT8hg0Liigwb8hgsT")
+    (forkSplits% "A7l1ggg--rqhgggyl0iggg0r6PA+gkuxQhQjgBloCm4CuoDxpHyxHz5H0hI1pI2xI35IlgJ4pJl4J3wKlwS+gTopUp5UqpVrxaspblgc5xd6he7pe8xeAgqolgggmhggggg0wqgggggtCB+gkuxQ8gGioIAgqolggwshggggg0wqgggggZB+gkuxQ6gKk4cAgqggggwghhgggggwqgggggpCB+gkuxI5gIngDowDpgEqgJr4RsoStgeAgqggggwghkggggggqgggggpCB+gkuxI8gGvgDwwDxgEygJz4R0oS1wT2weAgqhgggwkhggggggwqgggggpCB+gku1M9gE4gD5wD6gE74R8oS94SAgqggggggxggggggwqgggggBB+giuxE5gG-gDgxDhhEipIjhJk5RlpSmhcn5cAgohlgggpgggggglwigggggkhggggCB+giytI8gEtxEu5HvhTwpdA")
+    (Credits.cons q6761 (Credits.cons q6762 (Credits.cons q6763 (Credits.cons q6764 (Credits.cons q6765 Credits.nil))))) (by decide +kernel)
+
+theorem q5415 : Claim 528865092968977 89 :=
+  Meter.Fork.certified 528865092968977 89 2
+    (forkSlots% "BDyhgwiB4hggTF4hggTAH0hgwawhgoiB4hggT4hg4aJyhggyB4hg8SLyhgkqB4hg4iBNohg4hB4hg4hBP0hg0iB6hgk7gwiE6hgk7gwiER4hg8ST4hggTV4hg8S4hg8a4hggT0hg0qB0hg0qByhgoqB4hggT4hg4a0hg8xB4hgsqByhgwqB4hgsiByhg0iB4hggb4hggT4hg8a4hggT4hggb4hggT0hg0iB4hg4ayhgkiB4hggT")
+    (forkSplits% "Asugh+-sukg----8gnzz5--nzjh4-DAd-YghChwCh5CihDk4DmgEmoEmwEj5EkpHmwHlpInwImxJs4JnxKv4KohLppRywRqxSm4SmgT1oT3wTr5Us5VthXuhY4gcvpc5gdwpd7oex5e9ofyxfz5gB0pjBAggk8ggwwpggggghvggggggwo4EB5gm+8U3gIi4EjoHAggk8hgwwohgggghvggggggwooUB4gm08YzgOloHAgiksggwwoggggghvggggggwooEB4gm08Q3gGowEp4EqoHr4PAggm8ggwwoggggwhvggggggwooEB5gk0kZ1gKt4EuoHAggk9ggwwogggggpvggggggwooEB5gm2kZ2gKw4ExoHAggk8ggwwsggggghvgggghgwooEB1gm08UxgMz4E0oHAggo4jgookghggwwngggggigxwIB4gm2gZ1gK2gHAwgk8hgwwoggggghvgoggggwooEB5gk88U1gK6oHAgwk8hgwwoggggghvggogggwooEB4gm0gZ3gG8oHAggs8hgwwoggggghvgggkggwooEB5gk08Y0gK+oHA")
+    (Credits.append
+      (Credits.cons q5400 (Credits.cons q5401 (Credits.cons q5402 Credits.nil)))
+      (Credits.cons q5403 (Credits.cons q5404 (Credits.cons q5405 Credits.nil)))) (by decide +kernel)
+
+theorem q1811 : Claim 527765581332633 135 :=
+  Meter.Fork.certified 527765581332633 135 3
+    (forkSlots% "BDmigorhg1CF+hgsjhg1Ckig0biigw7gg1CAHgigsjhg1CJ8hgkbkig0Tgigw7ggzEkigkjhgjELNmigsjBPmig4bR8hgojhgyEiigw7goiE8hgojhojEmig8jhg2igkIoiggkho2iwkIoiggkho2iwkIoigg8gg2igkITkigojhoiEVmigsbgigsrhwiFoig4bmig4boigobkigo7gwyEoig0T+hgsjhgzEkig4boig4bmigsToigsboigwboigwToig8Lgigo7g4iE+hgo7gwiEoig0Toig0ToigwboigsjBoigorB")
+    (forkSplits% "Az5vgggg+--gggw8--jgggy5-PAihk2xQhgCjoCnwCn4CghDh5IihJnoJjxJk5JogKvoKlxKm5KygLnpSoxSphTqpTrxTs5TthUupUnwU04U4gV5oV6oa7gb8ob+gcvpdwxdx5dyhezpe0xeAggvgggggzhgggggg8hgggkzBBghoy10opqB9gMigJAggugggggphgggggg+ggggomFB-gow10gpqB8gMkoDl4ImwJAgimgggggpggggggg+ggggomBB-gmw1wkpiB8gKpgDqoDs4ItwJu4SAgghvgggzghggggk8hgggggkzgBB6go2od5gIr4HAgingggggzggggggo8hgggkTBghmw10kpqB9gKwgDxgJABB8gmm5UAAgwvgggggzggggggg+hgggkTB-gqy104oiC9gMzgJAgg8gggg4kghggggguggggwsKB-gmu10ohqB8gqo1c1wD2wI34TAog+ggggwpggggggh+ggggomBB-gmu10ohqB8gK94IAgkvgggggzggggggk8hgggkTB-gmwxwohiB7gK-gJA")
+    (Credits.cons q1715 (Credits.cons q1716 (Credits.cons q1717 (Credits.cons q1718 Credits.nil)))) (by decide +kernel)
+
+theorem q4888 : Claim 527765581336851 99 :=
+  Meter.Fork.certified 527765581336851 99 2
+    (forkSlots% "BDFHyhgg6B2hg8ayhgsyB4hggbAJ0hgsqB2hg8S6hg4a6hgkT6hgkTL2hg8a4hggTN2hg8a6hg4aP6hggbRT2hg8a8hgojhojE+hgsjhwyE+hgsjhwyE8hgojhojEV0hgwqBX6hg0aZ6hg4a8hgkb2hgw6B6hgkb0hgwyB2hg8iB6hgkjB0hgwqB+hggT+hggT+hg4iB+hgkjB6hgkb")
+    (forkSplits% "A4unw--j7tg-----j079---xung63DA+giqktBhoDiwDj4DogElpEm5HpgIvoIygJ1gKn5K3gLohTooT4wT64T7gU8wb94bphc+wcgxdixeq5frhgBspgBt5gBupiBvpjBABB7goo5Q4gMABB6gom5Q4gKAggg8ggyokhggggguggggggwpgSB6gmm5M3gKk4EloHmwSnoeAoggugggxogggogg+gggggg4EB6gmi5M3gIqwErwHs4HtgeugfAoggnggoixgggghg8hgggggsiRB7gmygV4gIwoEx4HAgignggoixggggog8hgggggsiRB7gmg9U6gGzoE04HAgghvggoixgggggk8hgggggsiRB7gm+gZ6gG24HABB6gqk9U4gMAggg8hgyokghggggvgggggowpkCB5go6gd3gK5oHAwggvggoixgggggg8xgggggsiRB7gkg9U4gI-4HAgogvggoixgggggg8hoggggsiRB7gm0kZ3gIh5HAggkvggoixgggggg8hgkgggsiBB7gmk1M6gGj5Hk5eA")
+    (Credits.cons q4876 (Credits.cons q4877 Credits.nil)) (by decide +kernel)
+
+theorem q9417 : Claim 19342813114660899539394569 93 :=
+  Meter.Fork.certified 19342813114660899539394569 93 2
+    (forkSlots% "BDFwhgoqB2hggqB2hg8aHuhgoiB0hgkiB0hg8hB0hg4iBuhgkqBwhgoqBAJwhg4hBwhgoqBLyhgk5B4hg4S4hg4iByhgoqBNyhgsqB4hg4SPwhgkyBwhgkyBR4hgkqB4hg8aTshggiB0hg4pBV6hgkjh4iEXZ6hgk7goiE6hgkjh4yDyhgk6B4hgoiB6hg8a6hgkyBwhgg6ByhgoqBwhgsqB")
+    (forkSplits% "Azgw-hzyw4vhhggwvpjgiggojg+HA8gisgtBhwDi4DmgEtoEoxEu4EppGqhHxwH2oIrxJsxK54K8wNtpStwSt4S-gTipTj5Tkhclxcm5cnpfuxgBABB5goygd2gMAggg8ggkg0ggkgg4rggggggopgoBB4go2gV2gKj4EkoFlgHAggg4hgggyggoggwlggggggkygwEB4gm4gR0gMngFowFp4GqwHr4RsgSAggg+igggowgiggw3ggggggwkgkIB3gk24QxgMvoHwgIAkgguggogoggihgg3ggggggwkgEB5gm28M2gKywEzgF0oH1oSAghguggpgoggiogw3ggggggwkgEB5goy8U4gI3wE4gFAgggvigpgoggiggw3ggggggwkgEB5goykhB2gM6wE7gSAggg+igogoggiggw3wgggggwkgEB5go2kd4gI9oG+oHAggg8hgkgkwgkgg4rggggghopgIB4gm4gVzgOgpFhhHABB3gq2gd1gMABB3gq2gd3gIABB3gq2gd3gIA")
+    (Credits.cons q9410 (Credits.cons q9411 (Credits.cons q9412 Credits.nil))) (by decide +kernel)
+
+theorem q2267 : Claim 19342813114326648004542757 127 :=
+  Meter.Fork.certified 19342813114326648004542757 127 2
+    (forkSlots% "BDiig4TF+hgwb8hgs7g41Bgig0TgigwbgigwbgigwbgigwbAH+hgwT+hgwTiigob+hgwT+hgsbiiggjh4jDJiig0TLiig4TN8hgojhgxEiigwbP+hgwzggjDiig47gw1iwkHkig4jholjglHkig87gw1iwkHkig47go1iwjHRTV8hgszgghEiigg7gwiDiig46gwzC8hgsbiig4Tkig0biig4T+hgsjBiig4biigkbkigkbiigsTkigsTiigsb+hgwTkig4Lkig0T")
+    (forkSplits% "Ary8jggg+z+hggg4--hgggop2fAhhiw1Qh4CjgDroDm5Dr4InhJsoJoxJp5JzgK14KqpL3oMrpSs5SthTuxTv5T6oU8wU94U+4a-obghch5cwhdi5dxpeyxez5eAgg4hgggkpiiggggguggggwy0BB-gmu10wgyB9gIiwIAggwgggggkikgggggnggggglBB+gmyxskha8gIkwDl4DmoIn4IowJpodqoeAwgogggghpgigggkgoggggwyQBhhiyxI7gItoDuwDvgJwgUxoUygdAgk4hggghpgigggghuggggwyUB-gkwxwwgyB8gI0gJAgg5hgggkpgiggggouggggwyUB-gmu108g6B+gG2wIAgg4hgggkpgiggggg+ggggwyUB+gou108g6B8gK44D5wIAgggngggpigpggggwjggggg6WB9gmuxwk5xB7go08wB7gIABB9gmsxw84xB6gIABB+gkuts84pB6gGAgg8ggggkpgiggggguigggwyEB+gmq1sk5hB9gGjxDkxIlxdA")
+    (Credits.cons q2232 (Credits.cons q2233 Credits.nil)) (by decide +kernel)
+
+theorem q7286 : Claim 765260092932169 131 :=
+  Meter.Fork.certified 765260092932169 131 3
+    (forkSlots% "BDkigsbkig4bAFHkigsbkigwbkig0bkigobJkigojBkigobkig4bLN2hgsamig4jh41iwjImigg8gg2igkImigg8gwljgkIPkiggjh4iERkigsbkig4bkig8bgigsrBkigsjBkigojBmig8bmig4bkig4bmigsbkigobmigkjB+hggrhwyEkigszBkig8bkig8bkigobmigkjB+hggjh4iEgigkjhgjEkig0bkig4jBkig8bkig4b+hgs7goyEkigobkigsTmigobmigkjBmiggrBmiggckig4b")
+    (forkSplits% "Akhg+--vggg+---pgg8---zkgg+--DAjhgw1U5Q6oBh4BkgCkoC7wCk4C8gDkoD9wD+oI-wIg5IkgJhpJixJl4JjhKkpKrwKlxLmhMn5RoxSp5SqpTrxTk4TkgUvoUsxUy4UthVzoV0wau5a1obvxb3gcwhdxxdyhezpe0xe15e2hf3pjBAgwrggggwsggggggwrhgggoyBBghmw10gpyB9gKiwDj4IAgxjgggggkggggggwrhgggoSB-gmu5w8oiB9gImgDnwDo4IpwJqwSABB5gq+gZAAg4jggggwkgggggg4rhgggoSB-gos54gpyB9gKsgDtwDu4IAgwrggggykkgggggwrhgggoyEB+gmu1w8g6B6gMwwDAggguhwkhogwggg8qgggggghpiQB5gmukhB3gIxoFAowrhgggykggggggwrhgggoSB-gmu5w8giC9gI2wSAgyrhgggwkgggggg4rhgggoSB-gmu1wkhqB8gI44IA")
+    (Credits.append
+      (Credits.cons q7249 (Credits.cons q7250 (Credits.cons q7251 Credits.nil)))
+      (Credits.cons q7252 (Credits.cons q7253 (Credits.cons q7254 (Credits.cons q7255 Credits.nil))))) (by decide +kernel)
+
+theorem q6460 : Claim 738871813882649 96 :=
+  Meter.Fork.certified 738871813882649 96 2
+    (forkSlots% "BD8BF6hggb4hgoTAH2hgwpBJ8B8B8BL2hgkTN8BP8BR8BT4hg8a2hgkTV6hggbgigw7gg1Cgigw7gg1Cgig0zgg1CX2hgkTZ2hg0ab8B8Bd2hgkT8B8B8B")
+    (forkSplits% "ABA9gEh4CjoDm4DnwIpoJtwJvwKx4KzgM14T4oU64U7gb84b9gc-gdhpdkxeAggwqgggm2kgggggolgggggyxlBB8gm4odAigIAgggqhggxxhgggggqhgggggommGB8gkukd6gGkwHloIAogwqgggmmkgggkgolgggggyxhBB8gku8UAogIAgiwqggokmkgggggolgggggyxBB7gkk5MAq4IroRsgfAgkwqgggmmkggggiolgggggyxhBB6gm4gZAugIAggyqggommkgggggplgggggyxBB9gko1QAwgfAgg0qggommkgggggqlgggggyxBB7gmo1QAygfAggwugggmmkgggggongggggyxhBB7go6oZA0gIAggg0igw4wgigggg1gggggwwssIB7gk6gZ6gE2oH3gIAgggqhgwxhhkggggqhgggggsmmEB8gki9U7gE5wHAogwqgggmmkgggggongggggyxhBB8gkg9YA+gIAgkwqgggmmkgggggolhggggyxhBB5gm+8UAghIAgowqgggmmkgggggoliggggyxBB7gk6kRAihIjhfAgg4ogggkmkgggggolgigggyxBB7gkukRAl5DmhIn5IohfA")
+    (Credits.cons q6448 Credits.nil) (by decide +kernel)
+
+theorem q5472 : Claim 529964604590345 96 :=
+  Meter.Fork.certified 529964604590345 96 2
+    (forkSlots% "BD6hgkbF6hgkT6hg0a2hg8aAHyhg0ayhg0a4hgsiBJ2hg4aL2hg4iBN6hg4qBP6hg0aRwhgoiB6hgkjhgjE6hgkjhgjE+hgs7gojE+hgs7gojE+hgszggjET6hgkT+hg4iB+hgsb+hgsb+hgsb+hgob+hgsT+hgsT+hgob6hgkb+hgsb6hggb2hg4S+hg0a+hg8S+hg4a+hg8a+hgwiB+hgsb+hgsb+hgsb+hgob+hgsT+hgsT6hgkb")
+    (forkSplits% "Asvq4rhg8ph----vn47+---tvqgghCA5gq4ghBhoCjoDnwDo4DngE9oF+4F-oGgxGh5GihHjpHkxHl5HsgImpInxIn4IugKw4KyoS0oT2wT34T4gU5wb6oc7wdnoeo5fphgBqpgBrxgBs5gBthhBuphBv5hBwhiBxpiByxiBz5iB0pjBAggivggghrgggggo8hgggggkhLB7gmghV5gIi4HAggivggkgphggggg8hgggggkhJB7gkm5M2gMkwIlgSmgfAggosggpoihgggggvggggggwkkRB5gmm1M3gIpwEq4ErwRAkgivggghpgggwgo8hgggggkhJB7gk08Q3gIt4HAggjvggghpgggggs8hgggggkhJB7gk+gV4gIv4HAggqvggghpgggggo9hgggggkhJB5gq6kd5gIx4HAggivggghpgggggo8hgggghkhJB3gm68U1gIz4HAggw4hwkkhghgggxngggggigpoCB4go4gd1gM1gFAgoivggghpgggggo8hoggggkhJB6gmg9Q5gG84HA")
+    (Credits.cons q5455 (Credits.cons q5456 (Credits.cons q5457 (Credits.cons q5458 Credits.nil)))) (by decide +kernel)
+
+theorem q8813 : Claim 800444465021009 130 :=
+  Meter.Fork.certified 800444465021009 130 3
+    (forkSlots% "BDkigsbkiggUAFiig0TiigwTkigsbkigsbkig0biigobkigsbHiigsbkigobkigwjBJL2hgsagigwTNPgigs7ggiEmig87g41iwjImigk0gg2igkImigk0gwljgkImigk0g41iwjIRiigwTkigojBmigojBmigkrBmigkUmigkUmig4jBmig8bkig4bmigwbmigobkigkbgigkjhwyEmig8bmigwjBkigsbgigk7g4iEiigobiigojBgigwbiigobkigsTmigobmigkjBmigkUmigkU")
+    (forkSplits% "Aj92-ggw--thggg6--igggk6--BAhhky1Qh4BkgCkwCk4CkoD+wD-4DghEhpEixEjpIkxIl5IlgJmpJnxJo5JkgKppKtwKqhSrpSs5StpTuxTk4TxgUvpU1wU44U5oV6wa7wb8gcw5cxxdyhezpe0xe15e2hfAgwtgggggtggggggwthgggo0BBhhkw10kpqB+gIiwDj4IAkwkggggglgggggggthgggoEBhhk0xI8gImoCngDowDp4Iq4RrwTsocAg4lggggglgggggg4thgggoUBghms54gpyB+gIugDvwDw4IAgwtgggggligggggwthgggo0CB9gmu1soha5gMywD04IAggg2hwohogogggsrgggggwgxiQB6gkukhB4gGzoFAgg7ggggwiwggggg42ggggwoFB+gmu1wohiB8gI24D3wIABB5gmukhBAAgythgggglgggggg4thgggoUB-gmu1w8g6B9gG94IA")
+    (Credits.append
+      (Credits.cons q8761 (Credits.cons q8762 (Credits.cons q8763 Credits.nil)))
+      (Credits.cons q8764 (Credits.cons q8765 (Credits.cons q8766 Credits.nil)))) (by decide +kernel)
+
+theorem q7395 : Claim 162259276829213364165634196242489 134 :=
+  Meter.Fork.certified 162259276829213364165634196242489 134 3
+    (forkSlots% "BDiigs7ggiEAF+hgw7gojE+hgw7g4jDHiigsjholCJLNPRiigs7g4iD8hgs7g4hETgigojh4jDgigo7ggjD8hgs7goiE8hgo7gozDgigk7gwjDoig4jh41iglHV8hgs7goiE+hgk7gozDXiigo7g4yD6hgk7gozDiigsb8hg8ihoyDgigo7g4jDoig4boig4Toig0boig8boig4jBoiggcoiggcoiggcoiggcoiggcoiggcoiggcoig8boiggUoigsb8hgs7ggyE")
+    (forkSplits% "oghgggggogggggggglgggCk80---vyxz+--vh-v6---l8kg+mgCkhi8xkgjp4xjBghmsxg54xChwCjgD9wI+gJkoJngKqoKtwRw4U2gb3ob6wb-wdg5dhheipejxek5elhfmpgBnhhBophBpxhBq5hBrhiBspiBtxiBu5iBvpjBA--n9---n++----v-p----vjv----DB-gmyxwghyB+gGiwIAkgyggggkngggggkg4igggkHB+gkyxo4giB7gIl4CmoSA-7n----n+-----v+p----vj-----DB-gmu10ohqB9gIo4DpwIABB7gmi9UAA-3n----n+-----v9p----vj-----DB-gmu10ohqB+gGr4DswIABB7goukhBAABB7gmghVAAkg2gggggngggggkg4igggkHBghm01s4g6B7gOuwIvgJAggwhggg4ggigggghrggggg5gggggCB-gks1ws5hB9gmi5cxgEyoIzgJ0wc1gdA7-n----m+-----v-p----vj-----DB-gku1wk55B8go28wB44D54SA3-n9---n+-----v7r----vj-----DB-gks10s5pB7gq080B7wI8gUA")
+    (Credits.cons q7381 Credits.nil) (by decide +kernel)
+
+theorem q7597 : Claim 774605941768305 131 :=
+  Meter.Fork.certified 774605941768305 131 3
+    (forkSlots% "BD8hgsboigwb8hgsbFoigob8hgsbAHoigwT+hgsToig0b+hgsToigwT8hgsbJoigkjBL6hgk7g4iENP4Bgigsbgig0bR8hgsbgigwTgigwjBTVXZb4Bqig4Tqiggb8hgkT+hgsb8hgojB+hgsTqig4T")
+    (forkSplits% "An3lgggo89thggkuogrgggz-jBAghkuxYhIlgCooCo4CjhIkhJlpJpwJmpKowKo4KwgLyoT0gV5oV94V+ga-gbgpbowbn5boxcp5dAogrggggw8gggggggwlgggmDB-gmy1M9gIioJjgTk4bAogrggggo8iggggggwlgggiVBghkyxM7gKmgTnwbAsggggggo8gggggggwlgggiDB-gky1I9gGqoCrwCsgDt4SugTv4bAoorggggo8ggggggg0lgggiHB-gmy1M8gKxgTAogrggggo+ggggggkwlgggilBBghkwtM7gGzwbAwg2ggggguwgggggg4igggkOB-gkyxssha7gK1gJ34S4geAgoi4ggxjgggigyg2ggggggw4BB6gmykdA2gFAogrggggg8wggggggwlgggiHB-gkw1ssha7gK6oJ7gT8weABB-gmw1wkhqB7gMABB-gmu10khqB9gIABB-gmu10khqB9gIAwg2gggggugggggwi4igggkOB-gkwxwkhiB7gKhhJAgoi4ggxjgggggyg2igggggw4hggQB6gmykdAihFA")
+    (Credits.cons q7565 (Credits.cons q7566 (Credits.cons q7567 (Credits.cons q7568 (Credits.cons q7569 Credits.nil))))) (by decide +kernel)
+
+theorem q6705 : Claim 20769187434139310514860857130746441 120 :=
+  Meter.Fork.certified 20769187434139310514860857130746441 120 2
+    (forkSlots% "BD6hgkb8hgob8hgob8hgkTFgig4iBgiggbgig8iB8hgkTAH8hg0L8hgoT6hgkT6hgkT8hg8a6hgkTJ6hgkbL2hgoL6hgkTN8hgkTP6hgg7g4xD6hgkzggiD6hgkzgwiD6hgkzggjDRiig4zgwlCT6hgkTV0hg8yggiD0hg8yggjDX8hgkT8hgkTyhg06g4hDyhg46g4xDyhg46ggjDyhg06g4iDgigkbgigkT")
+    (forkSplits% "Azsrhggw2krhgggoyvhgggoytFA9gmqxUh4BmwCrgDrwDtpIr4IuhJrwJsoKzgL14T4gU6wU-gVg5ahxbjpcmhdAgiolggwkqggggggwigggggpSBghio1U7gGi4JjoUkwUlgdAgiolgggg5ggggggwugggggpCB+gks1M7gGnoIogJpwdq4dAgyogggggpggggggwugggggpCB9gksxs0ga7gEtwDugEvoIwgJxwSywdAgislggwkpggggggwugggggpSB+gksxQ6gI0oTAgiohgggkpkgggggwugggggpSB7gkqxs84hB4gI2gE3oIAghwqgggykwgggggotggggg6kBB9gkqxw04xB6gG5gIAoggqgggkhgoggggqhhggggoSB9giqxs04pB5gG74E8wH9oI+oeABB9gksxs04xB5gIAkiolgggkpgggggg4ugggggpSB9gkqxw04xB6gGipIAgjolgggkpggggggwugggggpCB6gmqxs04pB3gKkpIlxdAgqogggggpggggggw+gggggJB7gkqxo04hB2gKnxDohEppIqhJr5csxdA")
+    (Credits.cons q6686 (Credits.cons q6687 (Credits.cons q6688 (Credits.cons q6689 Credits.nil)))) (by decide +kernel)
+
+theorem q7540 : Claim 782852278976601 135 :=
+  Meter.Fork.certified 782852278976601 135 3
+    (forkSlots% "BDmigwjBmigwbFH+BkigsbJmigwbLANPRkigwbTmigwbmigwjBV6hgszggjEoigg8gg2igkImigk0gg2igkIoigg8gg2igkIoigg8gg2igkIXiigojh4xEiigo7goxE8hgwzggyE+hgozg4iE6hgk7g4iE6hgszggjEoiggcoigwbmig0Toig4TgigsTiigwTmigoboigoTmigsTiigwjBoigwTmigsToigoboig4boiggc")
+    (forkSplits% "gggggggggggggggggogggBz3lgggg--thggkrllrggg5-+Dkhi+xkkjpohUihkyxYhoBkgCooCr4CgxIh5IihJjpJrwJk5JlhKroKswKwgLmxSnhTo5TzoU1gV2oV34a4gb5wbp5bqhdrpdsxdt5duheAgomgggggvggggggg5igggkPBghoy10opqB7gQioDjgJAgomgggggrhgggggg5igggkrBBghmw10kpqB7gOloDngJAggkrggg2iigggggylgggggy1QB8gm+kZAmgIAgo2gggggqigggggg5igggkrCBghmw10gpqB7gOpgJq4JABB8gm4ohBAAg4kggggwlgggggg4shgggoWBhhkw10kpqB9gKtgDuwDv4IABB7goihVAABB7gm+kVAAg4mgggggrggggggg7igggkLBihky10opqB7gQxoDygJAgo2ggggkrigggggg5igggkjIB-gks10ghyB7gK0gcAog5ggggwiggggggg0ggggwsBB-gkw1sghyB8goyg1B64D7wI8oJ9gT+oT-gUA")
+    (Credits.cons q7499 (Credits.cons q7500 (Credits.cons q7501 Credits.nil))) (by decide +kernel)
+
+theorem q7690 : Claim 778454232473777 97 :=
+  Meter.Fork.certified 778454232473777 97 2
+    (forkSlots% "BD8hg8aF8hg4aH0hggT4hg4S0hggTJ4hg4S4hggTAL0hggT4hggTNPR8hg8aTVX+hgs7golC+hgs7golCZb4hg4S+hgszgwiE+hgs7gwyD8hgkT2hg8a8hgoT+hg0iB8hg4a8hggT4hggb8hg4iB+hggT+hg8a+hgob+hgsb")
+    (forkSplits% "Ajryrggs+vuhggggx9ikgggir2-tBA7gmqxQhwCjwDl4DpoE+4HsgI-4ItgJwoJgxJx4JhhKipKyoL0wS1wT24T3oU4wb5wc64c8odjpe94ekxflhgBmpgBn5gBohhBpxhBAggk2ggg2khggggw4igggggk2kBB7gm+gZ6gGi4HAggk2ggg2gjggggw4igggggk2gDB7gk4gZ4gIk4HAggosgggpwiggggoshgggggoshKB6gk4gV3gIm4EnwHo4IAggk2ggg2gxggggw4igggggk2gBB7gk+8Q3gIq4HrggBAgkosgggrwggggkoshgggggoshCB6gm4kV4gIu4EvwHABB7gk88Y3gIABB7gm4kZ4gIAggk3ggg2ghggggw8igggggk2gBB7gm+kV4gKz4HABB4gm48Y2gIABB6gm0khB4gIABB7gk4gd4gIABB7gk4gd4gIAwgoshggrwgggggoshiggggoshCB6gk0kd3gI7wHA")
+    (Credits.cons q7681 Credits.nil) (by decide +kernel)
+
+theorem q7061 : Claim 747667906889993 114 :=
+  Meter.Fork.certified 747667906889993 114 3
+    (forkSlots% "B+hg0zgwlCD6hg4iB4hgoT6hg4iB4hgkTAF4hg8a4hg8a6hgoT6hgsT4hg8a4hg8a6hgwL6hgoTHJ8hg8iB8hg8aLohg4pB6hg4qBN6hg4iB6hg4iB+hg4rgwlC+hg4rgwlCP4hg8a4hg8aRT4hg8a4hg8a6hgoT6hgwL4hg8a4hg8a6hgsT6hgoT8hgwT+hg4L+hg8a8hg0iB8hg4a+hg8a+hg4L+hgsqB+hg4L")
+    (forkSplits% "Azwulggw91rhgggg0rpggggpo36LA9gko1UhwCigDnwDngEooIqxIxgJrpJsxJt5JnoKygLngTnwT4gU7wU8ob9gcgpdhheu5fvhgBwpgBxxgByhhBAggwqggywoggggggqhgggggoiSB9gisxM6gGj4EkoKloSmgfAogohggggpgggghgwigggggkBB8gkutI7gEpgEqwEr4HswItwSugTv4dwweABB+giqxM6gGAgg4hggkhpgggggg0igggggkhJB8gms1M6gIzgE0wE1wS34SAggguhwkkhkgggg8qggggoggpoCB3gGA2oFAggwqggywkgiggggqhgggggqiSB9gisxM7gE54E6oSAkgolggkhpgggggg0mgggggkhJB8gksxM7gE+wE-wSABB+giqxM6gGAggphggggpggggggwighgggkBB8gkutI7gEihEjxEk5HlxImxSnhTo5dpxeA")
+    (Credits.cons q7043 (Credits.cons q7044 (Credits.cons q7045 (Credits.cons q7046 (Credits.cons q7047 Credits.nil))))) (by decide +kernel)
+
+theorem q382 : Claim 272678883690563 93 :=
+  Meter.Fork.certified 272678883690563 93 2
+    (forkSlots% "BD4hg8iBFwhggyB2hg4iBwhgk6BHyhgsyBwhggyBuhggqB0hgwxB2hg4iBuhgkyBAJwhgkxBwhgkpBwhgkyBwhgkyB8hgkjh4xDL4hg8a6hggbN4hg4qBPuhggqB0hg4xB6hggrhgjE8hgkrhoyE8hgkrhoyE6hggrhgjER4hg8ST4hg8a8hg0iB8hgsiB8hgkrB8hg8qB8hggjB8hgkb8hgkbwhgw5B8hg4S8hg4S8hg0a8hgoyB8hg85B4hg8iB")
+    (forkSplits% "A47j45gz3nw-----g577---z3ng46DA4gsukpBhgDjoDnwDu4DugElhFmpFnhGopGpxGq5GrhHv4H0gI1oJ4wKuwSu4S6gT9oT+wT-4bghchpdjxeshgBtpgBuxgBv5gBwxhBxhiBypjBAggwvggkksgggggwvgggggg4wwBB5gqwohB2gOiwHAgggvggiiqgggggwnggggggwhhFB5gowkd2gMkwEloHmgSAgggmggghpggggg4jgggggggjiSB4go+gR1gMooEpwEq4ErgHsoHt4RAoggnggjiigggiggnggggggwhhBB6gmu8U3gIwoExwEygSzoSAgowvgggkkggggowvgggggg4wQB5go4kd4gI2wH34HAgg4vggkkkggggg4vgggggg4wQB4gsyohB2gO5wHAggg+gghhhwgggg8jggggghgjiCB3gq4gdzgQ74E8gHAgiwvggkkkgggggwvgogggg4wQB4goykd4gGixHAggyvggkkkgggggwvggoggg4wQB5gowkd4gIkxHA")
+    (Credits.cons q372 (Credits.cons q373 (Credits.cons q374 (Credits.cons q375 Credits.nil)))) (by decide +kernel)
+
+theorem q1264 : Claim 492581209243865 136 :=
+  Meter.Fork.certified 492581209243865 136 3
+    (forkSlots% "BDoigsjBFHJLiigkrh4yEkigorhohFkigojhoyEANP0hgoyBRTVmigsjBXkigojhwiEoigk8g4ljwkIqiggkho2iwkIoig8jhg2igkIZb0hg8a4hgwiBmig0jBmig4rBkig4jBoigobmigojBgig0boigkcmig4jBmigkjBkig0rBoigkcmig4jBgiggrhoyEoigsrB")
+    (forkSplits% "gggggggggigggggggkgggBkg4----nhg---zg+v4---kg8----DlhigykgrpohUlhgu1gB7Q8oBhgCjoClwC94C+oJqwJ-gKroKuwKg5KwgLh5Qi5RjxSk5UygV0oVlpa14a2gbmpb3wbq4bn5copjBAggnggggg2jggggggwjgggydBihmw54opyB+gMioJAgguggggg7igggggg4hgggk7CBhhmu54gpyB+gKkgJABB6goihRAAgg8gggggsigggggg8ggggo2BBghmu50gpqB9gKm4InwJo4JpodABB6go+kRAAgiuggggg7ggggggo4hgggkbB-gmw1wkpiB9gIsgJAgiiuggg7gggggoo4hgggggkbB6gm+gVAt4HAginggggg2hggggggxjgggyNBghmy1wopiB9gKvoJABB7gmwohBAAgwuggggg7ggggggg6hgggkbBhhmy10opqB9gMxgJAgg8ggggwtghggggg8ggggo2hBBghms54ohyB9gKz4IAginggggg2hggggwgwjgggyNB-gmw1wshiB6gO4oJAgwg4gg4mgggggkgukgggggwsjgggBB6gm4kd5gG54E6oHA")
+    (Credits.cons q1181 (Credits.cons q1182 Credits.nil)) (by decide +kernel)
+
+theorem q2362 : Claim 492581209262377 101 :=
+  Meter.Fork.certified 492581209262377 101 2
+    (forkSlots% "B8hgs7golCD4hgkT4hgkT4hgkT4hgkT4hgkT4hgkTAF6hgsiB6hgwiB6hgwiB6hgkqBH6hg8a6hgwiB6hg4aJ6hg8a6hgkTLNyhg4a2hggT2hggTyhg4a2hggT2hggTP4hgkT4hgkT8hgs7g41B8hgs7g41BR6hg8aT4hggL2hg8S4hg4a8hgsT6hgoT8hgsT6hg4a0hg8S8hggT8hggT8hg8a8hg0iB")
+    (forkSplits% "Azykvggk9v+ggggg4zykhggklp+fA6goqxQh4DigEpoEp4HpwIqgJppJqxJv4JrhKspKzwK2oL3oT+wTh5Ti5bjxclhdp4dpwepoftpgBuxgBv5gBwhhBxphBAggg4hgghyiggggguggggggw0gIB6gmqxM4gIjoHkgIloJmoengfoogBAgkg8ggygkhgggkg8ggggggoqCB7gkoxI3gIr4IswJt4euwfAggh8ggwykhggggh8ggggggoqCB7gkg9Q4gGwwHx4eywfAggo8ggwykhggggo8ggggggoqSB7gk+gV4gI0wH1wfABB6goo1Q4gKAgggwhgwkpghggggmgggggigpJB6gkg9Q3gI4gF5gH64H7wS8of9ggBAggg4hggpyghggggugggggow0kJB6gmg9U4gI-oHghIAogg8ggwykhggggg8ghggggoqyEB7gk6gZ4gIkxHAghg8gggykhggggg8gkggggoqSB7gk6gV4gGmxHnpIoxfA")
+    (Credits.append
+      (Credits.cons q2312 (Credits.cons q2313 (Credits.cons q2314 Credits.nil)))
+      (Credits.cons q2315 (Credits.cons q2316 (Credits.cons q2317 Credits.nil)))) (by decide +kernel)
+
+theorem q8609 : Claim 9671406557708681769664593 95 :=
+  Meter.Fork.certified 9671406557708681769664593 95 2
+    (forkSlots% "BD4hgoTF2hgwa2hgkTHyhg0a2hg4aAJwhg0awhg0aL0hg4a2hgwa2hgkT6hgszg4yDN4hg4iBPRT6hgszg4iEVX6hgk7ggzDZ2hg8S6hgszggjD6hg8a6hggb6hgkb4hgoT4hggbyhg0a6hg8S4hg4S6hg4S6hg0a6hgsT6hgsT6hgkb")
+    (forkSplits% "Ajlw3k61qovpgggg6ylghggkrgv-qBA6gmuglBhoDj4DmgEpwE+oG-4GghHhpHq4HipIt4IxoJjxKyoL0gNp4S1oT2wT3gU44b5wc64c7od9ofkxgBl5gBmhhBnphBo5hBppiBq5iBAggg6igwi4gghggw2gggggg4ohMB7gk4gZ5gGioHAggg0hgoh4ggiggorggggggkxiwBB6gkg9Q4gGkoFlgHAggg6ggwiwighggw2gggggg4ohoBB5gm+8Q2gKngFooHAoggqigxiwgghigw0gggggg4ohIB8giu4UzgOrwEs4SAgog0ggohoggiwgorggggggkxiQB6gk+4U5gEu4EvoFwgHAggg+igwiwgghggw3gggggg4ohIB5go2kd3gKzoHABB7gk2kd6gEABB5gm2gd3gIABB6gk2gd5gEABB5gm2gd5gEABB5gm2gd5gEAwgg0lgohoggiggorgghgggkxiQB6gk2gZ3gG8gHA")
+    (Credits.cons q8600 (Credits.cons q8601 Credits.nil)) (by decide +kernel)
+
+theorem q763 : Claim 475538779013253 127 :=
+  Meter.Fork.certified 475538779013253 127 2
+    (forkSlots% "Bmigk0g41CDkigkbAF+hgobiigwT+hgobiigwbiigwT+hgojB+hgojBHiigsTkig0TiigwbiigsTkig8qBJ+hgkrBiig8yBkigkb6hgo7gwyELiigkTkiggjBiigkTkiggjBmigk0g41CNiigwbkig0bP+hgwbiigwb+hgsbiiggjBiigkbRkigkb4hgozg4iEmigwbmig0bkig0biigsT6hgsT+hggb6hgk7g4iE+hgkbiigwTmigsT")
+    (forkSplits% "A74tgggw-57gggg662hggg0x-DAhhks1YhYigCkoCk4CkgDqpIrxIs5IlgJtpJtwJuxKz4KvpS44SwxTkgUkoUk4U9gV+wahhbnpcxhdy5dzheAgh7ggggq4ggggggg7ggggohDBhhku1Q7gKjwSAkhjggggooggggggg5ggggogBBhhiu1M6gKmgDnoDo4Ip4RqwSrgUsobAwhhggggqoggggggg7ggggohBBhhku5M8gIuwCvgDwoDxoSywSAgxpggggqoggggggg7ggggohBBhhku5Q7gM0wC1oD2wS3wTAghhggggoqggggggh7ggggojBB9gmsxso5Z4gK5wC6gD7oD84IA-+0----33-----7+k----3++----DBhhks50ohqB7gM-oDg5IAkhjggggooggggggg7ggggohBB-gkw1ssha8gIihDjpDk5IlpSmxSAgl7ggggqoggggggg7ggggohBBhhku1M7gIoxSpxTA")
+    (Credits.append
+      (Credits.cons q706 (Credits.cons q707 (Credits.cons q708 Credits.nil)))
+      (Credits.cons q709 (Credits.cons q710 (Credits.cons q711 Credits.nil)))) (by decide +kernel)
+
+theorem q8741 : Claim 1208925820408476569960465 125 :=
+  Meter.Fork.certified 1208925820408476569960465 125 3
+    (forkSlots% "BD6hgkb8hgwTAF6hgkb4hggbHgigwT8hggjB6hgkb8hg8a4hggbJ4hgoT6hgkTgigwb4hggbLN8hgob8hg86g4yDmigwjho1iwjHPRgigojB0hg46gwyDT8hg8SV6hgkTmigoTmigobmigwbmigwbmigkbmigwT8hg8agigobmigobmiggb8hg8a0hggTmigoTmigobmigwb")
+    (forkSplits% "Az1lojg6ysthggk-krrggg56y0BA8goq1UhYkwBlgCkoCk4CgpEh5EihFjxHkhIlpIm5IowJuwKnpRo5RphSqpSrhTk4TzwUkgV3oV44V5ga8gb+wdspet5euhfAgktggggwhigggggkthgggomCB8goq108gqB6gKiwDj4IAgktggggixiggggggthgggokCB9gmu1M6gKmwDngTAwkhggggihiggggggthgggokCB9gms5s8ga6gKp4CqgDrwDsoStgTAgslggggghigggggothgggokCB9gms5soha6gKvgDwwDx4IygTAggpjgggkgwigggg0lgggggqBB8gmq1wk5pB5gK0oE1gI2oSABB2go08YAABB8goq10k5xB7gIAgkthgggihiggggggthgggokiggggBB9gmo5w84xB6gK6oR7gTAkkthgggihigggggkthgggokCB6gqm5084xB6gI9oSAgktggggihigggggk9hgggokCB6gqm1084pB6gI-wDA")
+    (Credits.cons q8718 (Credits.cons q8719 (Credits.cons q8720 (Credits.cons q8721 (Credits.cons q8722 Credits.nil))))) (by decide +kernel)
+
+theorem q6503 : Claim 1298074214633706907871495896170777 131 :=
+  Meter.Fork.certified 1298074214633706907871495896170777 131 3
+    (forkSlots% "BDiigsjBFHiiggjhwhEJiigwbiigsbL+hgo7g4iEN8hgwzg41B8hgszgwhEP+hg0T+hgwzgoiE+hgo7gwiE+hgwzgwhEARiigsb6hgo7ggjE6hgo7ggjETiigg7gwiDiigwTV8hgk7gwyD+hgozgwhEkig8zgo1iwjHkig8zgo1iwjHkig8zgw1iwkHkig8zggmiwkHX+hgo7g4hEkigwT+hgkT4hgkzggzD2hggzg4yD+hgkb+hgobkigwL8hgsT")
+    (forkSplits% "Asi6---vmzx+--70uu1---mhx9---DAhhisxYhwBk4BmoCr4CkpIlpJzwJzoKzwK0wL4gSmxTn5T74U+oV-4Vghah5aihbzgcohdppdqherpjBAog0gggg4qggggggk1ggggwsFB+gmu1w8gyB8gIi4DjwIABB4goukdAAog0iggg4sggggggk1ggggwsGB-gks104gyB8gIlwIAog0ggggw4ggggggk1ggggwsEB-gku1wohiB8gIn4DowIpoJqodABB6gm2kdAAkgogggggkhggggg4qgggggZB9gmwxskha9gEswDtgEuoIvgJwoJxodygeABB6gmsgZAAog8iggg4oggggggk0ggggwsEB-gks104g6B8gI1wI24T3gUAog0iggg4oggggggk1gggg0MB-gksxs44xB8gI5wI6gdAkgohgggskgigggg4qggggg5MB9gmsxwk5pB9gE8gE9oIA7-36---z7------l1-----m3----DB8gouxwk5xB8gGjpIA")
+    (Credits.cons q6479 (Credits.cons q6480 (Credits.cons q6481 (Credits.cons q6482 Credits.nil)))) (by decide +kernel)
+
+theorem q5186 : Claim 528315337146409 131 :=
+  Meter.Fork.certified 528315337146409 131 2
+    (forkSlots% "BDmigsbFmigob+hgsbAHgigwb+hgsbiig0TgigwTiiggjh4iE+hgsbiigwTJ+hgsjBgigoTgigoT+hgsjBLiigobNmigsT+hgsjBPiig8qB4hggjh4iERiig0TTiigsjBqigk0gg2CVqigksg41CXqigkUqig0b6hgkjhwyE+hgsjB+hg8ihwiE+hgsjBqigsbqigojB")
+    (forkSplits% "A36jggg4w-+gggktowngggr-hDAhhks1chIj4BmgCnoCmwCkhIlpIvwJmhK0oKnxK24KohS5oTm4U8gV+oVgxVhhai5ajpbpxbq5drheAowngggg4qggggggg4jggg2CB-goy1Q9gKigTAownggggoqhgggggg4jgggyCB-gmy1M6gOkgTlgcAghmgggggihgggggg8ggggoKBghky1owhS8gIogDpoDq4IrwJswStgUugdAswngggggqggggggg4jgggSBghiw1M7gKwoJx4SygTzwbAoxnggggoqggggggw4jgggyCBhhku5U9gK1gTAo0nggggoqggggggg4jgggyCBghmw5Q9gK3gT4gUAowjggggoqggggggk4jgggygBBhhks1swga6gI64C7wbAgh+ggggwighggggh+ggggoqgBB-gmu10wgyB8gK94IAgh+ggggwigiggggh+ggggoqgCB-gmu10wgyB7gM-4IABBhhku5U-gGABB-gmu10ohqB9gIA")
+    (Credits.cons q5154 (Credits.cons q5155 (Credits.cons q5156 Credits.nil))) (by decide +kernel)
+
+theorem q7905 : Claim 77371252456110323367149849 130 :=
+  Meter.Fork.certified 77371252456110323367149849 130 3
+    (forkSlots% "BDkig0bFiigwbgig4TgigwbgigwbAHJkig0bkigkjBLkig0b8hgo7ggzDkigg7gwhEkigsbNiigwbiigwbPkig0bkig0bkig47ggmiwkHmig87goljglHmig87gw1iwkHRiigsb6hgszgozDmig47g4liwjHT+hgojhoyDiigsbkig0bkig0bmig4biig8TiigsbmigwbmigkbkigwLmigwT8hgg7ggzDiig8TkiggUiig0b+hgsbiigwT")
+    (forkSplits% "ggggggggghiggggggigggEzx2hggg+jtjgggy--ngggkj-Pjhi+tk4qpwxjBhhky1QhwCj4CooDj5IpgJkpJlxJy4J1gKm5SnhTopTp5TqhUrpU4wU54UshV6ob7wb+wct5cuxdvhewpe-weAggshgggwxikgggggshgggomqEBhhks54khyB-gGi4IAgg4igggwoioggggg2ggggwsEBghkw1wkhqB+gGkwIloJm4dngeAkgkgggggxgkgggggshgggoCB-gkw1o4ga9gGqgDrwDs4ItwJu4Rv4bw4cxoeABB6gougdAABB6gm+8YAAgi4gggg4ogogggwg2ggggwskCBghkwxw4gqB8gIz4D0wIAgisggggwxgkggggishgggomiEBhhku10ohqB9gI2wD34IAog4iggg4ogoggggk0ggggwskCB-gkq10k5xB8gI8wI9gUAggsggggwxgkgggggspgggomiEBhhkq10k5pBghEgxDh5Di5IA")
+    (Credits.cons q7886 Credits.nil) (by decide +kernel)
+
+theorem q8398 : Claim 791648371998873 135 :=
+  Meter.Fork.certified 791648371998873 135 3
+    (forkSlots% "BDmigsjBFkigwbHJLN8BkigwbAPmigorBmig4TRgigojhgyEkigwbTmig0Tmig4bV8hgo7goiEgigo7ggiEoigg8gg2igkImigk0gg2igkIoigo0go2iwkIoigo0go2iwkIoigg8gg2igkIoigg8gg2igkIoig0jBoigkjBmigoboigsbkigkjBiig0bmigsboigoboigsboigojBiigsboigkjBmigsToig0Toigwboiggc")
+    (forkSplits% "Az9lgggg-9vhggkz2prggg5+-DAihkyxYhwBjgCnoCr4C+wI-4IghJhpJrwJi5JsoKvwKj5KyoLk5SlhTmxTn5T1wU4gV5oV64V7ga84a9gbr4boxcphdqpdrxds5dtheAgw2ggggg7ggggggg6igggkbBihky10gp6B9gMigJAggtggggg5gggggggthgggomDBhhkw10kpqB+gIkwDl4ImwJABB5gqghVAABB7gom5UAAgwmgggggzigggggg6igggkzCBghmw10gpqB9gKooDqgJAggorgggmliggggg0lgggggypRB8gmghZApgIAgymgggggzggggggo6igggkTBghmw10kpqB9gKtoDugJAg0mgggggzggggggw6igggkTBghmw10kpqB9gKwoDxgJAgwngggggzggggggg+igggkTBghoy10opqB9gMzoD0gJAgg6gggg4kwgggggw2ggggwsGB+gmwxwohiB8go0gxB24D3wIA")
+    (Credits.cons q8331 (Credits.cons q8332 (Credits.cons q8333 Credits.nil))) (by decide +kernel)
+
+theorem q4618 : Claim 9671406557427206792953923 98 :=
+  Meter.Fork.certified 9671406557427206792953923 98 2
+    (forkSlots% "BD0hg0iB2hggbAF0hg0iB2hggbHwhgwiB2hg4aJ2hg4aL4hgoqB2hggbNyhgoiB0hg8a2hggb6hgo7ggzD6hgo7ggzDPRyhgoiB0hg8a2hggbTwhgwiB2hg4SwhgwiBV0hg0iB6hgwa6hggb6hg8a6hg8a4hgkbwhgwiByhgsyByhgwqBwhgwiB6hg4S6hg4S6hgoqB")
+    (forkSplits% "Ankwvl+sq4-ogggg63kghggspg-fA7gky8kBhoDk4DlgEkoEg5EhpGixGj5GkhHk4HogIl5IroJmxKn5KkoLtgNk4SwoT0wT14T24b3gckwc7od-ofopgBpxgBq5gBrhhBsphBAggg6ggii4gghggwugggggg4hhMB6gmk5Q5gGi4EjoHAggg6ggiiwighggwugggggg4hhoBB4goi5QzgQm4EnoHAwgg6ggiiwgghkgwugggggg4hhIB5gmi5M2gKp4EqoHAgwgqhgjiwgghgkwugggggg4hhIB6gm48Y5gGswEAggg6hgiiwgghggwukggggg4hhIB6gm4gZ5gGu4FvoHAggg0hgghoghiggongggggikjiQB5gm+8U3gIxgFygHzoHABB4gog5U4gGAggg0hgghoggiggonghggggkjiwggCB5gm+8U4gG4gF5gH6oHAghg6ggiiwgghggwsgwgggg4hhIB7gk48U2gI84E9oH+4SABB6gm44U5gGA")
+    (Credits.append
+      (Credits.cons q4594 (Credits.cons q4595 (Credits.cons q4596 Credits.nil)))
+      (Credits.cons q4597 (Credits.cons q4598 (Credits.cons q4599 Credits.nil)))) (by decide +kernel)
+
+theorem q8963 : Claim 19342813114643307353350185 98 :=
+  Meter.Fork.certified 19342813114643307353350185 98 2
+    (forkSlots% "BDF4hg8S4hg8aAH0hg0iBJ6hg8SyhgwqBLyhgwiB4hg8aN6hggTP8hgs7ggjERwhgoqBT8hgs7ggjEVXwhgoqBZ4hg8S4hg4abyhgwqB8hgs7g4yD2hg0yB8hgkb0hg0iB2hg0iB0hg8a6hg8S8hg8S")
+    (forkSplits% "Aziw-ooklwvxgggg+yjwgggkng-HA9giugpBhwDi4DlgE-oEmwEg5Go4HrwIugJh5KwgLxoNi5SlgTyoT0wT1gU24b3wc54c8gd+gfjhgBkxgBl5gBABB7gmo1Q4gKAggg8ggohohgiggg3ggggggw0gUB6gmk5Q4gIjgFkoHAggguhgwiwwghggguhgggggorgiCB5gk44U0gMnwHAkgguhgwiwgghkggqhgggggorgCB7gk28Q3gIpwHqgTAghguggwiwgghghguhgggggorgCB7gk88U5gGs4EtwHAgkguggyiwgghgkguhgggggorgCB7gmm1Q6gGv4EABB6go2khB4gKAggg8ggphowgiggg3gggggkw0gEB6gk48c1gMzgFABB5go4gd3gKABB5gok5Q6gEAkgg8ggphoggiggg3giggggw0gEB6gk48c4gG4gFAogg8ggohoggiggg3gkggggw0gEB5gmk5M3gI6gF7oHAghguggyiwgghggguhkggggorgCB7gk2gd4gG94EA")
+    (Credits.cons q8955 (Credits.cons q8956 Credits.nil)) (by decide +kernel)
+
+theorem q7629 : Claim 782852278976653 133 :=
+  Meter.Fork.certified 782852278976653 133 3
+    (forkSlots% "Bqigk8go2CDgigwbFH8B+hg0Tiig8Tiigwbgig4TJiig0T8hgwTkigsbLkigsbgigwbkigwTANiigsbPgigsjBiigwjBRTiigojhwiEiigwbqigk8go2Cqigk8go2Cqigk8go2Cqigk8go2CViigojhwiEiigwbXqig0biigkbgigwbmigobgigsTqigwb")
+    (forkSplits% "A76lgggg6+uhgg0xhkrgggt9WAhhmwxchoBigCkoCr4Cl5ImpJvwJzgK0oKnxK2oLoxS5oU6gV9oV+4V-gagxah5ak5bphdqxdAgkrggggojjggggggwlggg6YBhhky1Q9gKjgUAgwsgggggohgggggwshgggojBBghkw1wgpiB9gIlwDn4IooJpwJqgdAggo2ggwxiiggggg5iggggg0xiCB7gm+gZAm4HAgkrgggggjxggggggwlggg6IBhhky1M9gIsoJtgUugdAkkrggggojhggggggwlgggaBhhky1M+gGw4SxgUygcAglrggggojhggggggylggg6IBhhky1Q8gM1wTAg0jgggggjhgggggg6lggg6IBghoy10opqB8gO3gD4oJABB9gos10khqB8gIAgg5ggggskgiggggo2ggggwmSBghku10khyB7gM74D8wIA--m----z7-----v3p----v59----DBghku10khyB7gMi5DjxIABBghkwxwghyB8gIA")
+    (Credits.cons q7609 Credits.nil) (by decide +kernel)
+
+theorem q1833 : Claim 492581209244837 124 :=
+  Meter.Fork.certified 492581209244837 124 2
+    (forkSlots% "BDiig4Tiig4Tiig4Tgig0TF+hgwb8hgsb8hgsb+hgwbAHiigsbiigobiigsbkig4jhomCJgig0Tgig0TLiigojBkig87gomCN+hgwTP+hgwTiigkjBiigsTiigsTR+hgsT+hgkTgiggbgig8aT+hgwT+hgwTiig4qBiiggTiiggbiig4a+hgsjBiig4T8hgsb+hgwT8hgsT")
+    (forkSplits% "Arq+hgggrq-ggggop-ggggop5HAhhiq1ch4CmgDroDqxDrxIr4IroJrgKswKshLwoLthUroUxwU04U24a3ob5gc+wcjpdupeAgg4hggggljgggggguggggwyCB-gmw1Q8gKiwIjgJkwdl4dAggwgggwyyiggggggkgggggllFBghiwxQ8gInwDo4Dp4TqgUAgw4hggghlhgggggguggggwyCB-gkyxM8gItgJugTvwdAggwjgggwyghgggggnggggglnBB+gmwxw4gqB7gKyoIz4IAgg4hgggklhhggggguggggwyaB-gmu104gyB9gI1wIAkg4hgggklhgggggiuggggwySB-gks10wgyB8gI4wIAgh4ggggglhgggggwuggggwyCB9gmu1swgqB7gI6wD7wI8gJ9wdAgk4ggggglhgggggguggggwyCB-gkq1wwgiB7gG-wDgxIhhJixdAggpggggglhgggggg+ggggwiCB-gks1owga6gIkpDlxDmxInhJopcpxdA")
+    (Credits.cons q1815 (Credits.cons q1816 (Credits.cons q1817 (Credits.cons q1818 (Credits.cons q1819 Credits.nil))))) (by decide +kernel)
+
+theorem q2987 : Claim 494505354592293 95 :=
+  Meter.Fork.certified 494505354592293 95 2
+    (forkSlots% "BDF2hggbH0hg8aJ6hgoyB4hggqB4hgkqBAL4hgkTN4hgkb8hg8aP4hggjBR2hg8pB0hg8hBT4hggyB2hg8hBV4hggqB6hgo7ggjE8hgs7g41B+hgw7gg2B+hgw7gg2B+hgwzgojE+hgwzggjE+B+B+B+B+B+B+B+B+B8hg8a+B+B+B")
+    (forkSplits% "Ar+g3n277j8gggguwzgggggq+g3BA7gookpBhwBi4BkgCmwDq4DqgEgxEh5EihFjpFkpGlxGmhHnpHoxHrgIppItwIq5IwoJywR14R4gS6wT74T8gU9wb+gc-4crhgBspgBABB8gm6khB5gKAgwjsggqqgggggwj8ggggggopBB7gm6kd5gIjwEAggn4gglpggggg4huggggggwyEB6gm2khB4gIl4EAg4higg0kgiggggm4hggggg0kgCB8gm2kV3gIngEooEpoRAk4hmgg0kggggwgn4hggggg0EB8gk48Y5gGsoEAw4hqgg0kggggggn4hggggg0EB8gkk5U5gIugEvoQAg8hmgg0kgggggwn4hggggg0EB7go4ohB5gKxoEAggnogglhkgggg4hugggghgwSB6gm2gZ1gIzwE04EAgwjkggqikggggwj8ggggkgoJB7gm2kZ2gI2oE3wEAg4hmgg0kkgggggn4hgggwg0EB8gm4kZ3gI5oEA")
+    (Credits.cons q2970 (Credits.cons q2971 Credits.nil)) (by decide +kernel)
+
+theorem q4653 : Claim 510173395288163 132 :=
+  Meter.Fork.certified 510173395288163 132 3
+    (forkSlots% "BDkigorBFiigwjBkig0bkig0bHiigwjBJiigwbiigwbiigwbAL+hgwbkigsbmig0b+hgwbkigsbNPiigwbRkigwjBT6hgo7ggjEkig87g41iwjImigg8gg2igkIoigk8go2iwkIoigk8go2iwkImigg8gg2igkIoig87g41iwjIVXoig8bkigwbkigoboigobmigwTiigsboigwT")
+    (forkSplits% "Anungggg+49gggwxz2jgggmufAhhmyxYh4BjoCnwCt4Cj5IkhJtoJuwJ0wK34Kl5SmxTnhU5oU74U8gV9oV+oa-wagxbh5bopdpxdAgwuggggo8ggggggg6hgggscBhhmy10gp6B7gQigJAgwmgggggsigggggg6hgggssCB-gow108oqB7gOkgDlgJmoJAgglgggggmigggggg9gggg4YB+gow1w8oiB8gKogDpoDq4IrgJsodABB7goi9YAAowmggggosgggggggyhgggsEBihky1M8gKvgDwgJxwSywUzgcAgotggggkmggggggo9gggg4YBghmw108o6B-gG1oD24IABB5gqghVAAg4uggggosggggggg7hgggsMBhhmy10gp6B7gQ4gJAgwuggggssigggggg6hgggsoIB+gms108g6B7gK64bAgh9ggggkmggggggk9gggg4YB9gowxwkhqB7gKi5IABB6gm+gVAA")
+    (Credits.cons q4543 (Credits.cons q4544 Credits.nil)) (by decide +kernel)
+
+theorem q9154 : Claim 809515435950153 131 :=
+  Meter.Fork.certified 809515435950153 131 3
+    (forkSlots% "BD+hgwbkig4b+hgwbkigsbAFiigkTHwhgsiBkigsT+hgkzggzDJ+hgwbkig4bL+hgwbkig4bN+hgwbkig0bkiggjBP+hgwbRiigwjBiigob+hgwboig0boig0Toig8Tkig0Tkigkb+hgojB+hgwboigoboigwToig0Tiigwb+hgwbiigwb+hgoboig4Toig0ToigwToig4boig0jB")
+    (forkSplits% "A307gggw-7uhggwsz-lggg21-3BAhhkw1QhImgCmoCmwCmgD8oD9oI+wI-4IghJmoJh5JmgKixKm4KjhSn4SkxTl5TmhUnpUmwUm4UtgVwwVzoa3gbopbm4bphdqxdr5dshetpeu5evhfAognggggspggggggg8igggMBhhk0xM+gGioDjwSkoblgcAogjgggggpggggggh8igggkMBhhkq1s04Z7gGo4CpoDrgJsobAgognggkpghggggh8iggggkkpgBB4gkqgVAqwEAognggggkpwgggggg8igggkpgCBhhkw1w0gqB7gMuoDvwSAognggggkpgiggggg8igggkpgIBhhkw1w0gqB8gKxoDywSA3-4----72-------j9---72-----DBhhkw5s0gqB+gG0oD1oR2wSAogngggggpggggggg8igggkJB-gkw1soha7gK4oD5gJ6gS7wSABB6goqkhBAA")
+    (Credits.append
+      (Credits.cons q9087 (Credits.cons q9088 (Credits.cons q9089 (Credits.cons q9090 (Credits.cons q9091 Credits.nil)))))
+      (Credits.cons q9092 (Credits.cons q9093 (Credits.cons q9094 (Credits.cons q9095 (Credits.cons q9096 Credits.nil)))))) (by decide +kernel)
+
+theorem q7944 : Claim 809240558043441 127 :=
+  Meter.Fork.certified 809240558043441 127 3
+    (forkSlots% "Bmigg8gg2CD+hgwb+hgojBAF8hgob8hgobH+hgojB+hgwbiigsbiigwT+hgojBiigob+hgojB8hgsb+hgsbiigsbJkigkrBkig0TLkigwTkigwjBN4hgk7g4hE+hgo7gwhEPR4Bgigsbmig4jhomigjImigg8gg2Cmigg8gg2Cmig0rh41igjITiigsbVkigkb+hgojB6hgk7g4iE+hgob")
+    (forkSplits% "Ajz3ggggk2vhgggiz9igggkm-BAghmuxchoCiwCl4CloDmgJpgK0oKp5K3gLq5T6oU9wUh5UipVjxakxbl5bnxcrxdAggsigggxphgggggg2ggggw4UBghkyxQ9gIjoDk4TAkgmhgggizgggggkgshgggosCBhhkuxQ7gIngDogUAgkkgggggpggggggg0ggggwIBhhi0xI8gIqgDroDs4DtwIuwJvwSw4TxgUyoczgdAgkugggggzggggggkuhgggosCB-gmu108oqB9gI1wD24IAggvgggggzgggggggvhgggosCB-gow10kpqB9gK4wD54IAgg4hggg4kwgggggwrgggggxJB+gkuxw8gqB6gK7gE8oIAgg8ggggwpwgggggg3ggggw4EB-gkwxwohiB6gM+4DgxIAggg8igwpghwgggg3gggggg04kQB6gmskhBA-oHAwg8igggwpggggggo3ggggw4EB9gowxw4g6B+gEmxIAgouhggggzgggggggvhgggosCB+gmwxs8gqB9gGo5IA")
+    (Credits.cons q7926 (Credits.cons q7927 Credits.nil)) (by decide +kernel)
+
+theorem q5863 : Claim 151115727997186414216225 82 :=
+  Meter.Fork.certified 151115727997186414216225 82 2
+    (forkSlots% "B2hg4qh4hEDshg8hByhg8ZFshg8hBqhg8hBwhg4ZwhgspBHqhg8hBohgwhBkhg0hBkhg0hBohg0pBqhggiBAJshgkpBLshgkpB0hgkhBNuhgkiBshg8hB0hg8pB0hgwqB0hg8xBPkhg0hBkhg0hBshg4ZshggyBkhg0pBmhg0xBRohg8hBkhg0hBmhg0xBohg8pByhgwqhoyD0hg0qh4yD2hg4ih4yD2hg4ihoyDqhg8pBshg85BqhggqBshg8hB")
+    (forkSplits% "gggggggggghggggkgggggigBjii8vwwww-hggg8vgkkkgighhh+D7gio5k8gK6gChgEioElwEq4ExgFtxFygH0oI3wJu5Kv5R9gSkpSpxSq5Sr5dshfw5hBAgggwrgkkwgkggg+hggggwggkkkQB1gqwgZzgMjoFkwGAggggzggiwgoggg-gggggoggooogCB0gqy8UxgMmoFnwFooGpwHAggggmghhwgwgggsgggggkggwwwgIB2gkw4UxgKrwFs4FtgGugRvoRwwRAkgg4joooggiigg8jggggghgiiCB2gos8YAzoFAgkg4jgooggigig8jggggghgiiCB2gosgVA1oF24GAggk4hggoggiggg8jggggghgiiCB2gq6gVA4gF5oF64G7gI8oQAgggg8ggggghhggnggggiiggghhBB0gm24UwgM+gG-oGghHhpIi5QjhRAggggughhggxggguggggokggwwQB1gmy8YxgMl5FmhGnhRopRA")
+    (Credits.cons q5855 Credits.nil) (by decide +kernel)
+
+theorem q7174 : Claim 756463999912985 96 :=
+  Meter.Fork.certified 756463999912985 96 2
+    (forkSlots% "BD6hgob4hgkbF6hggb6hggbH0hggTAJ8hggbL8hggT8hgwzgoyEN8hgkbPwhgoqBR+hgs7goyE+hg0zgwlC+hg0zgwlC+hgs7goyETV8hggTX6hg8S6hgob+hg0T+hggb+hg8a+hg0iB2hg0iB2hgkT8hg8a8hg8S+hg4a+hg0iB+hg0T")
+    (forkSplits% "Azh+qggo--rhgggg8twhgggyh+-HA9gksxQhgDkoDn4DpoEqgI9wIp4IsgJ+oJ-wJg5JhhKipKuwKv4KxgTzoT04T1oU2wb3oc4wc5ge7oejhfkxflhgBmpgBnxgBo5gBAggw1ggki8gggggg2igggggkjMB8gmq1Q5gKiwIj4eAgggrhgwh2ggggggrhgggggomYB8gki9U6gGlwHmofAggw1gggjskggggg2igggggkjsEB7gkykZ4gIo4HAkgw1gggjsgggwgg2igggggkjMB6gmy4U5gGr4HAgiw1gggjsggggog2igggggkjMB9gk+gV7gGt4HAgg41gggjsgggggg3igggggkjMB8gmghZ5gKw4HAgggrggyhmkgggggrhggggkomYB5gmykd2gKy4EABB5goykhB3gKABB6gmykhB4gIAggx1gggjsgggggg2ighgggkjMB9gk+8U7gG64HAgghrhgwhmggggggrhgkgggomYB8gkygd6gG8wHA")
+    (Credits.cons q7164 (Credits.cons q7165 Credits.nil)) (by decide +kernel)
+
+theorem q5182 : Claim 527765581332777 131 :=
+  Meter.Fork.certified 527765581332777 131 3
+    (forkSlots% "BD+hgsjhg1Ckig0bkigwbFH6hggb6hggbiigwbiigwbiigwbiigwbAJgigwb+hgs7goyEkigwbkigobLkig0bN8hgojh4xEiigwbmig8jhg2iwjImig8jhg2iwjImig87g41igjIPiig0LRT+hgorh4yEkig0bmig8Tkigkbkigob8hgojh4yEkig4bkigsT6hgk7g4iE8hgk7g4iE8hgk7g4hEmigwTmigwTmigsb")
+    (forkSplits% "Azy-gggg+3-ggggy3-hgggkl-PAihiyxUhoClwCt4CtgD-oDg5ItgJhpJixJt4JjhKuoKk5KzgLlxSmhTn5TohUtoUtwU14U4gV5wa6ob74b9wcp5dqherpesxeAggugggggyhgggggg+ggggoqGB-gow108oqB8gMioDj4IkwJAgg8gggggohggggggvggggw0EB+goyxw4oiB8gKmwDpwIqoJr4JswdAggg+ggwyihggggg+ggggggoqiEB6goo1Q4gKnwHoweAgkmggggwyggggggg+ggggoqCB-gmw1wkpiB8gKvgDwoDx4IygTAgg-ggggwyggggggg-ggggoqCB+gqw104o6B8gM04IAgg8ggggopghgggggvggggw0MB+gou10ohqB8gK2wD3wIAgh+ggggwyggggggk+ggggoqCB+gmwxwkhqB8gI84IAgo+ggggwyggggggg-ggggoqCB+gmuxw8gqB7gI+4IABB5gm8gVAA")
+    (Credits.append
+      (Credits.cons q5134 (Credits.cons q5135 (Credits.cons q5136 Credits.nil)))
+      (Credits.cons q5137 (Credits.cons q5138 (Credits.cons q5139 Credits.nil)))) (by decide +kernel)
+
+theorem q768 : Claim 474989023199429 127 :=
+  Meter.Fork.certified 474989023199429 127 2
+    (forkSlots% "Bmigg8gg2CDiigwbgigsbiig0biig8TiigwbAF+hgobiigwb+hgobHkigsbJiigojBgigkjBiig0biig8Tmigg8gg2CL6hgszgwiE+hg0T+hgobNgigsbPiig0bmigk0gg2Cmigk0gg2CRgigsbTkigsTVgigobiigoTiigsb+hgobgigsT8hgoT+hg0T")
+    (forkSplits% "Ar8tgggg087ggggq83hggg04fAhhksxgBhgCioCo4CogDpgJtwJnpKvwK04KoxTp5T1gU5oU74U9gV+wa-gbhhcjpcqhdAggmggggg2ggggggwtggggwiDBghkw1wgpiB8gKjoDkwDlwImgJnodAkgzggggqsggggggg5ggggoxBBghkwxM7gIqgDr4RsgUAwg7ggggqsggggggg7ggggoxBBhhku1Q8gIuoSAgwmgggggmgggggg0tggggwiDBghku10gpqB8gKwoDxwDywIzgJAgg2gggggmkgggggwtggggwiDB9gmwxskhiB6gK2wD3wI4gJAgg7ggggoskgggggg7ggggoxFB+gmwxwkhqB6gM64IAgg2hgggkmghggggwtggggwiLB-gmu10khyB7gM8wIAkg7ggggosgggggwg7ggggoxBB-gmu10ohqB8gKg5IAgi7ggggosggggggo7ggggoxBB9gowxwkhqB9gGi5IAgi2gggggmggggggwtggggwiDB+gmwxskhiB8gGkxDlxImhJA")
+    (Credits.cons q682 (Credits.cons q683 Credits.nil)) (by decide +kernel)
+
+theorem q7314 : Claim 765260092935177 89 :=
+  Meter.Fork.certified 765260092935177 89 2
+    (forkSlots% "BD6BF4hgsiB4hggbH2hgwiB2hgsa2hg8a2hggbAJuhgkiB4B4BL6B6B6B2hgkqB0hgsiB2hggbNP4hgoiB4hggb8hgojhoyERohgga0hg4pB0hgsiBTshgoa8hg8qhoiE8hgkjhgjE8hgs7gojE8hgs7gojE8hgo7ggjE8hgs7goiEVyhgoqByhg4a")
+    (forkSplits% "Azg+1ggkh+rhgggg3ygmgggkh8vBA7gGhgDjoDmwDrgEswEw4H3wIphK4oK7wK8wSg5SihTjxTkhUl5bmxcnpeoxeqxfAggwrggygugggggwrhgggggoi4BB7gmg9YAi4EAggg3ggogrggggg41ggggggwkwFB6gmg9UAkgFloHAgggugggwpggggg8qgggggggpgTB5gm6gV3gIn4EooFpgHq4HAggwrggggmwggggwrhgggggoi4gCB3gmg1MAt4EuwHvoIAkgwjggwgmgggkggqhgggggoiIB7gk+4MAxoEy4EzwH0oS1wS24eABB7gm48YAAggo3ggogjggggg61ggggggwkwBB6gm4kdA5gF6oHAggguhggwhkgggg8qggggoggpgDB3gm4gVzgM9oF+gH-4HAggg3ggpgjkgggg41ggggghwkwBB4gmygdAhhFABB6gmygdAA")
+    (Credits.cons q7308 Credits.nil) (by decide +kernel)
+
+theorem q5398 : Claim 528865092964625 89 :=
+  Meter.Fork.certified 528865092964625 89 2
+    (forkSlots% "BD6BFH2hg8aAJyhgwashgga0hggiBL0hgwiB6BN0hgwiB6B6BP6BR6B8hg0ihoyDTuhgoa0hgkiBVuhgoa0hgkiB6hgk7gwiE8hgo7gwzD8hgo7gwzD8hgozgwiE8hgozgoiEX6B0hg0iB0hg0qB0hg0qB0hgwa")
+    (forkSplits% "Ajxp-ggkiz-ggggk+jxogggkiz+BA7gEhoCjwDk4DmgEnoEkxEr4Hu4Iy4J04KlhL24Rm5S3gT6oT9wT+4T-4bg5ch5di5enpgBAggi+gggxpgggggi+ggggggokmBB6gm+gVAiwHABB5gmykZAAggk8hgwokhgggghvggggggwokSB4gm68UAloHAggwwigkihhgggo4jgggggggixoIB2go08U1gIo4EpoFq4GAkgiuggiwogggkgi+ggggggokiBB6gk20QAswEtwIAgiiugggxogggggi+ggggggokiBB6gk88UAvwEwwHxoQAggj+gggxogggggj+ggggggokiBB6gk2kZAzwHAggy+gggxogggggy+ggggggokiBB6gm2kdA1wHAggwwjgkihghggo4jggggwggixIB3go0gd1gK4oF54GAggwwjgkihgiggo4jggggghgixIB3go0gd1gK7oF84GAggm+gggxogggggi+ggwgggokiBB6gk68UAjxHA")
+    (Credits.cons q5389 Credits.nil) (by decide +kernel)
+
+theorem q1031 : Claim 1298074214633706907625755047362637 99 :=
+  Meter.Fork.certified 1298074214633706907625755047362637 99 2
+    (forkSlots% "B8hgs7g4yEDF2hggb0hg0iB4hg0iB2hg4aAH0hgsqB2hgwauhgsiBJ0hg8a0hg8a4hg0iB0hgsyB4hggb4hg0aLN2hggbP2hgwaR0hg8a8hgs7gojE8hgs7gojE8hgo7ggjET0hg8ayhg0aVwhgsqB8hgs7g4yE8hgkT6hg0iB8hgkT8hgkT8hggb8hg4xB")
+    (forkSplits% "Akr-x--o2+j----9nk7----p2+jh-DA7gm0gpBhgCi4DjgEooEkpHlxHp4HtoI0wI1oJ3wRooT5wT74T84b9oc+wchpdmxgBn5gBohhBpphBjpjBABB7gm2gZ5gIAggioggoigigggwgukgggggwmhghgBB6gm+8Q4gIkwEl4EmoHn4HAkgh8gg4kggggkgg8igggggojggggCB6gk84M3gGqwHroRswdAghioggoiggggoggukgggggwmggggBB5gmi9M3gIuwEv4EwoHx4HygRz4dABB6gmk5Q4gIAgohsgg6kgggggoh8igggggozggggCB7gm6kd6gG2wEAgghsgg6kigggggh8igggigozggggCB7gm4gZ6gG4wEAggi4ggtigghggwgukggggowmhgggBB6gm6gd4gI64EAkgi4ggsigggggwgukiggggwmhgggBB6gk8gV3gI-4EgpHAgih8ggykggggggh8ioggggozggggCB6gk68Y2gIihIA")
+    (Credits.cons q1020 (Credits.cons q1021 Credits.nil)) (by decide +kernel)
+
+theorem q4294 : Claim 507974372032521 128 :=
+  Meter.Fork.certified 507974372032521 128 3
+    (forkSlots% "Boigk8g4lDDiigkrBgiggrBkig8TFiigkrBgiggrhgyEHiig4T+hg8qh4iEAJiigkjBiiggrBmig8qBLkigkrBiiggrBgig8yBNPyhggiB2hggT2hgg7ggiE2hgg7gwiERTyhggiB2BVXmigg8gwljgkIoigk8g4lDoigk8go1jwkIoigk0gg1jgkIgiggrBgig0T")
+    (forkSplits% "Aznnggggo-8gggwkwzjgggyvHAhhmq5gBhgBioBmwBsoCswCs4CtoJl5JxgKswT14T7gU-4UhhVipVjpakhbmhcAg8kggggwigggggg88ggggoKBghms54gpyB+gIjgDkoDl4IAg4hggggoiggggggsuggggwkBB-gms50gpqB9gIngDooDpwDqwIr4SABB3gqykdAAkuiggggkhgggggg45hgggkBBhhks9U+gIu4CvgDwoSAgviggggkhgggggg45hgggkBBghos94kpyB+gKy4CzgD0gTAg8kggggyghggggg48ggggoiBB8goq5wkhiB6gK2gD5oD6gTAggwzhgkgigkgggnngggggogpgEB5gm0kdA3gF4gHAgumggggkhhggggg45hgggkhEB8gqq50khqB7gK8gDAggwzhgkgigogggnngggggwgpgEB5gm0kdA9gF+gHAg45ggggpgghgggguuggggwkIB-gmq54gh6B8gKgxDABB3gq0kZAA")
+    (Credits.cons q4266 (Credits.cons q4267 (Credits.cons q4268 (Credits.cons q4269 Credits.nil)))) (by decide +kernel)
+
+theorem q7397 : Claim 774056185954873 134 :=
+  Meter.Fork.certified 774056185954873 134 3
+    (forkSlots% "BDmigwbiigorBFmigkrBiigorBHkigwjBJLiigsjBkigkrh4yEiiggrhgjEANmigwjBmig0bgigwbPmigwbRgigwbkigojBTmig0bmigg8gwljwjIoigk8g4ljgkIoigk8g4ljgkIoigk8go2igkImigg8gg2iwjIoigg8gg2iwjIoigg8gg2iwjIVX4hg0aiig0biigobgigkb")
+    (forkSplits% "Az7jggggg59hgg55gg2ggw8+GAihks1gBh4BkgCnwCu4JvwKz4K1gL4gMkhS6oV7wV8gW94Z+wa-4aghbhhcl5cmhdAgg2ggggg2igggggg4igggk3CBhhmu54gpyBghGigJj4JAgg2gggggmjgggggg4igggknDBhhmu548oyB-gIlgJm4JAggsgggggijggggggshgggoOBghmw5wgpiB9gKowDp4IqwJr4JsgdtodABB3gs6gZAABB6go6kdAAgkmgggggmigggggw4igggknCBghmw10gpqB7gOwoDxgJy4JAgo2gggggnigggggg5igggknCBghmw108oyB+gI0gJAgwmgggggnigggggg6igggknCBghmw10gpqB7gO2oD3gJAgg+gggggnigggggg4jgggknCBghoy108o6B8gO5gJAgk2gggggnigggggk4igggknCB9gms1wghiB7gIihJA-3-n9-nu-----9-pv-----vj3---DB5gmwkZ3gIjpHA")
+    (Credits.cons q7373 Credits.nil) (by decide +kernel)
+
+theorem q675 : Claim 545357767376965 131 :=
+  Meter.Fork.certified 545357767376965 131 3
+    (forkSlots% "BDmigwjBF8hgkrhoyEkigwjBAHiigwjBgigsjB8hggrhohEiigwbkiggjB8hgkrhoxEgigsjBkig0TJgigsjBgigsjBL8Bmig0bmigkjBNmig0jBP6hggrhwiERuhgkiB2hg4pBgigojhgiE4hg8qh4iE6hggrhgjET6hggrhwiE6hggrhgjEmig4rhg2igkIoig8jhwljgkIoig4jh41iwjI+hgkzhgiF8hgkrh4yE8hggjh4iE8hggjhoiE")
+    (forkSplits% "gggggggggggggggggigggCr8vggggo5-gggwih+jgggq8Pkhi81k8qpohUjhis1gBh4BjgCmoCmwCm4CnhDnoJw4JoxK34KphUmoU5wUh5UkhVl5am5bqpdAgwvggggw4ggggggg+hggg0YB-gqy10gp6B8gOigJAggvggggo0ggggggg-ggggoxCB+gqw100o6B8gMkoDl4IAkwhggggwoggggggg4hgggUBhhk2xI9gIowCp4CqgDrgJsoStgUuoUvgcAwwhggggwoggggggg+hggg0IB-gow5wopiB+gIxwCy4CzgD1gJ24SAgwwvggwowgggggi+hggggg0oQB6go8gdA04HAg4vggggwoggggggg-hggg0IB+gsu548oiC8gO4gJAgg8ggggihghgggggnggggglCB+gmw1s8g6B6gsyg1B6wD74D+oI-oTgxTAggg8hgihwgghgg4nggggggiligBB3gq2gZ0gO8gF9gHAgg+gggglighgggggvggggwiJB+gow1w8giC7gMixDjxTA")
+    (Credits.cons q645 (Credits.cons q646 (Credits.cons q647 (Credits.cons q648 Credits.nil)))) (by decide +kernel)
+
+theorem q5262 : Claim 527765581333573 118 :=
+  Meter.Fork.certified 527765581333573 118 3
+    (forkSlots% "Biig0jhgmCD4hggjB4hggjBAF6hgkb6hgkbiig07gg2BHgig8iBJ4hg8qB4hg8qBL6hgkjB4hggjh4hENwhgsiBuhgoa0B0B0B8hgob8hgobP4hggjB4hggjBiig0jhgmCiig0jhw1Ciigwjh4lCRgigoTgigsTTgigwTgigwT6hggrB4hggjB4hggjB6hgkjB4hggb")
+    (forkSplits% "Ark+jgggly-ggggg9vhgggwixfAghik5gBh4CigDloDlwDm5DmwIpgJqgKn5KsgLopTpxTl4TvgU6oU9wU+gb-wbgxcjxdq5eAggwjggoxohgggggwjgggggqkKB9gmwxM6gKjgEkoTAkg4hggwixggggoggngggggliBB+gkqxQ6gIn4DowTAgo4jggwixggggggwngggggliBB9gms1Q8gGroSAgg8hggwixggggggwngggggliBB9gou1Q6gMt4DuoTAggghgggokghgggg8hggggg0oEB7goq1w0giB5gKw4DxgEyoE44H5oIAgggwhggoghwggg4jgggggogqkiIB3go68QAzgF0oF14G2oH3oIAggwjggoxoghggggwjggggg6kCB9gmwxM6gK7gE8oTAgi4jgggixggggggwnggggglCB9gmuxM6gIhpIi5dAgg5jgggixggggggwnigggglCB9gmsxM8gGkpIl5dA")
+    (Credits.cons q5250 (Credits.cons q5251 (Credits.cons q5252 Credits.nil))) (by decide +kernel)
+
+theorem q5838 : Claim 19342813114379424562675729 120 :=
+  Meter.Fork.certified 19342813114379424562675729 120 3
+    (forkSlots% "BD4hg8qhgiEgigsjBF2hg4qhwhE+hgojB2hg4qhoiEH2hg4qhoxEJqhggayhgga8hgkjB8hgkrB0hg0qhwyD2hg4qhoiEAkig0jhw1CL6hggjBiig8qBN2hg4qhgiE0hg0qhoyDPohg0hBohg0hBRwhgoqB0hg0qhgiE2hg4qhgzDT0hg0qhoyD0hg0qhgiEgigsrh4kjgkHiigwrhw1iwkHkigwrho1igkHkig0rho1igkHiig8iBkiggbkiggb2hg4qhgzD")
+    (forkSplits% "gghggggggghgggggwggggIjh-hgggih-hggg4v-hgggok8Dihi41koyxwxjB8gss1YhwCk4CogDxoDy4Iz4JnpSoxSp5SqpT24TghUjpUkxUl5bm5dAgg8hgggowgkgggg4ngggggxoBB8gqs10ghqB6gMi4DjoIAgg4jgggkwgogggg4jgggggilEB8gos1w0gyB5gMlgEmgIngTAggwjggggwgwgggg4hgggggkiQB8gms1s0gqB4gMpgEqoEt4Hu4Iv4SwgTAgggwngiwwggwgg+hggggggikiwQB1gqugZygOrwFswGAgi+ggggxggiggggwvggggwoQB9gqs5U8gK0wD1oSAgggjggihgghhggg4ggggggpFB8gks1o445B3gss84B3gE4oE5wE8wS+4S-gTAggggvihgwgghhg+gggggghhokggCB1goy8YwgO64F7oRAgggg-ihggghhgg-ggggghhhoEB0gq28YygM94OAggwnggkiggxgggg8hgggggkCB7goo5w845B4gMhpEi5SA")
+    (Credits.cons q5828 Credits.nil) (by decide +kernel)
+
+theorem q3484 : Claim 494848951976521 96 :=
+  Meter.Fork.certified 494848951976521 96 2
+    (forkSlots% "BD0hgsqBF0hgoqBH0hgoiB0hgsiBJ0hg0a6hggTLAN0hg8S0hg8ayhg0ayhg0aP4hg4aR0hgoiBT+hgwzgwzD+hgwzgwzD+hgwzgwzD+hgwzgwzDVXyhg0aZ0hg8Swhggawhgwa0hg4hB")
+    (forkSplits% "A7s5hggkt28ggggir+ggggwmrOA8gEhQj4BlgDooDrwDi5HswItoJsgKy4K0wR24S3gU4oU5wU6gb74b8wc+odAgiiuggwpiggggoo4hggggg0pCB8gkg9UAi4HAgiiuggg5iggggoo4hgggggk5CB6gk8gVAk4HAgiiugggoyggggoo4hgggggkpSB6gk6gVAm4HnwIAgiimgggpihgggoo4hgggggkpiBB6gk88UApoEq4HABB8gkogZAAg4owgggygggggmiuggggggwkJB5gkwkV3gGuoEv4EwoHxgIAgiqmggkpiggggoo5hgggggkpCB8gkwkdAzoEAgiiugggpjggggoo4hgggkgkpCB6gkw8UA14HABB3gowgZAABB6gkwgd4gGAkoo4hgoygggggiiugiggggwkJB5gkwgZ3gG9oHAgpo4gggygggggiiugwggggwkJB4gk68U3gE-4EgpHhhIA")
+    (Credits.cons q3470 (Credits.cons q3471 Credits.nil)) (by decide +kernel)
+
+theorem q7458 : Claim 774056185954645 132 :=
+  Meter.Fork.certified 774056185954645 132 3
+    (forkSlots% "BDmigkrBmigsjBkiggzh4yEAFiig8Tgig4TiigojBiigwbiig0biig8qhoxEHgigwbiigojBJmig4TmigorBLgigkjhoiEgigs7g4xEoigg8gwljwjIoigo0go2Coigo0go2Coigg8gg2iwjIoig87g41iwiINP0hg8pB6hgszggjEoig8yBoiggrBmigkjBmigkjBiig0bmigkjBoig8yBkiggrBRwhgsiBmigkjBoigojBoig0b")
+    (forkSplits% "Ar1rgggg-1vhggwqn8lgggq1-DAihkw1YhoClwCmgD-wIg5IhhJloJixJl4JloKt4KjhLwoLk5SlpUmxUz4U2gV3wV4oa54a6ob74blocnhdpxdq5drheAgg2gggggqjgggggg4iggg0qBBihkw50opqB9gMigJjwJk4cAggigggggoxgggggg4iggg0qBBghku5w0oiB8gKn4CooDpgJqwJrgKswdAgomggggwqhgggggg5iggg0qBBhhkw108oyB9gKuoDvgJAggnggggwqhgggggg8iggg0qBBhhmy10opqB8gOxoDygJAggshgggg1wggggggshgggo1SB+goq54khyB9gI04I1oJAgi2gggggqhgggggi4iggg0qBB9gos10khqB7gK8gJ+wJAgog4ig0qgggggig2ogggggwqlgggCB5gmqkhB4gG9oHAgowlgggqlhgggggg7ggggg1qCB4gq6kZAopIA")
+    (Credits.cons q7407 (Credits.cons q7408 (Credits.cons q7409 (Credits.cons q7410 (Credits.cons q7411 Credits.nil))))) (by decide +kernel)
+
+theorem q5826 : Claim 9671406557462391165042705 86 :=
+  Meter.Fork.certified 9671406557462391165042705 86 2
+    (forkSlots% "BDFshg8hB0hg8hBHshggiBqhg8hByhggaqhggiBshggqBJshg8hBohg0hBwhg8Zwhg0pBohg0pBqhggiBALuhg0ZNuhgoaP2hggqB2hg4aRohg0pBwhg8hBwhg0pBohg0xBTyhggiB2hg4qhgiE4hg8ihgiE4hg8qhoyD2hggqB4B2hg4a4BshggyBshg8pB")
+    (forkSplits% "ggggggggwggggggoggggggYjhg-h+xg5-ghggwvwxgwgg4og4f8gis1k8gK3gqqgtBh4DigEloErwEy4EkxGl5GmhHzoH1oIn5JoxK3wNyoS6wS-4ShhTipdj5fpphBABB3gqskhB0gOAggg4jgkg0ggkgg8jggggggiihgFB2gqwkV0gMjoFk4GAgggwjgigyggogg4hgggggghkigSB3gmwgVygOmoFnwFowGpwRq4RAggggrgggxggwgg8ggggggwgokgkCB1go44QxgMsoFt4FuoGvoHwoRxwRAkgg8hwogoggqgg4nggggggkxgQB3gos8Y2gI0gFAgig8hwogoggikg4nggggggkxgQB3gqsgZ2gK2gFAggg8jgogoggigg4nogggggkxgQB3gq2gd2gK4wG5gHAggggvggghghwgg+ggggghwgokgEB1go28UygM74F8oG9oH+oRAgggwvgigighogg+hggggkghkigCB1gq28YygOgxGA")
+    (Credits.cons q5821 (Credits.cons q5822 Credits.nil)) (by decide +kernel)
+
+theorem q819 : Claim 9671406557396420467359749 128 :=
+  Meter.Fork.certified 9671406557396420467359749 128 3
+    (forkSlots% "BDiig0bF+hggjhoiEgigwbgig4TH6hgk7g4hE+hggjh4hE8hgwT+hgwb6hgg7ggzDAJgigwbiigojBgigkjBiig8TiigobLNgig4yh4hEiig8qhozDP4hgg7ggiE6hgg7ggzDR4hgozgozD4hgozgozDiig8zgw1iwkHkigg0ggljwkHkigg0ggljwkHkig87go1igkH+hgojB8hgob6hgkbgigsbiiggTkiggT4hgg7ggzD+hgwb+hggjBgiggjB")
+    (forkSplits% "gigggggggkgggggggDr6-hgggot-gggwyx-jgggq6uDihi6xk0qp4xThhiq1ch4BjgCnwCt4CihDjpDkxDuoJ04JlpKmpSnxSoxT44TphU7oU+wU-oag5aqpdr5dhheAgw2hgggkkghgggg0tggggwiKBghku10gh6B7gMiwIAggthggggkgigggg6mggggglMB-gks108gyB8gIk4DloIm4IAggtgggggwgigggg4mggggglkBB9gmu1s8giB7gIowDp4DqoIr4Is4SAwwigggglgghggggwtggggwiIBghkw1wkhiB7gMv4CwoDxwDy4RzgTAgymgggglgghgggg0tggggwiIBghks508gyB7gM1oD2wD3oSABB3gs8gZAAggthggwigkigggg4mgggggtEB8gms1sg5xB5gK54D64SAgg6mggohgglggggtjgggggiCB+gkq10g55B8gG8gc9ocA")
+    (Credits.cons q809 Credits.nil) (by decide +kernel)
+
+theorem q2929 : Claim 38685626228161264555655241 123 :=
+  Meter.Fork.certified 38685626228161264555655241 123 3
+    (forkSlots% "BD+hgwbgigsTkig8zg4lCAF8hgoT+hgwT8hgsT8hgoTH+hgwb+hgwb8hgoTJ+hgwbL6hgobN+hggbgig0TPRgig07g4ligiHkig47gw1iwiHkig8zggmCT8hgsTV8hgoTXgig0T6hgob8hgoT8hgkb")
+    (forkSplits% "Azl8mgggyl8igggoz9igggo2xDA-gksxYhgBk4ClgDloDhhEm4IrwJvoKxwMzwSi5T2oU4wU54U64a7wb9ocjxc-geAgi4gggg4igkgggwguggggwshBB+gms100gqB7gKiwDjwIAki4hgggoigkggghguggggwggBB+gkwxI7gGnwIooSp4bqwcAgj4hgggpigkggggguggggwkgBB+gkwxM7gIsgStoSuwcAgq4hgggpigkggggiuggggwkhBB-gku1Q9gGwoSAgi4hgggpigkgggwguhgggwkhBB-gkwxQ9gGygEAgi4ggggoigkgggwguggggwkhBB-gksxswxZ9gG0wD1wIAgogjggoyggxgggkwjgggggyMB9gmuxw04xB7gI3gEABB6gm+4UAAoi4hgggoigkgggwkuggggwkhBB+gksxwo5hB8gG8wIAgi4hgggoigkgggwgvggggwkhBB+gkqxww4pB6gG+wIAgi4hgggoigkgggwgukgggwkhBB-gkqxwsxhB7gIgxIA")
+    (Credits.cons q2912 (Credits.cons q2913 Credits.nil)) (by decide +kernel)
+
+theorem q7396 : Claim 774056185954489 134 :=
+  Meter.Fork.certified 774056185954489 134 3
+    (forkSlots% "BDoigsjBFmigwbiigorhgzEHJ2hg4iB6BkigsbLgigsbgigsjBgigsjBgigsjBgigsjB8hgs7gwyEANPkigwTRmigwboig8jhwljgkIqiggkh4ljwkIqigk8go2iwkIoigg8gg2igkITkigo7gwxEV6hgo7gwxEkigwrBkigwTkig0jBkig0jBkig0jBkigojB")
+    (forkSplits% "gggggggggigggggggogggB77lggggw+vhggk-ggrggg5-DlhigykgrpwhUjhku1gBgRhgCjoCm4CrwJhhKyoKzwK24KihLjhS4gV5oV64a7gb8obkxb+4blxcAggrgggggujggggggwlgggybBihmw54opyBghIioJAgg2ggggg2igggggg4igggk3CBhhmu54gpyBghGkgJl4JAggrggggguxggggggwlgggyLBghmw5wkpiB7gOnoJqgdAgkgmggg3oggggwg4igggggk3IB5go8gZAowEp4HAkgpggggoohgggggiglgggyIBkhiu1Q8gIswCtgKuoKv4UwobxwbAgkmggggg3ggggggw4igggkXB-gow10kpqB9gK0oD1gJABB7go4khBAAgkrggggguhggggggylgggyLBghoy10opqB9gM3oJAogshgggwrgggggghshgggouBB-gmw1wshiB8gK94IAgkrggggguhggggghwlgggyLBghku1wohiB7gK-oJA")
+    (Credits.cons q7372 Credits.nil) (by decide +kernel)
+
+theorem q7339 : Claim 765260092932169 127 :=
+  Meter.Fork.certified 765260092932169 127 3
+    (forkSlots% "Bmigg8gg2CDiigojBiigobiig0biigsjBAFkigsbkig0bgigkjB+hgojBHkigkrBkigsbkigwbkig0bkigobJkigojBkigobkig4bL2hgg7g4hEgigsbNP2hgsamig4jh41iwjImigg8gg2Cmigg8gwljgkImig87goljwjIRkigsbgigsrBkig4b+hggrB+hggjBgigkjB+hgsbkigsT")
+    (forkSplits% "Az83ggggm9rhgggy83igggk5vDAihis1ch4BigCnoCjxCn4CnoDk5IogJt4JlpKzwKmpTnxTn4T3gU6oU94U+oV-wagpbhhcohdpheAggngggggqgggggg41ggggwkFB-gmu108oqB9gIjoDk4DlwImoJAkwjhgggykgggggggqhgggoSBghkw1M8gIpgDq4RrwTs4TAgxjgggggkggggggwrhgggoSB-gmu5w8oiB9gIugDvwDw4IxwJywSAg4jggggwkgggggg4rhgggoSB-gos54gpyB9gK0gD1wD24IAgg3ggggoikggggg41ggggwkBB9gms1wghqB5gM44D5wIAgwrggggykkgggggwrhgggoyEB+gmu1w8g6B6gM7wDAggguhwkhogwggg8qgggggghpiQB5gmukhBA8oFAgyrhgggwkgggggg4rhgggoSB-gmu1wkhqB8gIi5IA")
+    (Credits.cons q7298 (Credits.cons q7299 (Credits.cons q7300 (Credits.cons q7301 Credits.nil)))) (by decide +kernel)
+
+theorem q2266 : Claim 162259276829213363884159219532069 127 :=
+  Meter.Fork.certified 162259276829213363884159219532069 127 2
+    (forkSlots% "BD+hgsjB+hgsbgigwbFiig4THiig4TJ+hgsjB8hgs7g41Bgigsbgigwbgigwbgigkjhw0C8hgszgwzDgigwbgigwbALgigwb+hgsb+hgsTgigobN+hgsbPiigwbkig87gwligiHiig47g4liwjHkig87gw1iwkHkig87gw1iwkHiig47gw1iwkHkig4zg4liwjHR+hgsL+hgsjB+hgkb8hgkT+hgob+hgsb")
+    (forkSplits% "gggggggggggggggggggggEvyuhggg2k9gggguz6hggg8k9igggCihi8tk8ipgxTghkuxYhIlwCn4CpgDlxDzgJ0wJ5oK7gL94RmxSnhU+wU-4UghVhhbi5bjxcohephjBA--n----72-----v-x----vs7----DB-gmu10khyB8gKiwDjwIk4IA--n+---72+----v-x----vtr----DB-gmyxw8gyB+gGmwIA--n+---729----v-x----vt7+---DB-gmyxwwgyB8gKowIAggwgggggkiggggggmggggglhggggCB-gkyxskha8gIqwDr4DsoIt4IuwJvwSw4TxodyoeA-+v-----2-----n-x----vt7----DB-gkuxwwgiB8gG1gD2wD3wI4gJA-3n+---72-----v9x----vt7----DB-gks10wgyB8gI6wIA--l+---72-----vvx----vt7----DB-gmu108g6B+gG8wIA-7n+---72-----v-x----vt7----DB-gksxwk5pB7gGkxIA")
+    (Credits.cons q2234 Credits.nil) (by decide +kernel)
+
+theorem q9229 : Claim 19342813114643307353342049 128 :=
+  Meter.Fork.certified 19342813114643307353342049 128 3
+    (forkSlots% "BDiig4bFiig4bHgig0bAJL4hg4Siigob6hgo7ggiEgigsTNPiig4bRiigkjBiig4biigwjh4ligkHkig0jhgmiwkHiig47ggmiwkHkig87g41iwkHkig0jh4ligkHT2hgg7ggzDkig87g4liwjHgig0b8hgsb6hgo7g4xEgigkb+hgojBgigorB2hgg7ggzD6hgk7gozD8hgsbgigsbgigsb")
+    (forkSplits% "gggggggggwgggggggCzm-jgggk9-hgggi2-jgggks-Dihi6xk8ip4xThhiuxY8YhoCjwCl4CnoD9wD+4DogJ-4JuoKxwKg5KhhLixTj5TkhU0oU1wU24U3wa44b5gclxcmxd7geAgg8iggggzgiggggg3ggggwwZB-gmu10ghyB7gMiwIAgg8iggggjhiggggg3ggggwwRB-gmyxwghyB7gMkwIAgg4lgggwhhkggggwrggggghrCB+gmwxw8gyB8gImoIAogsiggggjgigggig2ggggwwQBghk0tI7gIpoDrwIs4TtwcAgog8gghjoggigig3ggggggwwhEB6gm4gZAqgFAgo8gggggjgiggggi3ggggwwRB-gmu10ohqB7gMv4DwwIABB4gqukhBAAgw8gggggjgiggggk3ggggwwRB-gmu10ohqB7gMy4DzwIAgh8iggghjgiggggg3ggggwwRB9gos1wk5xB9gG6wTA")
+    (Credits.cons q9213 Credits.nil) (by decide +kernel)
+
+theorem q6853 : Claim 742239068225609 92 :=
+  Meter.Fork.certified 742239068225609 92 2
+    (forkSlots% "BD4hggbF0hggTH4hg8a4hggTJ0hgoiBL4hg4a4hgkiB6BN2hg0a0hgwa6B6BAP4hggbR0hg8hB0hggTTyhgsa+hgo7gwiE+hgwzggjE+hgwzggjE+hgwzggjE+hgszgwiEV2hgkT2hggT")
+    (forkSplits% "Az1xqggo+mqhggw44lhggggy9xKA8gEhgBjgCloCooDq4DuoEzgIz4IhpJ0wJ2gRzgS5oS7oT84T9oU+wb-ocghdipdAgijlggkrgggggos0igggggkLB7gm4kdAiwEAgijlggkphggggos0igggggkpBB6gm8gZAkwEAgos0ggoygggggij1ggggggwkJB6gk0kZ4gGmgFnoHAgijxggkpghgggos0igggggkpgBB6gk88UApgEAgijhggkpgkggggs0igggggkpgEB8gki5MArgEswEt4QAgijhgggpgwggggs0igggggkpgQB6gm08QAvgEwwEx4Hy4QAgqjlggkpgggggot0igggggkJB7gm4kdA1wEAgijhggkpgggggos0iggghgkJB6gk44UA3gE4wEAgijlggkpoggggos0igggghkJB5gm4gVA6wEABB7gk0gdAA")
+    (Credits.cons q6839 (Credits.cons q6840 (Credits.cons q6841 Credits.nil))) (by decide +kernel)
+
+theorem q9587 : Claim 1055531162665257 132 :=
+  Meter.Fork.certified 1055531162665257 132 3
+    (forkSlots% "BDmig4bFHkig0bAJiig0bLkig0TkigobNgigwbmig0bPmig4bR8hgojhwxE6hgkjhoiEgigs7g4hEgigs7goiET8hgojhwxEiigwb8hgojhojEmig8jhwmiwjIoigg8gg2iwjIoig87g41igjIVmigobgigsrB+hgsjBgigsb+hgo7goiE")
+    (forkSplits% "gggggggggggggggggkgggCzy-ggggoq-hggw0k4ngggyyfkhi+xkkjpghUjhiuxgBhoCjwCm4CmgD-oDmoJngKswKghLvoLhxUx4U2gV6oV7gb8wb9ocixdAgg+gggggljgggggg4jgggklDBghoy108oyB9gMigJAgg8ggggwyigggggg8hgggoqKB-go0xwwoyB9gKkwDl4IABB7gom5UAAghmggggglhgggggg4jgggklBB-gmw1wwoiB+gGogDpoDqgJrgTABB6gooohBAAgkuggggglhgggggw4jgggklBBghmw10kpqB9gKtoDugJAgg-ggggglhgggggg8jgggklBB-gqy108o6B9gMwgJAggwhgggwkgigggggvgggggpNB9gowxwohiB6gs0gxBy4DzgE0oI1gJAgg4hgggopgiggggg8ggggw0UB-gmu108g6B7gM34D4wI5gUAgo+ggggglhgggggo4jgggklBB+gowxwkhqB8gI+gJA")
+    (Credits.cons q9568 (Credits.cons q9569 (Credits.cons q9570 Credits.nil))) (by decide +kernel)
+
+theorem q1832 : Claim 19342813114326648004542629 124 :=
+  Meter.Fork.certified 19342813114326648004542629 124 2
+    (forkSlots% "BDiig4TiigwbFgig0TAH+hgob+hgkTgigoT+hgobgigojB0hg86ggyDgig8aJ+hgwT+hgwTiigkjBiig0TiigsTL+hgwTgigsbNiig4Tgig07g4ligkHiig47gw1iwkHkig87gw1iwkHkig47go1igkHkig07gg1igjHP0hg86g4yDRiiggb8hgsb+hgsjB8hgoT+hgsb")
+    (forkSplits% "gggggggggghgggggQrq8jgggqq+hgggop-hgggopxHihi8tk0qpwxThhis1Yh4CkgDmoDj5Dn4IvoJ1gK4wKkpLlhU6oU7wU84a9ob+gc-wch5dmpeAgg4hggggliiggggguggggwyyBB-gmu10ghqB9gIiwIjgJAggwjgggyiikgggggngggggltEB+gms10wgyB8gIloIAkg4gggggkgiggggguggggwSB-gks1sg5Z9gEowDpwIqgJr4JsoRt4cuwdAwgoggggklgiggggguggggwyCB-gks1wwgiB7gIwoDxwDywIz4R0wdAgk4hgggglgigggghuggggwySB+gms10wgyB9gG2wI3gJAgw4hgggklgiggggkuggggwySB-gmu10gh6B+gG5wIAgk4hgggllgiggggguggggwyQB-gko10445B9gEg5cAgg8hgggklgiggggguigggwySB-gmk5044xB9gGixIA")
+    (Credits.cons q1820 Credits.nil) (by decide +kernel)
+
+theorem q7906 : Claim 774056185954713 130 :=
+  Meter.Fork.certified 774056185954713 130 3
+    (forkSlots% "BDmigojBiigojBFkig0bkiggrBiigsbiigkrBkig8yhoyEAHmig4bmigojB8hgwT8hgo7gwyEJkigkrBiigojBoigk8go2CLiiggrhoiEoigg8gwljgjIoigo0g4lDoigo0go2Coigg8gg2igjINkigkjBPmigobRkigkbT4hgg7gwiEgigwbgigkjB")
+    (forkSplits% "Az5rggggo2vhggwsmwlgggy5PAihks1gBhoCkwCqgDqoJqgKroKi5KwgLzoL04U2gV3wV4oa5gb6ob8gc+ocjhdAgg2gggggzjgggggg4igggkzBBhhmw5U+gKigJj4cAggsggggg5iggggggshgggomBBhhkw5wkpiB-gGlwDm4InwJo4cpodAgimgggggyhgggggo4igggkTB-gmw1wkpiB9gIsoDtgJu4JvwcAggthgggw5gggggggthgggomBBhhky1Q+gIx4Iy4cAggshgggw5wggggggshgggomTB-gmq54khyB8gK14IAogshgggw5gggggghshgggomDB-gmu10ohqB9gI74IAgk2gggggzhgggggk4igggkzBB9gos10khqB6gM9gJAgkshgggg5ggggggwshgggomBB+gmu1skhiB5gM-4IgxJh5cABB6gkskhB5gEA")
+    (Credits.cons q7853 (Credits.cons q7854 (Credits.cons q7855 Credits.nil))) (by decide +kernel)
+
+theorem q6652 : Claim 1020346790576665 127 :=
+  Meter.Fork.certified 1020346790576665 127 2
+    (forkSlots% "Bmigg8gg2Ckig87gomCmig4jhomCDgigsb6hgo7g4xEgigsbgigsjBF8hgkbgig0b8hgobgigsTmigg8g41CH8hgkjBkigkjBJ8hgkrB8hgkrBALiigwbmigg8gg2Cmigg8gwmCmigg8gg2CNiigwbPkig0TR8hgobkig0biigsTkig0b8hggb8hgkb")
+    (forkSplits% "Azxvggggqm+hggwsoqngggyxvBA+gquxchgCiwCj4CkgDj5IpoJugKvoKywLkhU1wU2gV4oV5wV6oa7gb9ob-wcl5dAgg0jggg4wkgggggg8ggggwMB-gkyxM7gKlwIm4TnodogeAog6hgggwhhgggggg4hgggoGB-gkyxI7gIq4IrgSsgUtgdAgk6ggggyhhgggggg6hgggomEB-gmw1Q8gKwwDxgTAgg+ggggyhhgggggg8hgggomEB-goy1Q7gOzwD0gUAgg0jggg4wgiggggg9ggggwsYB-gmu108g6B9gI3wIAkg6hgggwhhggggwg6hgggomEB+gou10ghyB7gM84IAog6hgggwhhgggggh6hgggomEB-gmu10ghyB9gI+4IAgo6ggggghhgggggg7hgggomEB+gmuxwghiB7gIgxDh5IixJA")
+    (Credits.cons q6624 Credits.nil) (by decide +kernel)
+
+theorem q399 : Claim 38685626227940812474286083 129 :=
+  Meter.Fork.certified 38685626227940812474286083 129 3
+    (forkSlots% "BDgigsrBF6hggrhwiEHuhgkiB0hgshCJ4hg8qh4iE6hggrhgjEALNwhgoqB4Bkig8yBP+hgojBR4hg8qhoiETshgkayhg0pBshgkqB2hg4qhgzD4hg8qhozD6hggjhozDiigwrhw1iwkHkig0rh41iglH8hgkrB+hgkzB8hgkb8hgkb")
+    (forkSplits% "gsgggggggwggggggwhgggmggIn8vgggg44-gggwhg-jgggm8nIjhk61o4qx4xzBihks1gBhgCjoCrwC+gDsoJxwJ-wKg5TzgU8oU9wUhhdAgg-ggggiogkgggg4nggggwhkBB9gqu104g6B7gMiwIAggugggghogoggggwjgggggjQB+gmw1s4gyB6gMkoDlwDooIpgTqoTAggg+gghooggogg8jggggggwjwQB3gq0kZ1gMm4EngHABB6gqk5UAAownggggmggiggggwvgggg4ggCB+gqu500gyB9gKtgDwgSAgownggkgoggigowvgggggg4igBB4gq6gdAuoEvwHAo4jggggsgghggggh-ggggsggEB-gqu54oh6B+gKy4CAgg8ggg4ggwwgggg4hgggggmIB9gmu1sg55B5gsw84B0wD14D54S6gT7gcAggg8hwggogwwgg8hgggggoomggCB3go0gZzgO2gF34G4wRA")
+    (Credits.cons q390 Credits.nil) (by decide +kernel)
+
+theorem q4080 : Claim 501377302266153 128 :=
+  Meter.Fork.certified 501377302266153 128 3
+    (forkSlots% "Boigg8gg2CDgig0TFgig0T+hgwTgigwT+hgwTgigwTgigobgigwT+hgwTH+hgwT+hgwT+hgwb+hgwbAoigk0g41CJ8hgsbLkigsjBN8hgsTkig87g41igjIkig87g41igjIoigk0gg2Coigk0gg2Coig4jh41igjIoigk0g41CPR0B8hgsT")
+    (forkSplits% "Az2nggggo6+gggw0kzjgggy2HAghmsxgBhwBioCkwCt4CyoJzgK0wK2oLj5T4gU64U7gV8oV9oa+gb-wbgpcAgougggggljgggggg5hgggklDB+gow1w8oiB7gMjgJAggxgggggohgggggguggggwUB-gkyxs4oa9gGlgDmwDnwIooJp4JqoTrgdswdAggpggggppigggggooggggw0kBBhhiwxQ9gGuoDvwDwgUxoUAgsuggggklhgggggw4hgggklBB-gmw1Q9gI14TAgovggggglhgggggg9hgggklBB+gqw104o6B8gM3gJAgouggggglhgggggg5hgggklFB+gkuxwkhiB8gG5gJAgouggggglhgggggo5hgggklBB+gmuxwkhiB5gMhhJAkkw8ggwygggggkw8wgggggoqCB4go8gVAixHA")
+    (Credits.cons q4049 Credits.nil) (by decide +kernel)
+
+theorem q5180 : Claim 545357767376937 131 :=
+  Meter.Fork.certified 545357767376937 131 3
+    (forkSlots% "BDmig4bFkig0bHJ6BL4hg8aiigwbiigsjBANoigkjBPR6hggrh4xETwhgkyBuhggqB2hg4agigs7ggiE4hg8qh4iE6hggrhgjEkig0rh41iwjImig4rhg2igkIqigg8gwljgkI+hgorB+hgob")
+    (forkSplits% "gkggggggwggggggggmgggJz+jggggw8-gggklg4ngggp-Dkhk81o8qxwhkBghqu1gBh4BjgCloCswCtwJvoK8wKwwU54U6gV7ob94cAgwvggggg1ggggggg+hgggkVB-gqy10gp6B9gMigJAgg-ggggwyggggggg-ggggoqCB+gqw104o6B8gMk4IAggugggggxggggggwvggggw0IB9gqu108oqB7gMmoDowDqwIroJAggg-ggwixgggggg-ggggggoqkCB5gq4kdAnwHAggg+hgoxwgggggwvggggggw0oIB4gqwkhB2gMpoHAk4nggggoqggggggg8jgggyCBghmw5Q7gOu4SABBghou54kpyB+gKAgg8gggg0gghgggggngggggpDB+gmu1w8g6B6gsyg1BxwDy4D2oI3oT4wTAggg8gg0gwgghgg4nggggggiphgBB3gqykZ0gOz4E0gF1gHA")
+    (Credits.cons q5158 Credits.nil) (by decide +kernel)
+
+theorem q301 : Claim 9671406557185314234826757 120 :=
+  Meter.Fork.certified 9671406557185314234826757 120 3
+    (forkSlots% "BD+hgsjBF6hg8qB2hg8ihoiEHJL6hgkjB8hgojB0hg4ih4hEANgigwjB4hggjBkig4jholDPR2hg0qh4hE8hggTgigwjho1igkHiig0jhw1iwkHkig4jhgljwkHkigwrho1igkHkig4jho1C0hg4ih4yD2hg8iB4hggjB")
+    (forkSplits% "gogggggggwggggggIro-ggggqo-ggggo--ggggoh9Bihi41k0qpwxjB9gqq1choCjwCm4CsgDt4IwoJ64S7gTxoT8wTy4T1gU2oU34a4ob5wdAgw+ggggkwghgggg0nggggwiIB8gqs104gyB6gMiwIAgg9gggwiwgigggg4jggggglkBB9gmu1M5gMkwDl4SAgg6gggggwgkgggg8hgggggqiEB8gms1s4giB4gMnwDo4DpgIqwIrwSABB3gqukdAABB2gqskdAAkw+gggglgghggggwnggggwiIB+gmu1Q8gIuoRvgTABB8gkq1s84xB3gMAgg0jgg0ggwogggg+gggggg2BB7goq1w845B5gKzgE0oSA")
+    (Credits.cons q296 Credits.nil) (by decide +kernel)
+
+end OMA.S_minimum_matchsticks_for_consecutive_squares.Cyclic.Packed.ProofSet40

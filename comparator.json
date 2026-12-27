@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge939",
+  "solution_module": "Solution939",
+  "theorem_names": [
+    "OMA.solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
