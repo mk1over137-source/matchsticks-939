@@ -1,0 +1,18 @@
+# Install on a separate palomar-preflight branch. The input below pins the exact proof commit on main.
+name: Palomar mechanical verification of the 939-edge theorem
+on:
+  push:
+    branches: [palomar-preflight]
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: mk1over137-source/matchsticks-939
+      commit: 9e7dd128b7a49e749cd0e026fc9fe83481000df5
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: sticks939v01
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
